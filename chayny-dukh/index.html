@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Чайный дух — Воронеж</title>
+<meta name="description" content="Чайный дом с китайским чаем. Китайский чай за низким столом или с собой.">
+<meta name="theme-color" content="#f4ece0">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/y44-1600.webp" imagesrcset="img/y44-480.webp 480w, img/y44-960.webp 960w, img/y44-1600.webp 1600w" imagesizes="(max-width: 599px) max(100vw, 98vh), max(100vw, 75vh)">
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Lora";src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* Направление «Ширма»: тёплая бумага, чёрное дерево решётчатых ширм с ромбами, красный лак подставок
+   и золото вывески. Lora — заголовки, Onest — текст. */
+:root{
+  --paper:#f4ece0; --paper-2:#ebdfcd; --ink:#1d1613;
+  --wood:#211813; --wood-2:#2c201a; --wood-3:#3a2a21;
+  --lac:#b3261e; --lac-d:#8f1b15; --gold:#d9a628; --gold-hi:#f0c64a;
+  --muted:#6a5a4f; --muted-d:#c2b19f; --line:rgba(29,22,19,.15); --line-d:rgba(244,236,224,.15);
+  --serif:"Lora",Georgia,"Times New Roman",serif;
+  --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cjk:"Songti SC","STSong","Noto Serif SC","SimSun",serif;
+  --wrap:1240px; --pad:clamp(20px,5vw,64px); --sec:clamp(88px,12vw,160px);
+  --ease:cubic-bezier(.2,.7,.2,1); --gx:clamp(24px,3vw,48px);
+  --edge:max(var(--pad),calc((100vw - var(--wrap)) / 2));
+  /* Решётка ширмы: ромбы из брусков, как в зале. Тёмная — на бумаге, светлая — на дереве. */
+  --lattice:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M-4 4L4-4M0 56L56 0M52 60L60 52M-4 52L4 60M0 0L56 56M52-4L60 4' stroke='%23211813' stroke-width='6' stroke-linecap='square'/%3E%3C/svg%3E");
+  --lattice-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M0 28L28 0M0 0L28 28' stroke='%23d9a628' stroke-opacity='.28' stroke-width='1.4'/%3E%3C/svg%3E");
+  --lattice-faint:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M0 56L56 0M0 0L56 56' stroke='%23f4ece0' stroke-opacity='.06' stroke-width='2'/%3E%3C/svg%3E");
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;text-wrap:balance}
+h2{font-size:clamp(2.3rem,4.8vw,4.2rem);line-height:1.02;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 2*var(--pad));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:var(--paper);padding:10px 16px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--lac);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--gold-hi)}
+.dark{background:var(--wood);color:var(--paper)}
+.num{font-variant-numeric:tabular-nums}
+.kicker{font:600 .78rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-wrap:balance}
+.dark .kicker{color:var(--muted-d)}
+/* Ромб-разделитель: маленькая деталь решётки рядом с заголовками. */
+.gem{display:inline-block;width:.42em;height:.42em;background:var(--lac);transform:rotate(45deg);vertical-align:.22em;margin-right:.5em}
+
+/* Кнопки: красный лак и тонкий контур. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 26px;border-radius:2px;
+  font:600 1rem/1 var(--sans);letter-spacing:.01em;text-decoration:none;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),background-color .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--lac);color:var(--paper)}
+.btn-main:hover{background:var(--lac-d)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dark .btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+.link-u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link-u:hover{background-size:0 1px;background-position:100% 100%}
+
+/* ── Первый экран: зал в резной раме ─────── */
+.hero{position:relative;min-height:calc(100svh - 34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46vw);overflow:hidden;background:var(--paper)}
+.hero-text{display:flex;flex-direction:column;padding:26px var(--gx) clamp(40px,6vw,80px) var(--edge)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.place{font:600 .82rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.hero-tel{font:600 1rem/1 var(--sans);text-decoration:none;font-variant-numeric:tabular-nums}
+.hero-body{margin-top:auto}
+.hero h1{font-size:clamp(3.6rem,8.4vw,9rem);line-height:.9;letter-spacing:-.035em;font-weight:700}
+.hero h1 span{display:block}
+.hero h1 .h1-b{color:var(--lac)}
+.hero .lead{margin-top:clamp(22px,2.6vw,34px);font:600 clamp(1.2rem,1.8vw,1.5rem)/1.3 var(--sans);max-width:30ch;text-wrap:pretty}
+.hero .tagline{margin-top:12px;max-width:44ch;color:var(--muted);font-size:1.06rem;text-wrap:pretty}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,3vw,36px)}
+/* Рама: тёмное дерево с золотой решёткой, внутри фото. */
+.hero-frame{position:relative;margin:clamp(16px,2vw,28px) clamp(16px,2vw,28px) clamp(16px,2vw,28px) 0;padding:clamp(12px,1.4vw,20px);background:var(--wood) var(--lattice-light)}
+.hero-frame .pic{position:relative;width:100%;height:100%;overflow:hidden;background:var(--wood-2)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-mark{position:absolute;left:clamp(28px,2.6vw,40px);bottom:clamp(28px,2.6vw,40px);z-index:2;width:clamp(64px,6vw,92px);aspect-ratio:1;display:grid;place-items:center;
+  border-radius:50%;background:var(--lac);color:var(--paper);font:600 clamp(1.9rem,2.8vw,2.7rem)/1 var(--cjk);box-shadow:0 0 0 6px var(--paper)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:scale(1)}}
+@keyframes frame{from{opacity:0;transform:translateX(6%)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-20deg)}to{opacity:1;transform:none}}
+.hero-frame{animation:frame 1.2s var(--ease) both}
+.hero-img{animation:settle 1.8s var(--ease) .15s both}
+.hero-mark{animation:pop .8s var(--ease) 1.1s both}
+.hero h1 span{animation:rise .9s var(--ease) both}
+.hero h1 .h1-b{animation-delay:.18s}
+.hero [data-enter]{animation:rise .9s var(--ease) both}
+.hero [data-enter="1"]{animation-delay:.45s}.hero [data-enter="2"]{animation-delay:.6s}.hero [data-enter="3"]{animation-delay:.75s}
+
+/* ── Полоса главного ─────────────────────── */
+.strip{background:var(--wood);color:var(--paper)}
+.strip dl{display:grid;grid-template-columns:repeat(3,1fr);margin-block:0;padding-block:26px;gap:24px}
+.strip dt{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:6px}
+.strip dd{margin:0;font-size:1.02rem}
+.strip ul{list-style:none;margin:0;padding:0}
+.strip a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0}
+
+/* ── О месте ─────────────────────────────── */
+.about{padding:var(--sec) 0}
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:center}
+.about-text{grid-column:1/7}
+.about-text p{font-size:clamp(1.15rem,1.6vw,1.38rem);line-height:1.6;margin-top:28px;max-width:40ch}
+.about-photo{grid-column:8/13;position:relative;aspect-ratio:4/5}
+.about-photo::before{content:"";position:absolute;inset:-7% -7% 7% 7%;background:var(--paper-2) var(--lattice);background-size:42px 42px;opacity:.5;z-index:0}
+.about-photo .frame{position:relative;z-index:1;width:100%;height:100%;overflow:hidden;border:10px solid var(--wood)}
+.about-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.about-photo:hover img{transform:scale(1.03)}
+
+/* ── Ширма: створки расходятся от прокрутки и открывают зал ── */
+.screen{position:relative;background:var(--wood)}
+.screen-stage{position:relative;overflow:hidden;min-height:clamp(480px,90svh,900px)}
+.screen-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(33,24,19,0) 30%,rgba(33,24,19,.62) 58%,rgba(23,16,12,.92) 100%);pointer-events:none}
+.screen-text{position:absolute;left:0;right:0;bottom:clamp(36px,6vw,80px);z-index:2;color:var(--paper);text-shadow:0 2px 18px rgba(15,10,8,.7),0 0 2px rgba(15,10,8,.5)}
+.screen-text h2{max-width:16ch}
+.screen-text p{margin-top:16px;max-width:38ch;font-size:clamp(1.05rem,1.4vw,1.25rem)}
+.leaf{display:none}
+.screen.is-live{height:230svh}
+.screen.is-live .screen-stage{position:sticky;top:0;height:100svh;min-height:0}
+.screen.is-live .leaf{display:block;position:absolute;top:0;bottom:0;width:50.5%;z-index:3;overflow:hidden;will-change:transform;
+  background:var(--lattice) center/56px 56px,linear-gradient(rgba(244,236,224,.9),rgba(235,223,205,.9));border:clamp(12px,1.4vw,18px) solid var(--wood);
+  box-shadow:inset 0 0 0 2px var(--wood-3)}
+.screen.is-live .leaf-l{left:0;border-right-width:8px}
+.screen.is-live .leaf-r{right:0;border-left-width:8px}
+/* На стыке створок — круг с иероглифом, при открытии он делится пополам. */
+.leaf .seal{position:absolute;top:50%;width:clamp(96px,9vw,140px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+  background:var(--lac);color:var(--paper);font:600 clamp(2.8rem,4.4vw,4.4rem)/1 var(--cjk);transform:translateY(-50%);box-shadow:0 0 0 8px var(--wood)}
+.leaf-l .seal{right:0;translate:50% 0}
+.leaf-r .seal{left:0;translate:-50% 0}
+
+/* ── Чайная карта: оглавление стоит, главы листаются ── */
+.card{padding:var(--sec) 0}
+.card-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.card-side{grid-column:1/6;position:sticky;top:clamp(24px,8vh,80px)}
+.card-side .kicker{display:block;margin-top:16px}
+.c-index{list-style:none;margin:clamp(28px,3vw,40px) 0 0;padding:0;border-top:1px solid var(--line)}
+.c-index li{border-bottom:1px solid var(--line)}
+.c-index a{position:relative;display:flex;align-items:baseline;gap:14px;min-height:48px;padding:12px 0 12px 22px;text-decoration:none;font:600 1.06rem/1.25 var(--sans);transition:color .25s}
+.c-index a::before{content:"";position:absolute;left:2px;top:50%;width:9px;height:9px;margin-top:-5px;background:var(--lac);transform:rotate(45deg) scale(0);transition:transform .3s var(--ease)}
+.c-index a:hover{color:var(--lac)}
+.c-index a.is-on{color:var(--lac)}
+.c-index a.is-on::before{transform:rotate(45deg) scale(1)}
+.c-n{font:600 .8rem/1 var(--sans);letter-spacing:.1em;color:var(--muted);font-variant-numeric:tabular-nums}
+.card-side .btn{margin-top:28px}
+.card-body{grid-column:7/13}
+.c-ch{padding-bottom:clamp(40px,5vw,64px);scroll-margin-top:24px}
+.c-ch+.c-ch{padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.c-title{display:flex;align-items:baseline;gap:16px;font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.05;letter-spacing:-.02em}
+.c-title .c-n{color:var(--lac)}
+.c-unit{margin-top:22px;font:600 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.c-list{list-style:none;margin:10px 0 0;padding:0}
+.c-item{padding:14px 0}
+.c-item+.c-item{border-top:1px dashed var(--line)}
+.c-line{display:flex;align-items:baseline;gap:12px}
+.c-name{font:600 clamp(1.05rem,1.3vw,1.18rem)/1.35 var(--sans)}
+.c-dots{flex:1;min-width:24px;border-bottom:1.5px dotted rgba(29,22,19,.35);transform:translateY(-4px)}
+.c-price{font:600 1.12rem/1 var(--serif);white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--lac)}
+.c-desc{margin-top:6px;max-width:52ch;font-size:.95rem;color:var(--muted)}
+.card-note{margin-top:8px;font-size:.95rem;color:var(--muted)}
+
+/* ── Фото-пауза ──────────────────────────── */
+.wide{position:relative;height:clamp(420px,80vh,820px);overflow:hidden;background:var(--wood)}
+.wide-img{position:absolute;left:0;right:0;top:-8%;height:116%;width:100%;object-fit:cover;will-change:transform}
+
+/* ── Витрина и «что ещё» ─────────────────── */
+.more{padding:var(--sec) 0;background:var(--wood) var(--lattice-faint)}
+.more-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.more-head{grid-column:1/6;position:sticky;top:clamp(24px,10vh,96px)}
+.more .features{list-style:none;margin:clamp(28px,3vw,40px) 0 0;padding:0}
+.more .features li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-top:1px solid var(--line-d);font:500 clamp(1.08rem,1.4vw,1.24rem)/1.35 var(--sans)}
+.more .features li:last-child{border-bottom:1px solid var(--line-d)}
+.more .features li::before{content:"";flex:none;width:8px;height:8px;background:var(--gold);transform:rotate(45deg) translateY(-2px)}
+.shelf{grid-column:7/13;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(120px,12vw,170px);gap:clamp(10px,1.2vw,16px)}
+.shelf .sh-cell{position:relative;overflow:hidden;background:var(--wood-2)}
+.shelf .sh-cell:nth-child(1){grid-column:1/3;grid-row:1/3}
+.shelf .sh-cell:nth-child(4){grid-row:3/5}
+.shelf .sh-cell:nth-child(5){grid-column:2/4;grid-row:3/4}
+.shelf .sh-cell:nth-child(6){grid-column:2/4;grid-row:4/5}
+.shelf img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.shelf .sh-cell:hover img{transform:scale(1.05)}
+.shelf .sh-cell:nth-child(n+7){display:none}
+
+/* ── Галерея ─────────────────────────────── */
+.gallery-sec{padding:var(--sec) 0}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(92px,8.6vw,124px);gap:clamp(8px,1vw,14px);margin-top:clamp(40px,5vw,64px)}
+.g-cell{position:relative;overflow:hidden;background:var(--paper-2)}
+.g-cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.g-cell::after{content:"";position:absolute;inset:0;border:6px solid var(--wood);opacity:0;transition:opacity .35s var(--ease)}
+.g-cell:hover img{transform:scale(1.04)}
+.g-cell:hover::after{opacity:1}
+.gallery .g-cell:nth-child(1){grid-column:1/8;grid-row:1/5}
+.gallery .g-cell:nth-child(2){grid-column:8/13;grid-row:1/3}
+.gallery .g-cell:nth-child(3){grid-column:8/13;grid-row:3/5}
+.gallery .g-cell:nth-child(4){grid-column:1/5;grid-row:5/8}
+.gallery .g-cell:nth-child(5){grid-column:5/9;grid-row:5/8}
+.gallery .g-cell:nth-child(6){grid-column:9/13;grid-row:5/8}
+.gallery .g-cell:nth-child(7){grid-column:1/6;grid-row:8/12}
+.gallery .g-cell:nth-child(8){grid-column:6/10;grid-row:8/12}
+.gallery .g-cell:nth-child(9){grid-column:10/13;grid-row:8/12}
+@media (min-width:900px){
+  .gallery .g-cell:nth-child(8):last-child{grid-column:6/13}
+  .gallery:has(> .g-cell:nth-child(7):last-child) .g-cell:nth-child(4){grid-column:1/4}
+  .gallery:has(> .g-cell:nth-child(7):last-child) .g-cell:nth-child(5){grid-column:4/7}
+  .gallery:has(> .g-cell:nth-child(7):last-child) .g-cell:nth-child(6){grid-column:7/10}
+  .gallery:has(> .g-cell:nth-child(7):last-child) .g-cell:nth-child(7){grid-column:10/13;grid-row:5/8}
+}
+.gallery .g-cell:nth-child(n+10){display:none}
+
+/* ── Отзывы: официальный виджет Яндекса ── */
+.reviews-sec{padding:var(--sec) 0;background:var(--paper-2)}
+.reviews-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.reviews-side{grid-column:1/6}
+.rating{margin-top:26px;font-size:1.1rem;color:var(--muted)}
+.rating .num{display:block;font:600 clamp(2.3rem,4.8vw,4.2rem)/.9 var(--serif);letter-spacing:-.03em;color:var(--lac);margin-bottom:10px}
+.reviews-side .btn{margin-top:32px}
+.reviews-box{grid-column:7/13;max-width:760px;width:100%;justify-self:end;background:#fff;border:1px solid var(--line);overflow:hidden}
+.reviews-frame{display:block;width:100%;height:640px;border:0}
+
+/* ── Как найти ───────────────────────────── */
+.visit{padding:var(--sec) 0}
+.visit-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);margin-top:clamp(32px,4vw,56px)}
+.visit-info{grid-column:1/7}
+.visit-more{grid-column:8/13;grid-row:1}
+.visit-more .visit-block:first-child{margin-top:0;padding-top:0;border-top:0}
+.visit-addr{font:600 clamp(1.5rem,2.4vw,2rem)/1.2 var(--serif);letter-spacing:-.01em}
+.visit-block{margin-top:32px;padding-top:24px;border-top:1px solid var(--line-d)}
+.visit-label{font:600 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:12px}
+.visit .hours{list-style:none;margin:0;padding:0;font-size:1.06rem}
+.visit .tel{display:inline-flex;align-items:center;min-height:44px;font:600 clamp(1.4rem,2.2vw,1.8rem)/1.2 var(--serif);text-decoration:none;font-variant-numeric:tabular-nums}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.socials{list-style:none;margin:0;padding:0;display:flex;gap:8px 20px;flex-wrap:wrap}
+.socials a,.reviews-link{display:inline-flex;align-items:center;min-height:44px}
+.facts{margin:0}
+.facts div+div{margin-top:12px}
+.facts dt{font-size:.9rem;color:var(--muted-d)}
+.facts dd{margin:2px 0 0}
+/* Карта небольшая, между часами и телефоном. */
+.map{margin-top:28px;height:clamp(320px,27vw,390px);overflow:hidden;background:var(--wood-2);border:1px solid var(--line-d)}
+.map-frame{display:block;width:100%;height:100%;border:0}
+
+/* ── Подвал ──────────────────────────────── */
+footer{background:var(--wood);color:var(--muted-d);padding:56px 0 64px;font-size:.92rem;border-top:1px solid var(--line-d)}
+footer p+p{margin-top:8px}
+footer strong{color:var(--paper);font:600 1.4rem/1.2 var(--serif);display:block;margin-bottom:12px}
+
+.callbar{display:none}
+
+@media (max-width:899px){
+  .hero{grid-template-columns:1fr;min-height:calc(100svh - 34px)}
+  .hero-text{padding-inline:var(--pad);padding-bottom:clamp(36px,8vw,64px)}
+  .hero-frame{order:-1;height:min(50svh,500px);margin:0 var(--pad);padding:10px}
+  .hero-mark{left:auto;right:22px;bottom:22px;width:64px;box-shadow:0 0 0 4px var(--paper)}
+  .hero h1{font-size:clamp(3rem,15vw,6rem)}
+  .about-text,.about-photo,.more-head,.shelf,.visit-info,.visit-more,.reviews-side,.reviews-box,.card-side,.card-body{grid-column:1/-1}
+  .about-photo{max-width:520px;width:calc(100% - 8%);justify-self:start}
+  .card-side{position:static}
+  .c-index{display:flex;gap:8px;overflow-x:auto;border:0;margin-top:24px;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .c-index::-webkit-scrollbar{display:none}
+  .c-index li{border:0;flex:none}
+  .c-index a{min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:2px;background:var(--paper);font-size:.95rem}
+  .c-index a::before{display:none}
+  .c-index a.is-on{background:var(--lac);border-color:var(--lac);color:var(--paper)}
+  .c-index a.is-on .c-n{color:var(--paper)}
+  .card-body{margin-top:12px}
+  .shelf{margin-top:36px}
+  .more-head{position:static}
+  .shelf{grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw}
+  .shelf .sh-cell:nth-child(n){grid-column:auto;grid-row:auto}
+  /* нечётное число кадров: первый во всю ширину, дальше пары */
+  .shelf:has(> .sh-cell:nth-child(2n+1):last-child) .sh-cell:nth-child(1){grid-column:1/-1}
+  .visit-more{grid-row:auto;margin-top:32px}
+  .visit-more .visit-block:first-child{padding-top:24px;border-top:1px solid var(--line-d)}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:46vw}
+  .gallery .g-cell:nth-child(n){grid-column:auto;grid-row:auto}
+  .gallery .g-cell:nth-child(3n+1),.gallery .g-cell:nth-child(3n+2):last-child{grid-column:1/-1}
+  .gallery:has(> .g-cell:nth-child(7):last-child) .g-cell:nth-child(n+2){grid-column:auto}
+  .strip dl{grid-template-columns:1fr;gap:16px}
+  .map{height:340px}
+  .wide{height:62vh}
+  .screen-text h2{font-size:clamp(2rem,9vw,3rem)}
+}
+/* Оглавление-полоска на телефоне: отдельный липкий блок над главами. */
+.c-bar{display:none}
+@media (max-width:899px){
+  .card-side .c-index{display:none}
+  .c-bar{display:block;position:sticky;top:0;z-index:5;margin:20px calc(-1 * var(--pad)) 0;padding:10px var(--pad);background:rgba(244,236,224,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .c-bar .c-index{display:flex;margin:0;padding:0}
+}
+@media (max-width:599px){
+  body{font-size:16px;padding-bottom:84px}
+  .hero{min-height:calc(100svh - 52px)}
+  .hero-text{padding-bottom:104px}
+  .screen-text{bottom:108px}
+  .hero-tel,.hero-actions{display:none}
+  .visit-actions .btn{width:100%}
+  .callbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(33,24,19,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line-d)}
+  .callbar .btn{flex:1;min-width:0;padding-inline:12px;min-height:50px;color:var(--paper)}
+  .callbar{transition:transform .35s var(--ease),opacity .35s,visibility 0s}
+  .callbar.is-hidden{transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .35s,visibility 0s .35s}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/chayny-dukh/"><meta property="og:title" content="Чайный дух — Воронеж"><meta property="og:description" content="Чайный дом с китайским чаем. Китайский чай за низким столом или с собой."><meta property="og:image" content="https://stepanindanil07-source.github.io/chayny-dukh/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body data-motif=""><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Первый экран">
+  <div class="hero-text">
+    <div class="hero-top">
+      <span class="place">Воронеж · Ленинский район</span>
+      <a class="hero-tel link" href="tel:+79155429043">+7 (915) 542-90-43</a>
+    </div>
+    <div class="hero-body">
+      <h1><span class="h1-a">Чайный</span> <span class="h1-b">дух</span></h1>
+      <p class="lead" data-enter="1">Чайный дом с китайским чаем</p>
+      <p class="tagline" data-enter="2">Китайский чай за низким столом или с собой.</p>
+      <div class="hero-actions" data-enter="3">
+        <a class="btn btn-main" href="tel:+79155429043">Позвонить</a>
+        <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2047">Проложить маршрут</a>
+      </div>
+    </div>
+  </div>
+  <figure class="hero-frame"><div class="pic"><img class="hero-img" src="img/y44-1600.webp" alt="Зал: электрокамин с огнём, роспись сакуры и водопада на стене, чёрная решётчатая ширма с цветущими ветками, диван и чайный столик" width="1800" height="2400" srcset="img/y44-480.webp 480w, img/y44-960.webp 960w, img/y44-1600.webp 1600w" sizes="(max-width: 599px) max(100vw, 98vh), max(100vw, 75vh)" style="object-position:50% 45%" fetchpriority="high"></div><span class="hero-mark" aria-hidden="true" lang="zh">茶</span></figure>
+</section>
+
+<section class="strip dark" aria-label="Главное"><dl class="wrap">
+  <div><dt>Часы работы</dt><dd><ul class="hours"><li>Пн–Чт, Вс 12:00–22:00</li><li>Пт–Сб 12:00–23:00</li></ul></dd></div>
+  <div><dt>Адрес</dt><dd>ул. Кольцовская, 47</dd></div>
+  <div><dt>Телефон</dt><dd><a class="link num" href="tel:+79155429043">+7 (915) 542-90-43</a></dd></div>
+</dl></section>
+
+<section class="about" id="about"><div class="wrap about-grid">
+  <div class="about-text">
+    <h2>О чайном доме</h2>
+    <p>Чайный дом в Воронеже: здесь пьют китайский чай, играют в настольные игры и слушают музыку.</p>
+  </div>
+  <div class="about-photo"><div class="frame"><img src="img/y33-1600.webp" srcset="img/y33-480.webp 480w, img/y33-960.webp 960w, img/y33-1600.webp 1600w" sizes="(min-width: 900px) 56vw, 130vw" alt="Деревянный стол с чабанем: чахай, гайвань, чаша, ситечко и фигурки, рядом термос, позади большой веер" width="2400" height="1800" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+<section class="screen" aria-label="Раздвиньте ширму, заходите">
+  <div class="screen-stage">
+    <img class="screen-img" src="img/y34-1600.webp" srcset="img/y34-480.webp 480w, img/y34-960.webp 960w, img/y34-1600.webp 1600w" sizes="max(100vw, 134vh)" alt="Зал: две чёрные решётчатые ширмы, оранжевый веер, красные фонари, диван и стол с чайным подносом и бирюзовой фигуркой оленя" width="2400" height="1800" style="object-position:50% 50%" loading="lazy" decoding="async">
+    <div class="leaf leaf-l" aria-hidden="true"><span class="seal" lang="zh">茶</span></div>
+    <div class="leaf leaf-r" aria-hidden="true"><span class="seal" lang="zh">茶</span></div>
+    <div class="screen-text"><div class="wrap">
+      <h2>Раздвиньте ширму, заходите</h2>
+      <p>Больше ста позиций китайского чая, попробовать можно на месте.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="card" id="menu"><div class="wrap card-grid">
+  <div class="card-side">
+    <h2>Чайная карта</h2>
+    <span class="kicker">Цены за 10 г, если не указано иначе</span>
+    <ol class="c-index"><li><a href="#ch-1" data-to="0"><span class="c-n">01</span>Шу пуэр</a></li><li><a href="#ch-2" data-to="1"><span class="c-n">02</span>Шэн пуэр</a></li><li><a href="#ch-3" data-to="2"><span class="c-n">03</span>Улуны</a></li><li><a href="#ch-4" data-to="3"><span class="c-n">04</span>Улуны с ароматом</a></li><li><a href="#ch-5" data-to="4"><span class="c-n">05</span>Красный чай</a></li><li><a href="#ch-6" data-to="5"><span class="c-n">06</span>Белый чай</a></li><li><a href="#ch-7" data-to="6"><span class="c-n">07</span>Зелёный чай</a></li><li><a href="#ch-8" data-to="7"><span class="c-n">08</span>Ещё в чайнике</a></li><li><a href="#ch-9" data-to="8"><span class="c-n">09</span>С собой</a></li></ol>
+    <a class="btn btn-main" href="tel:+79155429043">Спросить про чай</a>
+  </div>
+  <div class="card-body">
+    <nav class="c-bar" aria-label="Главы чайной карты"><ol class="c-index"><li><a href="#ch-1" data-to="0"><span class="c-n">01</span>Шу пуэр</a></li><li><a href="#ch-2" data-to="1"><span class="c-n">02</span>Шэн пуэр</a></li><li><a href="#ch-3" data-to="2"><span class="c-n">03</span>Улуны</a></li><li><a href="#ch-4" data-to="3"><span class="c-n">04</span>Улуны с ароматом</a></li><li><a href="#ch-5" data-to="4"><span class="c-n">05</span>Красный чай</a></li><li><a href="#ch-6" data-to="5"><span class="c-n">06</span>Белый чай</a></li><li><a href="#ch-7" data-to="6"><span class="c-n">07</span>Зелёный чай</a></li><li><a href="#ch-8" data-to="7"><span class="c-n">08</span>Ещё в чайнике</a></li><li><a href="#ch-9" data-to="8"><span class="c-n">09</span>С собой</a></li></ol></nav>
+    <section class="c-ch" id="ch-1" data-ch="0"><h3 class="c-title"><span class="c-n">01</span>Шу пуэр</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Шу Пуэр Гун Тин кат. А</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">140 ₽</span></p><p class="c-desc">Вкус ровный, плотный и насыщенный до сладости.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Юндэ Лао Ча Тоу «Старые чайные головы»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">155 ₽</span></p><p class="c-desc">Шу пуэр из комков, которые образуются при влажной ферментации.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Ча Хуа Ши (Каменный цветок)</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">150 ₽</span></p><p class="c-desc">Его называют «душа шу пуэра»: сырьё — деревья старше ста лет.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Вишневый пуэр</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">95 ₽</span></p><p class="c-desc">Шу пуэр с ароматом вишни.</p></li></ul><p class="c-unit">прессованный</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Шу пуэр Знание</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">850 ₽</span></p><p class="c-desc">100 г. Фабрика Куньмин.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Шу пуэр Цзин Фа «Дракон»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">900 ₽</span></p><p class="c-desc">100 г. Аромат манной каши, пряностей и злаков, вкус без горечи.</p></li></ul></section><section class="c-ch" id="ch-2" data-ch="1"><h3 class="c-title"><span class="c-n">02</span>Шэн пуэр</h3><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Шен пуэр белый дикий</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">110 ₽</span></p><p class="c-desc">10 г. Пуэр из провинции Юньнань.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Шэн пуэр Сягуань</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">1 590 ₽</span></p><p class="c-desc">Фабрика Сягуань, 2025 год. Курага, изюм, вишня и черешня. Вес на карточке не указан.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Габа Шэн пуэр «Павлин»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">1 550 ₽</span></p><p class="c-desc">Прессованный, со сладкими сухофруктовыми нотками. За штуку.</p></li></ul></section><section class="c-ch" id="ch-3" data-ch="2"><h3 class="c-title"><span class="c-n">03</span>Улуны</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Те Гуань Инь «из деревни Сипин» категория А</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">155 ₽</span></p></li><li class="c-item"><p class="c-line"><span class="c-name">Те Гуань Инь Ван</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">170 ₽</span></p></li><li class="c-item"><p class="c-line"><span class="c-name">Молочный улун «Най Сян Цзинь Сюань»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">145 ₽</span></p><p class="c-desc">Нотки сливочной карамели, ванильного мороженого и монпансье.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Да Хун Пао № 1 «Большой Красный Халат»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">185 ₽</span></p><p class="c-desc">Улун с гор Уи на севере Фуцзяни.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Бай Жуй Сян</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">230 ₽</span></p><p class="c-desc">«Аромат волчеягодника»: печёная ваниль, табак и орех.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Габа Изумрудная</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">190 ₽</span></p><p class="c-desc">Тайваньская габа: мёд, печенье, цветы и ягоды.</p></li></ul></section><section class="c-ch" id="ch-4" data-ch="3"><h3 class="c-title"><span class="c-n">04</span>Улуны с ароматом</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Персиковый улун</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">70 ₽</span></p></li><li class="c-item"><p class="c-line"><span class="c-name">Гранатовый Да Хун Пао с шоколадом</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">80 ₽</span></p></li></ul></section><section class="c-ch" id="ch-5" data-ch="4"><h3 class="c-title"><span class="c-n">05</span>Красный чай</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Дянь Хун А</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">135 ₽</span></p><p class="c-desc">Классический юньнаньский: персик и печёные яблоки.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Красный чай «Красная Пагода»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">150 ₽</span></p><p class="c-desc">Фруктово-медовый, без горечи.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Золотые брови</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">225 ₽</span></p><p class="c-desc">Медово-хлебный оттенок.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Да Цзинь Чжэнь «Золотые иглы»</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">225 ₽</span></p></li></ul></section><section class="c-ch" id="ch-6" data-ch="5"><h3 class="c-title"><span class="c-n">06</span>Белый чай</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Бай Му Дань - Белый Пион</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">175 ₽</span></p><p class="c-desc">Фудинский белый чай с цветочно-персиковым оттенком.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Суху Бай Ча</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">195 ₽</span></p><p class="c-desc">Полевые травы и чёрная смородина.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Е Шэн Гу Шу Бай Ча</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">290 ₽</span></p><p class="c-desc">Дикорастущий, со старых деревьев.</p></li></ul><p class="c-unit">прессованный</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Белый чай Шоу Мэй 2022</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">950 ₽</span></p><p class="c-desc">Сырьё 2016 года, спрессовано в 2022-м. За штуку.</p></li></ul></section><section class="c-ch" id="ch-7" data-ch="6"><h3 class="c-title"><span class="c-n">07</span>Зелёный чай</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Лун Цзин - Колодец Дракона</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">110 ₽</span></p></li><li class="c-item"><p class="c-line"><span class="c-name">Изумрудные спирали весны</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">165 ₽</span></p><p class="c-desc">Урожай 2024 года из Цзянсу.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Мао Фэн 2026</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">225 ₽</span></p><p class="c-desc">Весенний сбор 2026 года, до праздника Цинмин.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Тай Пин Хоу Куй</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">290 ₽</span></p><p class="c-desc">Ноты манго и сладких цветов.</p></li></ul></section><section class="c-ch" id="ch-8" data-ch="7"><h3 class="c-title"><span class="c-n">08</span>Ещё в чайнике</h3><p class="c-unit">за 10 г</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Весенние почки</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">140 ₽</span></p><p class="c-desc">Я Бао — весенние почки пуэрных деревьев.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Связанный чай Два Дракона</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">115 ₽</span></p><p class="c-desc">Раскрывается в чайнике цветами календулы и жасмина.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Анчан - Синий чай</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">85 ₽</span></p><p class="c-desc">Синий настой из цветов клитории.</p></li><li class="c-item"><p class="c-line"><span class="c-name">Ягодный калейдоскоп</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">70 ₽</span></p><p class="c-desc">Ананас, папайя, каркадэ, апельсин и ягоды.</p></li></ul></section><section class="c-ch" id="ch-9" data-ch="8"><h3 class="c-title"><span class="c-n">09</span>С собой</h3><p class="c-unit">300 мл</p><ul class="c-list"><li class="c-item"><p class="c-line"><span class="c-name">Чай с собой</span><span class="c-dots" aria-hidden="true"></span><span class="c-price">200 ₽</span></p><p class="c-desc">Любой китайский чай на выбор в стаканчике.</p></li></ul></section>
+  </div>
+</div></section>
+
+<section class="more dark" id="more"><div class="wrap more-grid">
+  <div class="more-head"><h2>Что ещё есть</h2><ul class="features"><li>Больше 100 позиций китайского чая</li><li>Можно продегустировать на месте</li><li>Чай в стаканчике и на развес с собой</li><li>Настольные игры</li><li>Приятная музыка</li><li>Чайная посуда, чабани и фигурки чайных духов</li></ul></div>
+  <div class="shelf"><div class="sh-cell"><img src="img/y05-1600.webp" srcset="img/y05-480.webp 480w, img/y05-960.webp 960w, img/y05-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Глиняный чайник с резным рисунком на красной шёлковой коробке, за ним чёрная решётка" width="2295" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y32-1600.webp" srcset="img/y32-480.webp 480w, img/y32-960.webp 960w, img/y32-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Жёлтый глиняный чайник с рисунком дракона на красной коробке с иероглифами" width="2259" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y26-1600.webp" srcset="img/y26-480.webp 480w, img/y26-960.webp 960w, img/y26-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Оранжевая керамическая фигурка кота с красной ленточкой и бубенчиком на тёмной полке перед решёткой" width="2362" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y11-1600.webp" srcset="img/y11-480.webp 480w, img/y11-960.webp 960w, img/y11-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Блин чая в красной обёртке с золотыми иероглифами на прозрачной подставке, за ним решётка с блинами пуэра" width="2086" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y14-1600.webp" srcset="img/y14-480.webp 480w, img/y14-960.webp 960w, img/y14-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Зелёная фигурка мифического зверя с золотыми монетами на тёмной полке, за ней чёрная решётка" width="2400" height="2171" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y50-1600.webp" srcset="img/y50-480.webp 480w, img/y50-960.webp 960w, img/y50-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Синий фарфоровый чахай с цветами лотоса на красной коробке перед решёткой" width="2304" height="2400" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+<section class="gallery-sec" id="photos"><div class="wrap">
+  <h2>Внутри</h2>
+  <div class="gallery"><div class="g-cell"><img src="img/y22-1600.webp" srcset="img/y22-480.webp 480w, img/y22-960.webp 960w, img/y22-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Большой бумажный веер с бамбуком и красной сливой за чёрной решётчатой ширмой, серое кресло" width="1796" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y40-1600.webp" srcset="img/y40-480.webp 480w, img/y40-960.webp 960w, img/y40-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Деревянный чабань крупно: сине-белая пиала, глиняные чашки, стеклянный чахай и фигурка жабы, позади решётка и лампа" width="2400" height="1800" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y61-1109.webp" srcset="img/y61-480.webp 480w, img/y61-960.webp 960w, img/y61-1109.webp 1109w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал: бумажные фонари с кистями, ширма с блинами пуэра, роспись с журавлём и сакурой, камин на столе" width="1109" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y24-1600.webp" srcset="img/y24-480.webp 480w, img/y24-960.webp 960w, img/y24-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Сухой чай с золотистыми ворсистыми кончиками в белой чайной доске крупным планом" width="1739" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y08-1440.webp" srcset="img/y08-480.webp 480w, img/y08-960.webp 960w, img/y08-1440.webp 1440w" sizes="(min-width: 900px) 50vw, 92vw" alt="Шестигранный резной фонарь с росписью пейзажа и красными кистями под потолком, на заднем плане полки со стеклянной посудой" width="1440" height="1800" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y19-1600.webp" srcset="img/y19-480.webp 480w, img/y19-960.webp 960w, img/y19-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чаша с драконом и плоскими зелёными листьями чая на чабане, за ней решётка и камин" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y17-1280.webp" srcset="img/y17-480.webp 480w, img/y17-960.webp 960w, img/y17-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 92vw" alt="Цветущая ветка сакуры у окна, за стеклом деревья во дворе" width="1280" height="850" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y18-1600.webp" srcset="img/y18-480.webp 480w, img/y18-960.webp 960w, img/y18-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Гайвань с синим рисунком дракона и волн на блюдце, на красной коробке" width="2400" height="2400" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+<section class="reviews-sec" id="reviews"><div class="wrap reviews-grid">
+  <div class="reviews-side">
+    <h2>Что говорят гости</h2>
+    <p class="rating"><span class="num">5,0</span>из 5 на Яндекс Картах</p>
+    <a class="btn btn-ghost" href="https://yandex.ru/maps/org/136264687822/reviews/" rel="noopener">Все отзывы</a>
+  </div>
+  <div class="reviews-box"><iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/136264687822?comments" title="Отзывы о «Чайный дух» на Яндекс Картах" loading="lazy"></iframe></div>
+</div></section>
+
+<section class="visit dark" id="visit"><div class="wrap">
+  <h2>Как найти</h2>
+  <div class="visit-grid">
+    <div class="visit-info">
+      <p class="visit-addr">Воронеж, ул. Кольцовская, 47</p>
+      <div class="visit-block">
+        <p class="visit-label">Часы работы</p>
+        <ul class="hours"><li>Пн–Чт, Вс 12:00–22:00</li><li>Пт–Сб 12:00–23:00</li></ul>
+      </div>
+      <div class="map"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.660076%2C%22lon%22%3A39.186435%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001060675670%22%7D" title="Чайный дух на карте" loading="lazy"></iframe></div>
+      <div class="visit-block">
+        <p class="visit-label">Телефон</p>
+        <a class="tel" href="tel:+79155429043">+7 (915) 542-90-43</a>
+        <div class="visit-actions">
+          <a class="btn btn-main" href="tel:+79155429043">Позвонить</a>
+          <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2047">Маршрут</a>
+        </div>
+      </div>
+    </div>
+    <div class="visit-more">
+      <div class="visit-block"><p class="visit-label">Соцсети</p><ul class="socials"><li><a href="https://vk.ru/chainiyduh" rel="noopener">ВКонтакте</a></li></ul></div>
+      <div class="visit-block"><p class="visit-label">Отзывы</p><a class="link-u reviews-link" href="https://yandex.ru/maps/org/136264687822/reviews/" rel="noopener">Читать на Яндекс Картах</a></div>
+      <div class="visit-block"><p class="visit-label">Полезно знать</p><dl class="facts"><div><dt>Оплата</dt><dd>наличными, картой, по QR-коду</dd></div></dl></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <strong>Чайный дух</strong>
+  <p>Демо-концепт по открытым данным <a class="link-u" href="https://yandex.ru/maps/org/chayny_dukh/136264687822/" rel="noopener">карточки заведения на карте</a> и сообщества ВКонтакте, не официальный сайт «Чайный дух».</p>
+  <p>Фото: Яндекс Карты</p>
+</div></footer>
+
+<nav class="callbar" aria-label="Быстрые действия">
+  <a class="btn btn-main" href="tel:+79155429043">Позвонить</a>
+  <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB.%20%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2047">Маршрут</a>
+</nav>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // На телефоне нижняя панель не дублирует кнопки блока «Как найти», пока они на экране.
+  const bar = document.querySelector('.callbar');
+  const own = document.querySelector('.visit-actions');
+  if (bar && own && 'IntersectionObserver' in window && matchMedia('(max-width: 599px)').matches) new IntersectionObserver(([e]) => bar.classList.toggle('is-hidden', e.isIntersecting)).observe(own);
+
+  // Ширма: секция стоит, створки расходятся от прокрутки и открывают зал.
+  const screen = document.querySelector('.screen');
+  const leafL = screen?.querySelector('.leaf-l'), leafR = screen?.querySelector('.leaf-r');
+  // Чайная карта: подсветка главы в оглавлении; на телефоне полоска глав сама доезжает до текущей.
+  const chapters = [...document.querySelectorAll('.c-ch')];
+  const links = [...document.querySelectorAll('.c-index a')];
+  const strip = document.querySelector('.c-bar .c-index');
+  let tops = [], on = -1;
+  const lifts = [...document.querySelectorAll('[data-lift]')];
+  const measure = () => { tops = chapters.map((c) => c.getBoundingClientRect().top + scrollY); };
+  const mark = (i) => {
+    if (i === on) return;
+    on = i;
+    links.forEach((a) => a.classList.toggle('is-on', Number(a.dataset.to) === i));
+    const chip = strip?.querySelector(`a[data-to="${i}"]`);
+    if (strip && chip) strip.scrollTo({ left: chip.offsetLeft - 16, behavior: still ? 'auto' : 'smooth' });
+  };
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const vh = innerHeight;
+    if (screen && leafL && screen.classList.contains('is-live')) {
+      const r = screen.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, -r.top / (r.height - vh)));
+      const o = Math.min(1, p / .72);
+      const e = o * o * (3 - 2 * o);
+      leafL.style.transform = `translate3d(${-e * 101}%,0,0)`;
+      leafR.style.transform = `translate3d(${e * 101}%,0,0)`;
+    }
+    if (tops.length) {
+      const y = scrollY + vh * .4;
+      let i = 0;
+      tops.forEach((t, k) => { if (t <= y) i = k; });
+      mark(i);
+    }
+    for (const el of lifts) {
+      const r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+      el.style.transform = `translate3d(0,${(p - .5) * Number(el.dataset.lift)}%,0)`;
+    }
+  };
+  if (links.length) mark(0);
+  if (!still && screen) screen.classList.add('is-live');
+  measure();
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  addEventListener('resize', () => { measure(); update(); });
+  document.fonts?.ready.then(() => { measure(); update(); });
+  addEventListener('load', () => { measure(); update(); });
+  update();
+})();
+</script>
+</body>
+</html>

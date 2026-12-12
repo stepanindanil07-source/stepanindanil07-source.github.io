@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кофе Компас — Белгород</title>
+<meta name="description" content="Кофейня с большой чайной картой. Редкие сорта чая, авторские рафы и десерты.">
+<meta name="theme-color" content="#f5efe6">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/n20-1600.webp" imagesrcset="img/n20-480.webp 480w, img/n20-960.webp 960w, img/n20-1600.webp 1600w" imagesizes="(min-width: 900px) max(40vw, 59vh), max(100vw, 47vh)">
+<style>
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* Направление «Арка и терракота»: сливочный фон, терракота, шалфей, оливковый тёмный; фото в арочных рамках; крупный гротеск. */
+:root{
+  --cream:#f5efe6; --cream-2:#ece2d2; --text:#23221c; --muted:#4d483d; --line:rgba(35,34,28,.16);
+  --clay:#b0482a; --clay-d:#923a20; --compass-b:#22408a; --sage:#bcc6a9; --olive:#2a2c23; --olive-2:#34372c; --on-dark:#f5efe6; --muted-d:#c9c3b2;
+  --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1240px; --pad:clamp(20px,5vw,64px); --sec:clamp(88px,11vw,150px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --gx:clamp(24px,3vw,48px); /* один промежуток у всех сеток: вторые колонки на одной линии (8-я колонка) */
+  --arch:999px 999px 0 0;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--sans);font-weight:700;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,4.4rem);line-height:1;letter-spacing:-.045em}
+h3{font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.15;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 2*var(--pad));margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx)}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--olive);color:var(--on-dark);padding:10px 16px;border-radius:8px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+.reviews-sec :focus-visible,footer :focus-visible,.callbar :focus-visible{outline-color:var(--sage)}
+.strip :focus-visible{outline-color:var(--text)}
+.num{font-variant-numeric:tabular-nums}
+.label{font:600 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* Кнопки: одна пара на всю страницу. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 26px;border-radius:999px;
+  font:600 1rem/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),background-color .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--clay);color:#fff}
+.btn-main:hover{background:var(--clay-d)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:var(--text);color:var(--cream);border-color:var(--text)}
+.on-dark .btn-ghost:hover{background:var(--on-dark);color:var(--olive);border-color:var(--on-dark)}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+.link-u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link-u:hover{background-size:0 1px;background-position:100% 100%}
+
+/* Арка: рамка фото со скруглённым верхом. */
+.arch{position:relative;overflow:hidden;border-radius:var(--arch);background:var(--cream-2);isolation:isolate}
+.arch img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.arch:hover img{transform:scale(1.03)}
+
+/* ── Первый экран ─────────────────────────── */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+.brand{display:flex;align-items:center;gap:12px;font:500 .95rem/1.2 var(--sans)}
+.brand .logo{width:44px;height:44px;border-radius:50%;background:#fff}
+.hero-tel{font:600 1rem/1 var(--sans);text-decoration:none;display:none}
+.hero-body{flex:1;align-items:center;padding-bottom:clamp(32px,5vw,64px)}
+.hero-text{grid-column:1/8}
+.hero h1{font-size:clamp(3.2rem,10.4vw,10rem);line-height:.88;letter-spacing:-.06em;font-weight:800;margin-left:-.05em}
+.hero .lead{font:500 clamp(1.25rem,2.1vw,1.8rem)/1.2 var(--sans);letter-spacing:-.02em;margin-top:clamp(18px,2.4vw,30px);max-width:24ch}
+.hero .tagline{margin-top:16px;max-width:42ch;color:var(--muted);font-size:1.06rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(26px,3vw,38px)}
+.hero-window{grid-column:8/13;position:relative;height:min(78vh,760px)}
+.hero-window .arch{position:absolute;inset:0}
+.hero-window::before{content:"";position:absolute;inset:-14px -14px auto -14px;height:calc(100% + 14px);border:1.5px solid var(--clay);border-bottom:0;border-radius:var(--arch);opacity:.55}
+.win-frame{position:absolute;inset:0;z-index:1}
+/* Мотив «компас» (motif: compass): компас на краю арки, стрелка поворачивается вместе с прокруткой; пунктир маршрута за текстом. */
+.hero{position:relative;overflow:hidden}
+.route{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.route path{fill:none;stroke:var(--clay);stroke-width:1.6;stroke-dasharray:1 9;stroke-linecap:round;opacity:.45}
+.hero-top,.hero-body{position:relative;z-index:1}
+.compass{position:absolute;left:clamp(-72px,-5vw,-40px);bottom:clamp(36px,8vh,90px);width:clamp(104px,10vw,148px);z-index:3;animation:compin 1.4s .5s var(--ease) both}
+.compass .needle{transform-origin:60px 60px;will-change:transform}
+@keyframes compin{from{opacity:0;transform:scale(.6) rotate(-90deg)}to{opacity:1;transform:none}}
+.win-frame img{width:100%;height:100%;object-fit:cover}
+.win-frame[data-frame="0"]{z-index:2}
+.hero-img{position:absolute;inset:0}
+
+/* Вход первого экрана: строки поднимаются, в арке два кадра меню сменяются и арка встаёт на главном фото (до 4 с). */
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes winout{0%,70%{opacity:1}100%{opacity:0}}
+.hero [data-enter]{animation:rise 1s var(--ease) both}
+.hero [data-enter="1"]{animation-delay:.1s}.hero [data-enter="2"]{animation-delay:.25s}
+.hero [data-enter="3"]{animation-delay:.4s}.hero [data-enter="4"]{animation-delay:.55s}
+.hero-window .arch img{animation:settle 3.6s var(--ease) both}
+.win-frame[data-frame="0"]{animation:winout 1.9s linear both}
+.win-frame[data-frame="1"]{animation:winout 3.4s linear both}
+.win-frame{pointer-events:none}
+
+/* ── Полоса главного ─────────────────────── */
+.strip{background:var(--sage)}
+.strip dl{margin-block:0;padding-top:30px;padding-bottom:30px}
+.strip dl>div{grid-column:span 4}
+.strip dt{font:600 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;color:#2f3327}
+.strip dd{margin:0;font-size:1.02rem}
+.strip ul{list-style:none;margin:0;padding:0}
+.strip a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0}
+
+/* ── О месте: текстовая пауза ────────────── */
+.about{padding:var(--sec) 0}
+.about-grid{align-items:end}
+.about-text{grid-column:1/8}
+.about-text p{font:500 clamp(1.45rem,2.5vw,2.25rem)/1.3 var(--sans);letter-spacing:-.025em;margin-top:30px;max-width:28ch}
+.about-photo{grid-column:8/13;aspect-ratio:4/5}
+.about-grid:not(:has(.about-photo)) .about-text{grid-column:1/11}
+.seal{display:flex;align-items:center;gap:14px;margin-top:40px;color:var(--muted);font-size:.95rem}
+.seal img{width:56px;height:56px;border-radius:50%;background:#fff}
+
+/* ── Меню: крупный список, фото позиции в арке справа ── */
+.menu{padding:var(--sec) 0;background:var(--cream-2)}
+.menu-grid{margin-top:clamp(36px,4.5vw,60px);align-items:start}
+.menu-list{grid-column:1/8}
+.menu-grid:not(:has(.pv-frame)) .menu-list{grid-column:1/-1}
+.dishes{list-style:none;margin:0;padding:0;counter-reset:d}
+.dish{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:6px 22px;padding:22px 0;border-top:1px solid var(--line);cursor:default}
+.dish:last-child{border-bottom:1px solid var(--line)}
+.dish-n{font:600 .9rem/1 var(--sans);color:var(--clay-d);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.dish-name{font:700 clamp(1.7rem,3.4vw,3rem)/1.05 var(--sans);letter-spacing:-.04em;transition:color .2s}
+.dish-price{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dish-desc{grid-column:2/-1;color:var(--muted);max-width:52ch}
+.dish-photo{display:none}
+@media (min-width:900px){.dish.has-photo:hover .dish-name{color:var(--clay-d)}}
+.dish.is-on .dish-name{color:var(--clay-d)}
+.dish-photo img{transition:transform .6s var(--ease)}
+.dish.is-on .dish-photo img{transform:scale(1.08)}
+.menu-preview{grid-column:8/13;position:sticky;top:10vh;aspect-ratio:4/5}
+.menu-preview .arch{position:absolute;inset:0}
+.pv-frame{position:absolute;inset:0;opacity:0;transition:opacity .5s var(--ease)}
+.pv-frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);transition:transform 1.2s var(--ease)}
+.pv-frame.is-on{opacity:1}
+.pv-frame.is-on img{transform:none}
+/* Сцена меню (menu_scroll: фото у каждой позиции): позиции идут главами, арка липнет и меняет фото, счётчик 01 / 05. */
+.pv-count{position:absolute;left:50%;bottom:-18px;translate:-50% 0;background:var(--olive);color:var(--on-dark);font:600 1.05rem/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.06em;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.menu-scroll .dish{min-height:46vh;align-content:center;border:0;padding:0}
+.menu-scroll .dish:last-child{border:0}
+.menu-scroll .dish-name{font-size:clamp(2.2rem,5vw,4.6rem)}
+.menu-scroll .dish-n{display:inline-grid;place-items:center;min-width:2.6em;height:2.6em;border-radius:999px;border:1.5px solid var(--clay-d)}
+/* выделение позиции переключается мгновенно: плавная смена от прокрутки читается как проявление (правило скила scroll-reveal) */
+.menu-scroll .dish-name{transition:none}
+.menu-scroll .dish.is-on .dish-n{background:var(--clay-d);color:#fff}
+.menu-scroll .menu-preview{top:12vh;max-height:76vh}
+
+/* ── Фото на всю ширину: пауза ───────────── */
+.wide{position:relative;height:min(86vh,820px);overflow:hidden;background:var(--cream-2)}
+.wide img{width:100%;height:100%;object-fit:cover}
+
+/* ── Галерея: две ленты арок едут навстречу друг другу вместе с прокруткой ── */
+.gallery-sec{padding:var(--sec) 0;overflow:hidden}
+.ribbon-wrap{padding-left:max(var(--pad),(100% - var(--wrap)) / 2)}
+.ribbon{display:grid;gap:clamp(14px,2vw,28px);margin-top:clamp(36px,4.5vw,60px)}
+/* translate −8% + сдвиг прокрутки ±8%: ряд всегда закрывает левый край */
+.ribbon-track{display:flex;gap:clamp(14px,2vw,28px);width:max-content;will-change:transform;translate:-8% 0}
+.ribbon-track:nth-child(2){margin-left:calc(-1 * clamp(80px,12vw,200px))}
+.g-cell{flex:none;width:clamp(200px,22vw,330px);overflow:hidden;border-radius:var(--arch);aspect-ratio:3/4;background:var(--cream-2)}
+.g-cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.g-cell:hover img{transform:scale(1.04)}
+
+/* ── Отзывы: официальный виджет Яндекса ── */
+.reviews-sec{background:var(--olive);color:var(--on-dark);padding:var(--sec) 0}
+.reviews-grid{align-items:start}
+.reviews-side{grid-column:1/7}
+.rating{margin-top:24px;font:500 1.15rem/1.4 var(--sans);color:var(--muted-d)}
+.rating .num{display:block;font:800 clamp(2.3rem,5vw,4.4rem)/1 var(--sans);color:var(--on-dark);letter-spacing:-.06em}
+.reviews-side .btn{margin-top:32px}
+.reviews-box{grid-column:8/13;width:100%;background:#fff;border-radius:18px;overflow:hidden}
+.reviews-frame{display:block;width:100%;height:640px;border:0}
+
+/* ── Как найти ───────────────────────────── */
+.visit{padding:var(--sec) 0}
+.visit-grid{margin-top:clamp(32px,4vw,56px)}
+.visit-info{grid-column:1/7}
+.visit-more{grid-column:8/13;grid-row:1}
+.locations{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.visit-addr{font:600 clamp(1.5rem,2.4vw,2.1rem)/1.2 var(--sans);letter-spacing:-.03em}
+.visit-block{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.visit-more .visit-block:first-child{margin-top:0}
+.visit-label{margin-bottom:12px}
+.visit .hours{list-style:none;margin:0;padding:0;font-size:1.06rem}
+.visit .tel{display:inline-flex;align-items:center;min-height:44px;font:700 clamp(1.4rem,2.2vw,1.8rem)/1.2 var(--sans);text-decoration:none;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.features{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.features li{padding:8px 16px;background:var(--cream-2);border-radius:999px;font-size:.95rem}
+.facts{margin:16px 0 0;display:grid;gap:10px}
+.facts div{display:flex;justify-content:space-between;gap:16px}
+.facts dt{color:var(--muted)}.facts dd{margin:0;text-align:right}
+.socials{list-style:none;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
+.socials a,.reviews-link{display:inline-flex;align-items:center;min-height:44px}
+/* карта — в левой колонке между часами и телефоном */
+.map{margin-top:26px;height:clamp(320px,27vw,390px);border-radius:18px;overflow:hidden;background:var(--cream-2)}
+.map-frame{display:block;width:100%;height:100%;border:0}
+
+/* ── Подвал ──────────────────────────────── */
+footer{background:var(--olive);color:var(--muted-d);padding:56px 0 64px;font-size:.92rem}
+.foot{display:flex;gap:20px;align-items:flex-start}
+.foot .logo{width:44px;height:44px;border-radius:50%;background:#fff;flex:none}
+.foot p+p{margin-top:8px}
+.foot strong{color:var(--on-dark);font:700 1.2rem/1.2 var(--sans);letter-spacing:-.02em;display:block;margin-bottom:10px}
+
+.callbar{display:none}
+
+@media (min-width:900px){
+  .hero-tel{display:inline-flex}
+}
+/* ── Планшет и телефон ───────────────────── */
+@media (max-width:899px){
+  .hero-text,.hero-window,.about-text,.about-photo,.menu-list,.reviews-side,.reviews-box,.visit-info,.visit-more{grid-column:1/-1}
+  .hero-body{align-content:start;row-gap:28px}
+  .hero-window{order:-1;height:min(52svh,560px);margin-top:4px}
+  .hero-window::before{inset:-8px -8px auto -8px;height:calc(100% + 8px)}
+  .compass{left:auto;right:10px;bottom:10px;width:88px}
+  .strip dl>div{grid-column:1/-1}
+  .strip dl{row-gap:16px}
+  .about-photo{order:-1;max-width:440px}
+  .menu-preview{display:none}
+  .menu-scroll .menu-preview{display:block;grid-column:1/-1;grid-row:1;position:sticky;top:10px;z-index:2;aspect-ratio:auto;height:min(44svh,400px);max-height:none;background:var(--cream-2);box-shadow:0 0 0 12px var(--cream-2)}
+  .menu-scroll .menu-list{grid-row:2}
+  .menu-scroll .dish{min-height:32svh}
+  .menu-scroll .dish.has-photo{grid-template-columns:auto 1fr}
+  .menu-scroll .dish-photo{display:none}
+  .pv-count{bottom:12px}
+  .dish{grid-template-columns:auto 1fr;padding:18px 0;align-items:center}
+  .dish.has-photo{grid-template-columns:auto 1fr 64px}
+  .dish-photo{display:block;grid-column:3;grid-row:1;align-self:center;width:64px;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden}
+  .dish-photo img{width:100%;height:100%;object-fit:cover}
+  .dish-n,.dish-name{grid-row:1}
+  .dish-n{grid-column:1}.dish-name{grid-column:2}
+  .dish-price,.dish-desc{grid-column:2/3}
+  .g-cell{width:58vw}
+  .wide{height:62vh}
+  .reviews-box{margin-top:8px}
+  .visit-more{grid-row:auto}
+  .visit-more .visit-block:first-child{margin-top:30px}
+  .map{height:340px}
+}
+@media (max-width:599px){
+  body{font-size:16px;padding-bottom:84px}
+  .hero-actions{display:none}
+  .visit-actions .btn{width:100%}
+  .callbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(42,44,35,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .callbar .btn{flex:1;min-height:50px;color:var(--on-dark)}
+  .callbar .btn-main{color:#fff}
+  .callbar{transition:transform .35s var(--ease),opacity .35s,visibility 0s}
+  .callbar.is-hidden{transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .35s,visibility 0s .35s}
+}
+@media (prefers-reduced-motion:reduce){
+  .compass{animation:none}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .win-frame{display:none}
+}
+</style>
+<style>:root{--cream:#f4ede4;--cream-2:#e9ddcf;--text:#241c18;--muted:#4f4238;--clay:#b3392d;--clay-d:#93291f;--compass-b:#22408a;--sage:#dcc8b4;--olive:#2e2420;--olive-2:#3a2d27;--on-dark:#f4ede4;--muted-d:#d2c4b7}</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/kofe-kompas/"><meta property="og:title" content="Кофе Компас — Белгород"><meta property="og:description" content="Кофейня с большой чайной картой. Редкие сорта чая, авторские рафы и десерты."><meta property="og:image" content="https://stepanindanil07-source.github.io/kofe-kompas/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Первый экран">
+  <svg class="route" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 700C160 640 220 520 380 540S600 760 760 700 900 420 1080 380 1300 300 1460 180"/><path d="M-20 160C120 220 260 120 420 170S640 320 820 250"/></svg>
+  <div class="wrap hero-top">
+    <div class="brand"><span>Белгород</span></div>
+    <a class="hero-tel link num" href="tel:+79623060999">+7 (962) 306-09-99</a>
+  </div>
+  <div class="wrap grid hero-body">
+    <div class="hero-text">
+      <h1 data-enter="1">Кофе Компас</h1>
+      <p class="lead" data-enter="2">Кофейня с большой чайной картой</p>
+      <p class="tagline" data-enter="3">Редкие сорта чая, авторские рафы и десерты.</p>
+      <div class="hero-actions" data-enter="4">
+        <a class="btn btn-main" href="tel:+79623060999">Позвонить</a>
+        <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%2C%2028">Маршрут</a>
+      </div>
+    </div>
+    <div class="hero-window">
+      <div class="arch">
+        <img class="hero-img" src="img/n20-1600.webp" alt="Зал у большого окна: круглый стол с латте, десертом на золотом блюдце и ракушкой, слева комнатные растения" width="1800" height="2400" srcset="img/n20-480.webp 480w, img/n20-960.webp 960w, img/n20-1600.webp 1600w" sizes="(min-width: 900px) max(40vw, 59vh), max(100vw, 47vh)" style="object-position:50% 50%" fetchpriority="high">
+        <div class="win-frame" data-frame="0"><img src="img/n08-1600.webp" srcset="img/n08-480.webp 480w, img/n08-960.webp 960w, img/n08-1600.webp 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Капучино с рисунком-мишкой на пене в тёмной керамической чашке на деревянном столе" width="2298" height="2400" loading="eager" decoding="async"></div>
+      </div>
+      <svg class="compass" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="58" fill="var(--cream)"/><circle cx="60" cy="60" r="54" fill="none" stroke="var(--clay)" stroke-width="1" stroke-dasharray="1 4" opacity=".6"/>
+        <path d="M33 60a27 27 0 0 1 54 0" fill="none" stroke="var(--clay)" stroke-width="8"/>
+        <path d="M87 60a27 27 0 0 1-54 0" fill="none" stroke="var(--compass-b)" stroke-width="8"/>
+        <path d="M60 10l6 19h-12z M10 60l19-6v12z M84 31l-4 9-5-5z M36 31l9 4-5 5z" fill="var(--clay)"/>
+        <path d="M60 110l6-19h-12z M110 60l-19-6v12z M84 89l-9-4 5-5z M36 89l4-9 5 5z" fill="var(--compass-b)"/>
+        <g transform="rotate(38 60 60)"><g class="needle" data-drift="300" data-turn="1">
+          <path d="M60 36l5 24h-10z" fill="var(--clay)"/><path d="M60 84l5-24h-10z" fill="var(--compass-b)"/>
+          <circle cx="60" cy="60" r="2.6" fill="var(--cream)"/>
+        </g></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Главное"><dl class="wrap grid">
+  <div><dt>Часы работы</dt><dd><ul class="hours"><li>Пн–Пт 08:00–21:00</li><li>Сб–Вс 09:00–21:00</li></ul></dd></div>
+  <div><dt>Адрес</dt><dd>ул. Некрасова, 28</dd></div>
+  <div><dt>Телефон</dt><dd><a class="link num" href="tel:+79623060999">+7 (962) 306-09-99</a></dd></div>
+</dl></section>
+
+<section class="about" id="about"><div class="wrap grid about-grid">
+  <div class="about-text">
+    <h2>О кофейне</h2>
+    <p>Здесь можно взять кофе и уйти, а можно остаться на спокойное чаепитие.</p>
+    
+  </div>
+  <div class="about-photo arch"><img src="img/n07-960.webp" srcset="img/n07-480.webp 480w, img/n07-960.webp 960w" sizes="(min-width: 900px) 40vw, 100vw" alt="Столик из спила дерева с букетом веток в вазе, рядом диван с этническим пледом и растения" width="960" height="1280" loading="lazy" decoding="async"></div>
+</div></section>
+
+<section class="menu menu-scroll" id="menu"><div class="wrap">
+  <h2>Что в меню</h2>
+  <div class="grid menu-grid">
+    <div class="menu-list"><ol class="dishes"><li class="dish has-photo" data-dish="0"><span class="dish-photo"><img src="img/n18-480.webp" srcset="img/n18-480.webp 480w, img/n18-960.webp 960w, img/n18-1600.webp 1600w" sizes="(min-width: 900px) 320px, 88px" alt="Латте с рисунком-пером на пене в тёмной чашке с узорным блюдцем" width="1800" height="2400" loading="lazy" decoding="async"></span><span class="dish-n">01</span><span class="dish-name">Классические напитки</span></li><li class="dish has-photo" data-dish="1"><span class="dish-photo"><img src="img/vk57-480.webp" srcset="img/vk57-480.webp 480w, img/vk57-960.webp 960w, img/vk57-1440.webp 1440w" sizes="(min-width: 900px) 320px, 88px" alt="Раф «Ириска» в керамической чашке, рядом ложка варёной сгущёнки и кофейные зёрна" width="1440" height="1766" loading="lazy" decoding="async"></span><span class="dish-n">02</span><span class="dish-name">Авторские рафы</span></li><li class="dish has-photo" data-dish="2"><span class="dish-photo"><img src="img/vk02-480.webp" srcset="img/vk02-480.webp 480w, img/vk02-960.webp 960w, img/vk02-1440.webp 1440w" sizes="(min-width: 900px) 320px, 88px" alt="Заваренный чай в стеклянном чайнике" width="1440" height="1439" loading="lazy" decoding="async"></span><span class="dish-n">03</span><span class="dish-name">Чай и молочные напитки</span></li><li class="dish has-photo" data-dish="3"><span class="dish-photo"><img src="img/n24-480.webp" srcset="img/n24-480.webp 480w, img/n24-806.webp 806w" sizes="(min-width: 900px) 320px, 88px" alt="Витрина с десертами под стеклянными куполами: ягодный торт, эклер, макаронс и шоколадные шарики" width="806" height="1074" loading="lazy" decoding="async"></span><span class="dish-n">04</span><span class="dish-name">Десерты</span></li><li class="dish has-photo" data-dish="4"><span class="dish-photo"><img src="img/vk107-480.webp" srcset="img/vk107-480.webp 480w, img/vk107-960.webp 960w, img/vk107-1440.webp 1440w" sizes="(min-width: 900px) 320px, 88px" alt="Круассаны под стеклянным колпаком на витрине" width="1440" height="1920" loading="lazy" decoding="async"></span><span class="dish-n">05</span><span class="dish-name">Круассаны</span></li></ol></div>
+    <div class="menu-preview" aria-hidden="true"><div class="arch"><div class="pv-frame is-on" data-dish="0"><img src="img/n18-1600.webp" srcset="img/n18-480.webp 480w, img/n18-960.webp 960w, img/n18-1600.webp 1600w" sizes="(min-width: 900px) 34vw, 100vw" alt="Латте с рисунком-пером на пене в тёмной чашке с узорным блюдцем" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="pv-frame" data-dish="1"><img src="img/vk57-1440.webp" srcset="img/vk57-480.webp 480w, img/vk57-960.webp 960w, img/vk57-1440.webp 1440w" sizes="(min-width: 900px) 34vw, 100vw" alt="Раф «Ириска» в керамической чашке, рядом ложка варёной сгущёнки и кофейные зёрна" width="1440" height="1766" loading="lazy" decoding="async"></div><div class="pv-frame" data-dish="2"><img src="img/vk02-1440.webp" srcset="img/vk02-480.webp 480w, img/vk02-960.webp 960w, img/vk02-1440.webp 1440w" sizes="(min-width: 900px) 34vw, 100vw" alt="Заваренный чай в стеклянном чайнике" width="1440" height="1439" loading="lazy" decoding="async"></div><div class="pv-frame" data-dish="3"><img src="img/n24-806.webp" srcset="img/n24-480.webp 480w, img/n24-806.webp 806w" sizes="(min-width: 900px) 34vw, 100vw" alt="Витрина с десертами под стеклянными куполами: ягодный торт, эклер, макаронс и шоколадные шарики" width="806" height="1074" loading="lazy" decoding="async"></div><div class="pv-frame" data-dish="4"><img src="img/vk107-1440.webp" srcset="img/vk107-480.webp 480w, img/vk107-960.webp 960w, img/vk107-1440.webp 1440w" sizes="(min-width: 900px) 34vw, 100vw" alt="Круассаны под стеклянным колпаком на витрине" width="1440" height="1920" loading="lazy" decoding="async"></div></div><p class="pv-count"><span class="pv-now">01</span> / 05</p></div>
+  </div>
+</div></section>
+
+<section class="wide" aria-label="Фото"><img src="img/n03-1600.webp" srcset="img/n03-480.webp 480w, img/n03-960.webp 960w, img/n03-1600.webp 1600w" sizes="(max-width: 899px) max(100vw, 138vh), max(100vw, 191vh)" alt="Солнечный угол зала: фикус в вазоне, живая стена из зелени, большой плюшевый медведь и растения на подставке" width="2400" height="1085" style="object-position:50% 50%" loading="lazy" decoding="async"></section>
+
+<section class="gallery-sec" id="photos"><div class="wrap">
+  <h2>Фото кофейни</h2>
+</div>
+  <div class="ribbon-wrap"><div class="ribbon"><div class="ribbon-track" data-drift="-16"><div class="g-cell"><img src="img/n19-1600.webp" srcset="img/n19-480.webp 480w, img/n19-960.webp 960w, img/n19-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Круглый стол у окна с латте в высоком стакане и голубым моти на золотом блюдце, дальше зал с плетёными креслами" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/n10-960.webp" srcset="img/n10-480.webp 480w, img/n10-960.webp 960w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Высокий фикус и комнатные растения на столике у окна, на стене тени от листьев" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/n14-1600.webp" srcset="img/n14-480.webp 480w, img/n14-960.webp 960w, img/n14-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Нарисованная на стене ветка кофейного дерева над портафильтром и чашкой, слева стеллаж с чаем и кофе, справа барная стойка" width="1805" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/n25-1600.webp" srcset="img/n25-480.webp 480w, img/n25-960.webp 960w, img/n25-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Айс-латте в высоком стакане с розовой трубочкой и розовое моти на золотом блюдце, на фоне кресел с орнаментом" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n19-1600.webp" srcset="img/n19-480.webp 480w, img/n19-960.webp 960w, img/n19-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n10-960.webp" srcset="img/n10-480.webp 480w, img/n10-960.webp 960w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n14-1600.webp" srcset="img/n14-480.webp 480w, img/n14-960.webp 960w, img/n14-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="1805" height="2400" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n25-1600.webp" srcset="img/n25-480.webp 480w, img/n25-960.webp 960w, img/n25-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="1800" height="2400" loading="lazy" decoding="async"></div></div><div class="ribbon-track" data-drift="16"><div class="g-cell"><img src="img/n11-1600.webp" srcset="img/n11-480.webp 480w, img/n11-960.webp 960w, img/n11-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Стеклянный чайник с облепиховым чаем, стаканы с печеньями-предсказаниями и кусок чизкейка на столе в зале" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/n09-960.webp" srcset="img/n09-480.webp 480w, img/n09-960.webp 960w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Напиток с синим и белым слоями в гранёном стакане с чёрной трубочкой на тёмном столе" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/n22-1600.webp" srcset="img/n22-480.webp 480w, img/n22-960.webp 960w, img/n22-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="Витрина с десертами под стеклянными куполами: моти, пирожные и ценники на чёрных табличках" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n11-1600.webp" srcset="img/n11-480.webp 480w, img/n11-960.webp 960w, img/n11-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n09-960.webp" srcset="img/n09-480.webp 480w, img/n09-960.webp 960w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell" aria-hidden="true"><img src="img/n22-1600.webp" srcset="img/n22-480.webp 480w, img/n22-960.webp 960w, img/n22-1600.webp 1600w" sizes="(min-width: 900px) max(22vw, 23vh), 62vw" alt="" width="1800" height="2400" loading="lazy" decoding="async"></div></div></div></div>
+</section>
+
+<section class="reviews-sec on-dark" id="reviews"><div class="wrap grid reviews-grid">
+  <div class="reviews-side">
+    <h2>Что пишут гости</h2>
+    <p class="rating"><span class="num">4,8</span> из 5 на Яндекс Картах, отзывов: 46</p>
+    <a class="btn btn-ghost" href="https://yandex.ru/maps/org/197372612407/reviews/" rel="noopener">Все отзывы</a>
+  </div>
+  <div class="reviews-box"><iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/197372612407?comments" title="Отзывы о «Кофе Компас» на Яндекс Картах" loading="lazy"></iframe></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <h2>Кофейня на Некрасова</h2>
+  <div class="grid visit-grid">
+    <div class="visit-info">
+      <p class="visit-addr">Белгород, ул. Некрасова, 28</p>
+      <div class="visit-block">
+        <p class="label visit-label">Часы работы</p>
+        <ul class="hours"><li>Пн–Пт 08:00–21:00</li><li>Сб–Вс 09:00–21:00</li></ul>
+      </div>
+      <div class="map"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A50.627338%2C%22lon%22%3A36.57953%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22belgorod%22%7D%2C%22org%22%3A%2270000001080682128%22%7D" title="Кофе Компас на карте" loading="lazy"></iframe></div>
+      <div class="visit-block">
+        <p class="label visit-label">Телефон</p>
+        <a class="tel" href="tel:+79623060999">+7 (962) 306-09-99</a>
+        <div class="visit-actions">
+          <a class="btn btn-main" href="tel:+79623060999">Позвонить</a>
+          <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%2C%2028">Маршрут</a>
+        </div>
+      </div>
+    </div>
+    <div class="visit-more"><div class="visit-block"><p class="label visit-label">Другие точки</p><ul class="locations"><li><a class="link-u" href="https://yandex.ru/maps/org/kofe_kompas/231968940498/" rel="noopener">Семейная ул., 33, этаж 1</a></li><li><a class="link-u" href="https://yandex.ru/maps/org/kofe_kompas/125402781665/" rel="noopener">Счастливая ул., 7, посёлок Дубовое, этаж 1</a></li></ul></div><div class="visit-block"><p class="label visit-label">Полезно знать</p><ul class="features"><li>Кофе с собой</li><li>Можно с собакой</li><li>Wi-Fi</li><li>Зарядка для телефона</li></ul><dl class="facts"><div><dt>Оплата</dt><dd>Карта, СБП, QR-код, наличные</dd></div></dl></div><div class="visit-block"><p class="label visit-label">Отзывы</p><a class="link-u reviews-link" href="https://yandex.ru/maps/org/197372612407/reviews/" rel="noopener">Читать на Яндекс Картах</a></div><div class="visit-block"><p class="label visit-label">Соцсети</p><ul class="socials"><li><a href="https://vk.ru/coffee.compass" rel="noopener">ВКонтакте</a></li></ul></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  
+  <div>
+    <strong>Кофе Компас</strong>
+    <p>Демо-концепт по открытым данным <a class="link-u" href="https://yandex.ru/maps/org/kofe_kompas/197372612407/" rel="noopener">карточки заведения на карте</a>, не официальный сайт «Кофе Компас».</p>
+    <p>Фото: Яндекс Карты, ВКонтакте</p>
+  </div>
+</div></footer>
+
+<nav class="callbar" aria-label="Быстрые действия">
+  <a class="btn btn-main" href="tel:+79623060999">Позвонить</a>
+  <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0%2C%2028">Маршрут</a>
+</nav>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = 'IntersectionObserver' in window;
+  // На телефоне нижняя панель не дублирует кнопки блока «Как найти», пока они на экране.
+  const bar = document.querySelector('.callbar');
+  const own = document.querySelector('.visit-actions');
+  if (bar && own && io) new IntersectionObserver(([e]) => bar.classList.toggle('is-hidden', e.isIntersecting)).observe(own);
+  // Меню: в арке справа фото позиции под курсором.
+  const frames = [...document.querySelectorAll('.pv-frame')];
+  if (frames.length) {
+    const dishes = [...document.querySelectorAll('.dish.has-photo')];
+    const show = (i) => {
+      frames.forEach((f) => f.classList.toggle('is-on', f.dataset.dish === i));
+      dishes.forEach((d) => d.classList.toggle('is-on', d.dataset.dish === i));
+    };
+    show(frames[0].dataset.dish);
+    dishes.forEach((d) => d.addEventListener('mouseenter', () => show(d.dataset.dish)));
+    // При прокрутке арка показывает позицию, которая дошла до линии на экране.
+    // Сцена меню (menu_scroll): ещё счётчик 01 / 05 и приглушение остальных позиций; без скрипта всё видно обычным списком.
+    if (io) {
+      const scene = document.querySelector('.menu-scroll');
+      const now = scene?.querySelector('.pv-now');
+      const pick = (i) => { show(i); if (now) now.textContent = String(Number(i) + 1).padStart(2, '0'); };
+      if (scene) { scene.classList.add('is-live'); pick(frames[0].dataset.dish); }
+      const phone = matchMedia('(max-width: 899px)').matches;
+      const o = new IntersectionObserver((es) => {
+        const e = es.filter((x) => x.isIntersecting).pop();
+        if (e) pick(e.target.dataset.dish);
+      }, { rootMargin: scene && phone ? '-66% 0px -30% 0px' : '-45% 0px -45% 0px' });
+      dishes.forEach((d) => o.observe(d));
+    }
+  }
+  // Лента фото: кадры за краем экрана сами не загрузятся (lazy), поэтому грузим всю ленту, когда секция близко.
+  const ribbon = document.querySelector('.ribbon');
+  if (ribbon && io) {
+    const o = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      ribbon.querySelectorAll('img[loading="lazy"]').forEach((i) => { i.loading = 'eager'; });
+      o.disconnect();
+    }, { rootMargin: '800px 0px' });
+    o.observe(ribbon);
+  }
+  // Ленты, которые едут вместе с прокруткой: сдвиг зависит от того, где секция на экране.
+  const drifts = [...document.querySelectorAll('[data-drift]')];
+  if (drifts.length && !still) {
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const vh = innerHeight;
+      for (const el of drifts) {
+        const r = el.parentElement.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) continue;
+        const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+        const k = Number(el.dataset.drift);
+        el.style.transform = el.dataset.turn ? `rotate(${(p - .5) * k}deg)` : `translate3d(${(p - .5) * k}%,0,0)`;
+      }
+    };
+    addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+    addEventListener('resize', update);
+    update();
+  }
+})();
+</script>
+</body>
+</html>

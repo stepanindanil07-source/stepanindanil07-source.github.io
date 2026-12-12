@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Нечайная — Белгород</title>
+<meta name="description" content="Клуб игры Го и чайных церемоний. По воскресеньям в 16:00 открытая встреча клуба: играем в Го бесплатно, можно прийти впервые.">
+<meta name="theme-color" content="#16130f">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/v05-1600.webp" imagesrcset="img/v05-480.webp 480w, img/v05-960.webp 960w, img/v05-1600.webp 1600w" imagesizes="100vw">
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Lora";src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* Направление «Тушь и дерево»: рисовая бумага, тушь, дерево доски, киноварь печати. */
+:root{
+  --paper:#f1ebe0; --paper-2:#e6ddcc; --ink:#16130f; --ink-2:#211c17; --stone:#f6f2ea;
+  --muted:#4a4136; --muted-d:#b9ad9a; --line:rgba(22,19,15,.14); --line-d:rgba(246,242,234,.16);
+  --seal:#a5311d; --seal-d:#8c2716; --wood:#d1aa6c;
+  --serif:"Lora",Georgia,"Times New Roman",serif; --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1240px; --pad:clamp(20px,5vw,64px); --sec:clamp(88px,12vw,160px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --gx:clamp(24px,3vw,48px); /* один промежуток колонок у всех сеток: вторые колонки встают на одни линии */
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.2vw,4.6rem);line-height:1.02;letter-spacing:-.025em}
+h3{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.12;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 2*var(--pad));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:var(--stone);padding:10px 16px;border-radius:4px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
+.hero :focus-visible,.strip :focus-visible,.moment :focus-visible,.reviews-sec :focus-visible,footer :focus-visible,.callbar :focus-visible{outline-color:var(--wood)}
+.num{font-variant-numeric:tabular-nums}
+
+/* Кнопки: одна пара на всю страницу. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 26px;border-radius:999px;
+  font:600 1rem/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),background-color .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--seal);color:#fff}
+.btn-main:hover{background:var(--seal-d)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:var(--stone);color:var(--ink);border-color:var(--stone)}
+.on-paper .btn-ghost:hover{background:var(--ink);color:var(--stone);border-color:var(--ink)}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+.link-u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link-u:hover{background-size:0 1px;background-position:100% 100%}
+
+/* Фото в рамке: лёгкое приближение при наведении. */
+.frame{overflow:hidden;border-radius:4px;background:var(--paper-2)}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.frame:hover img{transform:scale(1.03)}
+
+/* ── Первый экран ─────────────────────────── */
+.hero{position:relative;min-height:calc(100svh - 38px);display:flex;flex-direction:column;color:var(--stone);background:var(--ink);overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(22,19,15,.72) 0%,rgba(22,19,15,.38) 42%,rgba(22,19,15,0) 72%),
+    linear-gradient(180deg,rgba(22,19,15,.55) 0%,rgba(22,19,15,.05) 28%,rgba(22,19,15,.2) 55%,rgba(22,19,15,.9) 100%)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
+.brand{display:flex;align-items:center;gap:12px;font:500 .95rem/1.2 var(--sans);letter-spacing:.02em}
+.brand .logo{width:44px;height:44px;border-radius:50%;background:#fff}
+.hero-tel{font:600 1rem/1 var(--sans);text-decoration:none;display:none}
+.hero-body{margin-top:auto;padding-bottom:clamp(40px,7vw,88px)}
+.hero h1{font-size:clamp(3.4rem,17vw,13.5rem);line-height:.86;letter-spacing:-.045em;font-weight:600;margin-left:-.04em}
+.hero .lead{font:500 clamp(1.25rem,2.4vw,2rem)/1.2 var(--serif);margin-top:clamp(14px,2vw,26px);max-width:30ch}
+.hero .tagline{margin-top:14px;max-width:46ch;color:rgba(246,242,234,.86);font-size:1.06rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,3vw,36px)}
+
+/* Вход первого экрана: один раз при загрузке. */
+@keyframes settle{from{transform:scale(1.09)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-img{animation:settle 2.4s var(--ease) both}
+.hero [data-enter]{animation:rise 1s var(--ease) both}
+.hero [data-enter="1"]{animation-delay:.15s}.hero [data-enter="2"]{animation-delay:.3s}
+.hero [data-enter="3"]{animation-delay:.45s}.hero [data-enter="4"]{animation-delay:.6s}
+
+/* ── Полоса главного ─────────────────────── */
+.strip{background:var(--ink);color:var(--stone)}
+.strip dl{display:grid;grid-template-columns:repeat(3,1fr);margin-block:0;padding-top:28px;padding-bottom:28px;gap:24px}
+.strip dt{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-d);margin-bottom:6px}
+.strip dd{margin:0;font-size:1.02rem}
+.strip ul{list-style:none;margin:0;padding:0}
+.strip a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0}
+
+/* ── О месте ─────────────────────────────── */
+.about{padding:var(--sec) 0}
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:end}
+.about-text{grid-column:1/7}
+.about-text p{font:400 clamp(1.2rem,1.7vw,1.45rem)/1.55 var(--serif);margin-top:28px;max-width:38ch}
+.about-photo{grid-column:7/13;aspect-ratio:4/3}
+.seal{display:flex;align-items:center;gap:14px;margin-top:36px;color:var(--muted);font-size:.95rem}
+.seal img{width:64px;height:64px;mix-blend-mode:multiply;border-radius:50%}
+
+/* ── Момент: воскресный клуб ─────────────── */
+.moment{background:var(--ink-2);color:var(--stone);padding:var(--sec) 0;overflow:hidden}
+.moment-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:center}
+.moment-text{grid-column:1/8}
+.kicker{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d)}
+.moment h2{font-size:clamp(3rem,6.6vw,6.6rem);line-height:.92;letter-spacing:-.04em;margin-top:18px}
+.moment h2 .num{display:block;color:var(--wood);font-variant-numeric:proportional-nums}
+.moment p{margin-top:28px;max-width:40ch;font-size:1.12rem;color:rgba(246,242,234,.86)}
+.moment .btn{margin-top:34px}
+.board{grid-column:8/13;display:none;width:100%;max-width:600px;justify-self:end;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
+body[data-motif="go"] .board{display:block}
+body:not([data-motif="go"]) .moment-text{grid-column:1/11}
+.board .st{transform-box:fill-box;transform-origin:center}
+.board.is-armed .st{opacity:0;transform:scale(1.7)}
+.board.is-in .st{animation:place .55s var(--ease) both;animation-delay:calc(var(--i) * .16s)}
+@keyframes place{0%{opacity:0;transform:scale(1.7)}70%{opacity:1;transform:scale(.94)}100%{opacity:1;transform:scale(1)}}
+
+/* ── Главы ───────────────────────────────── */
+.chapters{padding:var(--sec) 0}
+.chapters-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);margin-top:clamp(40px,5vw,72px)}
+.chapter-media{grid-column:1/7;position:sticky;top:8vh;height:84vh;max-height:760px}
+.chapter-media-item{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease);border-radius:4px;overflow:hidden}
+.chapter-media-item.is-active{opacity:1}
+.chapter-media-item img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.4s var(--ease)}
+.chapter-media-item.is-active img{transform:none}
+.chapter-list{grid-column:7/13}
+.chapter{min-height:72vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0;border-top:1px solid var(--line)}
+.chapter:first-child{border-top:0;padding-top:0;min-height:60vh;justify-content:flex-start}
+.chapter-photo{display:none}
+.chapter-num{font:600 .95rem/1 var(--serif);color:var(--seal);letter-spacing:.06em}
+.chapter h3{margin-top:14px;font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:-.025em}
+.chapter-text{margin-top:16px;font-size:1.12rem;color:var(--muted);max-width:40ch}
+.rows{list-style:none;margin:28px 0 0;padding:0}
+.rows li{padding:16px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.row-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.row-name{font-weight:500}
+.row-price{font:600 1rem/1.3 var(--sans);white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;max-width:45%;white-space:normal}
+.row-desc{color:var(--muted);font-size:.95rem;margin-top:6px;max-width:52ch}
+
+/* ── Чай домой ───────────────────────────── */
+.shop{background:var(--paper-2);padding:var(--sec) 0}
+.shop-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.shop-head .kicker{color:var(--muted)}
+.price-note{margin-top:14px;max-width:60ch;font-size:1rem;line-height:1.5;color:var(--muted)}
+.products{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px)}
+.product-photo{aspect-ratio:1;border-radius:4px;overflow:hidden;background:#fff}
+.product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.product:hover .product-photo img{transform:scale(1.03)}
+.product h3{font-size:1.3rem;margin-top:18px}
+.product p{color:var(--muted);font-size:.95rem;margin-top:8px}
+.product-price{display:inline-block;margin-top:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.shop .rows{margin-top:48px}
+
+/* ── Мозаика ─────────────────────────────── */
+.gallery-sec{padding:var(--sec) 0}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(110px,11vw,160px);gap:clamp(8px,1vw,14px);margin-top:clamp(40px,5vw,64px)}
+.g-cell{overflow:hidden;border-radius:4px;background:var(--paper-2)}
+.g-cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.g-cell:hover img{transform:scale(1.03)}
+.gallery .g-cell:nth-child(1){grid-column:1/6;grid-row:1/4}
+.gallery .g-cell:nth-child(2){grid-column:6/10;grid-row:1/4}
+.gallery .g-cell:nth-child(3){grid-column:10/13;grid-row:1/4}
+.gallery .g-cell:nth-child(4){grid-column:1/8;grid-row:4/6}
+.gallery .g-cell:nth-child(5){grid-column:8/10;grid-row:4/6}
+.gallery .g-cell:nth-child(6){grid-column:10/13;grid-row:4/6}
+.gallery .g-cell:nth-child(7){grid-column:1/4;grid-row:6/9}
+.gallery .g-cell:nth-child(8){grid-column:4/8;grid-row:6/9}
+.gallery .g-cell:nth-child(9){grid-column:8/13;grid-row:6/9}
+
+/* ── Отзывы: официальный виджет Яндекса ── */
+.reviews-sec{background:var(--ink-2);color:var(--stone);padding:var(--sec) 0}
+.reviews-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.reviews-side{grid-column:1/6}
+.rating{margin-top:24px;font:500 1.2rem/1.4 var(--serif);color:var(--muted-d)}
+.rating .num{display:block;font:600 clamp(4rem,8vw,6.5rem)/1 var(--serif);color:var(--stone);letter-spacing:-.03em}
+.reviews-side .btn{margin-top:32px}
+.reviews-box{grid-column:7/13;max-width:760px;width:100%;justify-self:end;background:#fff;border-radius:4px;overflow:hidden}
+.reviews-frame{display:block;width:100%;height:640px;border:0}
+
+/* ── Как найти ───────────────────────────── */
+.visit{padding:var(--sec) 0;background:var(--paper-2)}
+.visit-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);margin-top:clamp(32px,4vw,56px)}
+.visit-info{grid-column:1/6}
+.visit-addr{font:500 clamp(1.5rem,2.4vw,2rem)/1.25 var(--serif);letter-spacing:-.01em}
+.visit-block{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.visit-label{font:600 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.visit .hours{list-style:none;margin:0;padding:0;font-size:1.06rem}
+.visit .tel{display:inline-flex;align-items:center;min-height:44px;font:600 clamp(1.4rem,2.2vw,1.8rem)/1.2 var(--sans);text-decoration:none;font-variant-numeric:tabular-nums}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.features{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.features li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:.95rem}
+.facts{margin:16px 0 0;display:grid;gap:10px}
+.facts div{display:flex;justify-content:space-between;gap:16px}
+.facts dt{color:var(--muted)}.facts dd{margin:0;text-align:right}
+.socials{list-style:none;margin:0;padding:0;display:flex;gap:20px;flex-wrap:wrap}
+.socials a,.reviews-link{display:inline-flex;align-items:center;min-height:44px}
+.map{grid-column:7/13;min-height:520px;border-radius:4px;overflow:hidden;background:var(--paper-2)}
+.map-frame{display:block;width:100%;height:100%;min-height:520px;border:0}
+
+/* ── Подвал ──────────────────────────────── */
+footer{background:var(--ink);color:var(--muted-d);padding:56px 0 64px;font-size:.92rem}
+.foot{display:flex;gap:20px;align-items:flex-start}
+.foot .logo{width:44px;height:44px;border-radius:50%;background:#fff;flex:none}
+.foot p+p{margin-top:8px}
+.foot strong{color:var(--stone);font:600 1.2rem/1.2 var(--serif);display:block;margin-bottom:10px}
+
+.callbar{display:none}
+
+/* ── Компьютер ───────────────────────────── */
+@media (min-width:900px){
+  .hero-tel{display:inline-flex}
+}
+/* ── Планшет и телефон ───────────────────── */
+@media (max-width:899px){
+  .about-text,.about-photo,.moment-text,.board,.chapter-list,.visit-info,.map,.reviews-side,.reviews-box{grid-column:1/-1}
+  .about-photo{order:-1}
+  .board{justify-self:center;max-width:440px;margin-top:16px}
+  .chapter-media{display:none}
+  .chapter,.chapter:first-child{min-height:0;padding:48px 0 8px;border-top:0}
+  .chapter-photo{display:block;aspect-ratio:4/3;border-radius:4px;overflow:hidden;margin-bottom:24px}
+  .chapter-photo img{width:100%;height:100%;object-fit:cover}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:46vw}
+  .gallery .g-cell:nth-child(n){grid-column:auto;grid-row:auto}
+  .gallery .g-cell:nth-child(3n+1){grid-column:1/-1;grid-row:span 1}
+  .strip dl{grid-template-columns:1fr;gap:16px}
+  .map,.map-frame{min-height:380px}
+}
+@media (max-width:599px){
+  body{font-size:16px;padding-bottom:84px}
+  .hero{min-height:calc(100svh - 58px)}
+  .hero-img{scale:var(--z,1)}
+  .hero-actions{display:none}
+  .hero-body{padding-bottom:104px}
+  .moment .btn,.visit-actions .btn{width:100%}
+  .products{gap:32px 14px}
+  .product h3{font-size:1.1rem}
+  .row-head{flex-direction:column;gap:4px}
+  .row-price{text-align:left;max-width:none}
+  .callbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(22,19,15,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .callbar .btn{flex:1;min-height:50px;color:var(--stone)}
+  .callbar .btn-main{color:#fff}
+  .callbar{transition:transform .35s var(--ease),opacity .35s,visibility 0s}
+  .callbar.is-hidden{transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .35s,visibility 0s .35s}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .board.is-armed .st{opacity:1;transform:none}
+}
+</style>
+
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/nechaynaya/"><meta property="og:title" content="Нечайная — Белгород"><meta property="og:description" content="Клуб игры Го и чайных церемоний. По воскресеньям в 16:00 открытая встреча клуба: играем в Го бесплатно, можно прийти впервые."><meta property="og:image" content="https://stepanindanil07-source.github.io/nechaynaya/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body data-motif="go"><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Первый экран">
+  <img class="hero-img" src="img/v05-1600.webp" alt="Партия в Го на деревянной доске, рядом чайный столик с чайником, пиалами и деревянной чашей для камней" width="2102" height="1182" srcset="img/v05-480.webp 480w, img/v05-960.webp 960w, img/v05-1600.webp 1600w" sizes="(max-width: 599px) max(135vw, 313vh), max(100vw, 178vh)" style="object-position:50% 80%;transform-origin:50% 80%;--z:1.35" fetchpriority="high">
+  <div class="wrap hero-top">
+    <div class="brand"><img class="logo" src="img/logo-480.webp" alt="Логотип «Нечайной»: чайник с камнями для Го" width="44" height="44"><span>Белгород</span></div>
+    <a class="hero-tel link" href="tel:+79953406469">+7 (995) 340-64-69</a>
+  </div>
+  <div class="wrap hero-body">
+    <h1 data-enter="1">Нечайная</h1>
+    <p class="lead" data-enter="2">Клуб игры Го и чайных церемоний</p>
+    <p class="tagline" data-enter="3">По воскресеньям в 16:00 открытая встреча клуба: играем в Го бесплатно, можно прийти впервые.</p>
+    <div class="hero-actions" data-enter="4">
+      <a class="btn btn-main" href="tel:+79953406469">Позвонить</a>
+      <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%2C%2083%D0%91%2C%20%D0%A2%D0%A6%20%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%2C%20%D1%8D%D1%82%D0%B0%D0%B6%203">Проложить маршрут</a>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Главное"><dl class="wrap">
+  <div><dt>Часы работы</dt><dd><ul class="hours"><li>Пн выходной</li><li>Вт–Вс 12:00–21:00</li></ul></dd></div>
+  <div><dt>Адрес</dt><dd>ул. Победы, 83Б, ТЦ Лента, этаж 3</dd></div>
+  <div><dt>Телефон</dt><dd><a class="link num" href="tel:+79953406469">+7 (995) 340-64-69</a></dd></div>
+</dl></section>
+
+<section class="about on-paper" id="about"><div class="wrap about-grid">
+  <div class="about-text">
+    <h2>Сначала была чайная</h2>
+    <p>Сначала это была чайная, где иногда играли в настолки. Потом стало понятно, что главное здесь Го, и «Нечайная» стала клубом. Сюда приходят сыграть партию, послушать лекцию, научиться с нуля на курсах или просто посидеть за чаем. Стены зала расписаны вручную горным пейзажем.</p>
+    <div class="seal"><img src="img/logo-480.webp" alt="" width="64" height="64" loading="lazy"><span>«Нечайная», Белгород</span></div>
+  </div>
+  <div class="about-photo frame"><img src="img/v02-1600.webp" srcset="img/v02-480.webp 480w, img/v02-960.webp 960w, img/v02-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" alt="Двое пьют чай за деревянным столом, на стене за ними нарисованы горы" width="2400" height="1800" loading="lazy" decoding="async"></div>
+</div></section>
+
+<section class="moment" id="club"><div class="wrap moment-grid">
+  <div class="moment-text">
+    <span class="kicker">Открытый клуб</span>
+    <h2>Воскресенье <span class="num">16:00</span></h2>
+    <p>Открытая встреча клуба Го: бесплатно и для любого уровня, можно прийти впервые. Чайную церемонию в это время можно заказать со скидкой 20%.</p>
+    <a class="btn btn-main" href="tel:+79953406469">Позвонить в клуб</a>
+  </div>
+  <svg class="board" viewBox="0 0 112 102.7" role="img" aria-label="Доска для Го с камнями">
+    <defs>
+      <linearGradient id="gtop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6b96f"/><stop offset=".55" stop-color="#d09a50"/><stop offset="1" stop-color="#ad7536"/></linearGradient>
+      <linearGradient id="gside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a06a2e"/><stop offset=".25" stop-color="#8a5a26"/><stop offset="1" stop-color="#4e3015"/></linearGradient>
+      <radialGradient id="glight" cx=".25" cy=".15" r=".95"><stop offset="0" stop-color="#fff3d0" stop-opacity=".28"/><stop offset=".55" stop-color="#fff3d0" stop-opacity="0"/><stop offset="1" stop-color="#3b2208" stop-opacity=".32"/></radialGradient>
+      <radialGradient id="gb" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#57514a"/><stop offset=".45" stop-color="#1c1915"/><stop offset="1" stop-color="#040302"/></radialGradient>
+      <radialGradient id="gw" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fffefb"/><stop offset=".6" stop-color="#f1ece2"/><stop offset="1" stop-color="#c9bfae"/></radialGradient>
+      <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .42" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .36  0 0 0 0 .2  0 0 0 0 .05  0 0 0 3.2 -1.25"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+      <filter id="gs" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation=".75"/></filter>
+    </defs>
+    <g transform="translate(2 2)">
+      <path d="M0 90.72 h108 v6.5 q0 1.5 -1.5 1.5 h-105 q-1.5 0 -1.5 -1.5 z" fill="url(#gside)"/>
+      <rect y="90.52" width="108" height=".6" fill="#f3d39a" opacity=".6"/><rect x="0" y="90.72" width="108" height="8" fill="#000" filter="url(#grain)" opacity=".35"/>
+      <g transform="scale(1 0.84)">
+        <rect width="108" height="108" rx="1.2" fill="url(#gtop)"/>
+        <rect width="108" height="108" rx="1.2" fill="#000" filter="url(#grain)" opacity=".55"/>
+        <g stroke="#20140a" stroke-opacity=".78" stroke-linecap="square"><line x1="9" y1="9" x2="99" y2="9" stroke-width="0.55"/><line x1="9" y1="9" x2="9" y2="99" stroke-width="0.55"/><line x1="9" y1="16.5" x2="99" y2="16.5" stroke-width="0.32"/><line x1="16.5" y1="9" x2="16.5" y2="99" stroke-width="0.32"/><line x1="9" y1="24" x2="99" y2="24" stroke-width="0.32"/><line x1="24" y1="9" x2="24" y2="99" stroke-width="0.32"/><line x1="9" y1="31.5" x2="99" y2="31.5" stroke-width="0.32"/><line x1="31.5" y1="9" x2="31.5" y2="99" stroke-width="0.32"/><line x1="9" y1="39" x2="99" y2="39" stroke-width="0.32"/><line x1="39" y1="9" x2="39" y2="99" stroke-width="0.32"/><line x1="9" y1="46.5" x2="99" y2="46.5" stroke-width="0.32"/><line x1="46.5" y1="9" x2="46.5" y2="99" stroke-width="0.32"/><line x1="9" y1="54" x2="99" y2="54" stroke-width="0.32"/><line x1="54" y1="9" x2="54" y2="99" stroke-width="0.32"/><line x1="9" y1="61.5" x2="99" y2="61.5" stroke-width="0.32"/><line x1="61.5" y1="9" x2="61.5" y2="99" stroke-width="0.32"/><line x1="9" y1="69" x2="99" y2="69" stroke-width="0.32"/><line x1="69" y1="9" x2="69" y2="99" stroke-width="0.32"/><line x1="9" y1="76.5" x2="99" y2="76.5" stroke-width="0.32"/><line x1="76.5" y1="9" x2="76.5" y2="99" stroke-width="0.32"/><line x1="9" y1="84" x2="99" y2="84" stroke-width="0.32"/><line x1="84" y1="9" x2="84" y2="99" stroke-width="0.32"/><line x1="9" y1="91.5" x2="99" y2="91.5" stroke-width="0.32"/><line x1="91.5" y1="9" x2="91.5" y2="99" stroke-width="0.32"/><line x1="9" y1="99" x2="99" y2="99" stroke-width="0.55"/><line x1="99" y1="9" x2="99" y2="99" stroke-width="0.55"/></g>
+        <g fill="#24170a" fill-opacity=".75"><circle cx="31.5" cy="31.5" r=".85"/><circle cx="76.5" cy="31.5" r=".85"/><circle cx="54" cy="54" r=".85"/><circle cx="31.5" cy="76.5" r=".85"/><circle cx="76.5" cy="76.5" r=".85"/></g>
+        <rect width="108" height="108" rx="1.2" fill="url(#glight)"/>
+      </g>
+      <g><g class="st" style="--i:0"><ellipse cx="77.10" cy="27.97" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="76.2" cy="27.02" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="76.2" cy="26.67" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="75.10" cy="25.37" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:1"><ellipse cx="32.27" cy="65.41" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="31.37" cy="64.51" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="31.37" cy="64.11" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="30.37" cy="62.91" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:2"><ellipse cx="77.54" cy="65.58" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="76.64" cy="64.63" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="76.64" cy="64.28" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="75.54" cy="62.98" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:3"><ellipse cx="32.30" cy="27.89" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="31.4" cy="26.99" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="31.4" cy="26.59" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="30.40" cy="25.39" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:4"><ellipse cx="32.55" cy="46.68" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="31.65" cy="45.73" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="31.65" cy="45.38" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="30.55" cy="44.08" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:5"><ellipse cx="55.01" cy="27.83" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="54.11" cy="26.93" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="54.11" cy="26.53" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="53.11" cy="25.33" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:6"><ellipse cx="77.59" cy="46.53" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="76.69" cy="45.58" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="76.69" cy="45.23" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="75.59" cy="43.93" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:7"><ellipse cx="47.32" cy="65.66" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="46.42" cy="64.76" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="46.42" cy="64.36" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="45.42" cy="63.16" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:8"><ellipse cx="85.02" cy="52.74" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="84.12" cy="51.79" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="84.12" cy="51.44" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="83.02" cy="50.14" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:9"><ellipse cx="25.01" cy="40.34" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="24.11" cy="39.44" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="24.11" cy="39.04" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="23.11" cy="37.84" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:10"><ellipse cx="62.65" cy="65.71" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="61.75" cy="64.76" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="61.75" cy="64.41" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="60.65" cy="63.11" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:11"><ellipse cx="39.67" cy="52.97" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="38.77" cy="52.07" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="38.77" cy="51.67" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="37.77" cy="50.47" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g><g class="st" style="--i:12"><ellipse cx="70.15" cy="34.16" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="69.25" cy="33.21" rx="3.55" ry="3.3" fill="#020101"/><ellipse cx="69.25" cy="32.86" rx="3.55" ry="3.3" fill="url(#gb)"/><ellipse cx="68.15" cy="31.56" rx="1.25" ry=".8" fill="#fff" opacity=".22"/></g><g class="st" style="--i:13"><ellipse cx="54.99" cy="71.90" rx="3.55" ry="3.3" fill="#1a0f05" opacity=".42" filter="url(#gs)"/><ellipse cx="54.09" cy="71.00" rx="3.55" ry="3.3" fill="#a89c88"/><ellipse cx="54.09" cy="70.6" rx="3.55" ry="3.3" fill="url(#gw)"/><ellipse cx="53.09" cy="69.40" rx="1.5" ry=".9" fill="#fff" opacity=".7"/></g></g>
+    </g>
+  </svg>
+</div></section>
+
+<section class="chapters on-paper" id="what"><div class="wrap">
+  <h2>Доска, лекция, чайник</h2>
+  <div class="chapters-grid">
+    <div class="chapter-media" aria-hidden="true"><div class="chapter-media-item is-active" data-media="0"><img src="img/y15-1280.webp" srcset="img/y15-480.webp 480w, img/y15-960.webp 960w, img/y15-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 112vh), 100vw" alt="Рука ставит камень на доску для Го, на доске уже идёт партия" width="1280" height="960" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="1"><img src="img/y12-1280.webp" srcset="img/y12-480.webp 480w, img/y12-960.webp 960w, img/y12-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 112vh), 100vw" alt="Лекция в зале: ведущий у экрана, слушатели за столами" width="1280" height="960" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="2"><img src="img/y01-960.webp" srcset="img/y01-480.webp 480w, img/y01-960.webp 960w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Глиняные чайники красно-коричневого, чёрного и жёлтого цвета на деревянном чайном столе с прорезной столешницей" width="960" height="1280" style="object-position:50% 60%" loading="lazy" decoding="async"></div></div>
+    <div class="chapter-list"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/y15-1280.webp" srcset="img/y15-480.webp 480w, img/y15-960.webp 960w, img/y15-1280.webp 1280w" sizes="100vw" alt="Рука ставит камень на доску для Го, на доске уже идёт партия" width="1280" height="960" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Сыграть партию</h3><p class="chapter-text">Доски и камни ждут со вторника по воскресенье, пока клуб открыт.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Открытая встреча клуба Го по воскресеньям в 16:00</span><span class="row-price">бесплатно</span></div><p class="row-desc">Для любого уровня игры, можно прийти впервые.</p></li><li><div class="row-head"><span class="row-name">Игра в Го в остальные дни</span><span class="row-price">150 ₽ с человека или входит в заказ чая</span></div></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/y12-1280.webp" srcset="img/y12-480.webp 480w, img/y12-960.webp 960w, img/y12-1280.webp 1280w" sizes="100vw" alt="Лекция в зале: ведущий у экрана, слушатели за столами" width="1280" height="960" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Научиться</h3><p class="chapter-text">Можно начать с нуля, а можно прийти и подтянуть свою игру.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Курсы по игре Го для новичков и продолжающих</span></div><p class="row-desc">Курсы платные, стоимость можно узнать по телефону.</p></li><li><div class="row-head"><span class="row-name">Лекции по Го</span></div></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/y01-960.webp" srcset="img/y01-480.webp 480w, img/y01-960.webp 960w" sizes="100vw" alt="Глиняные чайники красно-коричневого, чёрного и жёлтого цвета на деревянном чайном столе с прорезной столешницей" width="960" height="1280" style="object-position:50% 60%" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Чайная церемония</h3><p class="chapter-text">Можно заказать церемонию, а можно просто чаепитие на одного. Цену уточняйте по телефону.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Чайная церемония</span></div></li><li><div class="row-head"><span class="row-name">Чаепитие «Дун Дин»</span><span class="row-price">350 ₽</span></div><p class="row-desc">Тайваньский улун с гор центрального Тайваня, название переводится как «Замороженная вершина». Чаепитие на одного человека.</p></li></ul></article></div>
+  </div>
+</div></section>
+
+<section class="shop on-paper" id="shop"><div class="wrap">
+  <div class="shop-head">
+    <h2>Чай домой</h2>
+    <span class="kicker">Чай домой · каталог ВКонтакте</span>
+  </div>
+  <p class="price-note">Цены могли измениться, уточняйте по телефону.</p>
+  <ul class="products"><li class="product"><div class="product-photo"><img src="img/t-syan-480.webp" srcset="img/t-syan-480.webp 480w, img/t-syan-960.webp 960w, img/t-syan-1080.webp 1080w" sizes="(min-width: 900px) 25vw, 50vw" alt="Сухой чай Сян Чжэнь: длинные светлые иглы в белой фарфоровой чахэ" width="1080" height="1080" loading="lazy" decoding="async"></div><h3>Сян Чжэнь</h3><p>Красный чай из Юньнани, тонкие скрученные листья с золотистым ворсом. В настое какао, мёд и сухофрукты.</p><span class="product-price">1 000 ₽</span></li><li class="product"><div class="product-photo"><img src="img/t-yue-480.webp" srcset="img/t-yue-480.webp 480w, img/t-yue-960.webp 960w, img/t-yue-1080.webp 1080w" sizes="(min-width: 900px) 25vw, 50vw" alt="Сухой белый чай Юэ Гуан Бай в деревянной чаше, вид сверху" width="1080" height="1080" loading="lazy" decoding="async"></div><h3>Юэ Гуан Бай</h3><p>Белый чай «Лунный свет». Мягкий, без терпкости, с нотами дыни, луговых трав и сливок.</p><span class="product-price">1 950 ₽</span></li><li class="product"><div class="product-photo"><img src="img/t-bilochun-480.webp" srcset="img/t-bilochun-480.webp 480w, img/t-bilochun-761.webp 761w" sizes="(min-width: 900px) 25vw, 50vw" alt="Скрученные тёмно-зелёные листья Билочуня в керамической чахэ" width="761" height="736" loading="lazy" decoding="async"></div><h3>Билочунь, 100 г</h3><p>Зелёный чай из провинции Цзянсу, «Изумрудные спирали весны».</p><span class="product-price">1 200 ₽</span></li><li class="product"><div class="product-photo"><img src="img/t-dunding-480.webp" srcset="img/t-dunding-480.webp 480w, img/t-dunding-960.webp 960w, img/t-dunding-1080.webp 1080w" sizes="(min-width: 900px) 25vw, 50vw" alt="Скрученные в шарики листья улуна Дун Дин на деревянном спиле" width="1080" height="810" loading="lazy" decoding="async"></div><h3>Дун Дин, 100 г</h3><p>Тайваньский улун «Замороженная вершина».</p><span class="product-price">2 000 ₽</span></li></ul>
+  
+</div></section>
+
+<section class="gallery-sec" id="photos"><div class="wrap">
+  <h2>Внутри клуба</h2>
+  <div class="gallery"><div class="g-cell"><img src="img/v17-1600.webp" srcset="img/v17-480.webp 480w, img/v17-960.webp 960w, img/v17-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Сухой чай в белой фарфоровой чахэ на резном чайном столе, рядом камни для Го и глиняные пиалы" width="2067" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y05-1067.webp" srcset="img/y05-480.webp 480w, img/y05-960.webp 960w, img/y05-1067.webp 1067w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чёрные и белые камни для Го высыпаны из двух тканевых мешочков на деревянную доску с выжженным логотипом в виде чайника" width="1067" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y10-960.webp" srcset="img/y10-480.webp 480w, img/y10-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Пиалы с разными сортами сухого чая на деревянной подставке" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y04-1280.webp" srcset="img/y04-480.webp 480w, img/y04-960.webp 960w, img/y04-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 92vw" alt="Скрученные листья улуна в деревянной чаше на тёмном фоне" width="1280" height="847" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y13-960.webp" srcset="img/y13-480.webp 480w, img/y13-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Партия в Го на доске с логотипом «Нечайной», игрок думает над ходом" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y07-1065.webp" srcset="img/y07-480.webp 480w, img/y07-960.webp 960w, img/y07-1065.webp 1065w" sizes="(min-width: 900px) 50vw, 92vw" alt="Заваренные зелёные чайные листья в тёмном глиняном чайнике с рисунком бамбука, рядом пиала с глазурью" width="1065" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/v22-960.webp" srcset="img/v22-480.webp 480w, img/v22-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал с красным диваном у большого окна, за окном зима" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y09-1117.webp" srcset="img/y09-480.webp 480w, img/y09-960.webp 960w, img/y09-1117.webp 1117w" sizes="(min-width: 900px) 50vw, 92vw" alt="Партия в Го на светлой деревянной доске, рядом чаши с чёрными и белыми камнями" width="1117" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/v14-960.webp" srcset="img/v14-480.webp 480w, img/v14-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Полки с чайниками, пиалами и посудой для чая" width="960" height="1280" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+
+
+<section class="visit on-paper" id="visit"><div class="wrap">
+  <h2>Третий этаж «Ленты»</h2>
+  <div class="visit-grid">
+    <div class="visit-info">
+      <p class="visit-addr">Белгород, ул. Победы, 83Б, ТЦ Лента, этаж 3</p>
+      <div class="visit-block">
+        <p class="visit-label">Часы работы</p>
+        <ul class="hours"><li>Пн выходной</li><li>Вт–Вс 12:00–21:00</li></ul>
+      </div>
+      <div class="visit-block">
+        <p class="visit-label">Телефон</p>
+        <a class="tel" href="tel:+79953406469">+7 (995) 340-64-69</a>
+        <div class="visit-actions">
+          <a class="btn btn-main" href="tel:+79953406469">Позвонить</a>
+          <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%2C%2083%D0%91%2C%20%D0%A2%D0%A6%20%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%2C%20%D1%8D%D1%82%D0%B0%D0%B6%203">Маршрут</a>
+        </div>
+      </div>
+      <div class="visit-block">
+        <p class="visit-label">Полезно знать</p>
+        <ul class="features"><li>Магазин чая</li><li>Wi-Fi</li><li>Парковка</li></ul>
+        <dl class="facts"><div><dt>Средний счёт</dt><dd>от 500 ₽</dd></div><div><dt>Оплата</dt><dd>СБП, карта, QR-код, наличные, перевод</dd></div></dl>
+      </div>
+      <div class="visit-block">
+        <p class="visit-label">Отзывы</p>
+        <a class="link-u reviews-link" href="https://yandex.ru/maps/org/22250908720/reviews/" rel="noopener">Читать на Яндекс Картах</a>
+      </div>
+      <div class="visit-block">
+        <p class="visit-label">Соцсети</p>
+        <ul class="socials"><li><a href="https://vk.ru/gonechaynaya" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/GOLIFE31" rel="noopener">Telegram</a></li></ul>
+      </div>
+    </div>
+    <div class="map"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A50.592351%2C%22lon%22%3A36.580211%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22belgorod%22%7D%2C%22org%22%3A%2270000001110787806%22%7D" title="Нечайная на карте" loading="lazy"></iframe></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <img class="logo" src="img/logo-480.webp" alt="" width="44" height="44" loading="lazy">
+  <div>
+    <strong>Нечайная</strong>
+    <p>Демо-концепт по открытым данным <a class="link-u" href="https://yandex.ru/maps/org/nechaynaya/22250908720/" rel="noopener">карточки заведения на карте</a>, не официальный сайт «Нечайная».</p>
+    <p>Фото: ВКонтакте, Яндекс Карты</p>
+  </div>
+</div></footer>
+
+<nav class="callbar" aria-label="Быстрые действия">
+  <a class="btn btn-main" href="tel:+79953406469">Позвонить</a>
+  <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%2C%20%D1%83%D0%BB.%20%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B%2C%2083%D0%91%2C%20%D0%A2%D0%A6%20%D0%9B%D0%B5%D0%BD%D1%82%D0%B0%2C%20%D1%8D%D1%82%D0%B0%D0%B6%203">Маршрут</a>
+</nav>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = 'IntersectionObserver' in window;
+  // На телефоне нижняя панель не дублирует кнопки блока «Как найти», пока они на экране.
+  const bar = document.querySelector('.callbar');
+  const own = document.querySelector('.visit-actions');
+  if (bar && own && io) new IntersectionObserver(([e]) => bar.classList.toggle('is-hidden', e.isIntersecting)).observe(own);
+  // Камни ложатся на доску, когда секция показалась.
+  const board = document.querySelector('.board');
+  if (board && io && !still && getComputedStyle(board).display !== 'none') {
+    board.classList.add('is-armed');
+    const o = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting)) { board.classList.add('is-in'); o.disconnect(); }
+    }, { threshold: 0.4 });
+    o.observe(board);
+  }
+  // Липкое фото глав меняется вместе с главой.
+  const media = [...document.querySelectorAll('.chapter-media-item')];
+  if (media.length && io) {
+    const o = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) {
+        const i = e.target.dataset.chapter;
+        media.forEach((m) => m.classList.toggle('is-active', m.dataset.media === i));
+      }
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('.chapter').forEach((c) => o.observe(c));
+  }
+})();
+</script>
+</body>
+</html>

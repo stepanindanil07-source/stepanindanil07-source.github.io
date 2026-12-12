@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Прока Чай — Воронеж</title>
+<meta name="description" content="Чайная и магазин посуды. Чай с собой, подарочные наборы и керамическая посуда.">
+<meta name="theme-color" content="#100d0b">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/y21-1600.webp" imagesrcset="img/y21-480.webp 480w, img/y21-960.webp 960w, img/y21-1600.webp 1600w" imagesizes="(max-width: 599px) max(100vw, 174vh), max(100vw, 134vh)">
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Lora";src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* Направление «Мандала»: от вывески и упаковки бренда. Тёплый чёрный, оранжевый букв вывески,
+   крафт подарочных коробок; круглый медальон с лучами, как монах на логотипе. Onest — всё, Lora — курсивные подписи. */
+:root{
+  --black:#100d0b; --black-2:#1b1714; --black-3:#2a231e;
+  --orange:#e8692a; --orange-hi:#ff8c42; --orange-d:#a8430f;
+  --cream:#f4ece1; --cream-2:#eadfcf; --kraft:#c9a77c;
+  --ink:#16110e; --muted:#4d4239; --muted-d:#c9b8a6;
+  --line:rgba(22,17,14,.14); --line-d:rgba(244,236,225,.14);
+  --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Lora",Georgia,"Times New Roman",serif;
+  --wrap:1240px; --pad:clamp(20px,5vw,64px); --sec:clamp(88px,12vw,160px);
+  --ease:cubic-bezier(.2,.7,.2,1); --gx:clamp(24px,3vw,48px);
+  --medal:clamp(150px,17vw,260px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--black);color:var(--cream);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--sans);font-weight:800;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,4.4rem);line-height:.98;letter-spacing:-.035em}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 2*var(--pad));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--orange);color:var(--black);padding:10px 16px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--orange-hi);outline-offset:3px}
+.light :focus-visible,.hot :focus-visible{outline-color:var(--black)}
+.light{background:var(--cream);color:var(--ink)}
+.hot{background:var(--orange);color:var(--black)}
+.num{font-variant-numeric:tabular-nums}
+.kicker{font:600 .78rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d)}
+.light .kicker{color:var(--muted)}
+.note{font:italic 400 1.02rem/1.5 var(--serif);color:var(--muted-d);max-width:46ch}
+.light .note{color:var(--muted)}
+
+/* Кнопки: оранжевая плашка и контур. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 28px;border-radius:999px;
+  font:700 1rem/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),background-color .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--orange);color:var(--black)}
+.btn-main:hover{background:var(--orange-hi)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:var(--cream);color:var(--black);border-color:var(--cream)}
+.light .btn-main,.hot .btn-main{background:var(--black);color:var(--cream)}
+.light .btn-main:hover,.hot .btn-main:hover{background:var(--black-3)}
+.light .btn-ghost:hover,.hot .btn-ghost:hover{background:var(--black);color:var(--cream);border-color:var(--black)}
+.link{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease);padding-bottom:2px}
+.link:hover{background-size:100% 1px}
+.link-u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .3s var(--ease)}
+.link-u:hover{background-size:0 1px;background-position:100% 100%}
+
+/* Лучи вокруг медальона: кольца из штрихов, как ореол монаха на логотипе. */
+.rays{position:absolute;pointer-events:none;overflow:visible}
+.rays circle{fill:none}
+.rays .r1{stroke:var(--orange);stroke-width:26;stroke-dasharray:1.5 7.4}
+.rays .r2{stroke:var(--orange);stroke-opacity:.45;stroke-width:12;stroke-dasharray:.9 8;stroke-dashoffset:4.45}
+.rays .r3{stroke:var(--orange);stroke-width:.7}
+.rays .r4{stroke:var(--orange);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:0 9.42}
+@keyframes turn{to{transform:rotate(360deg)}}
+.rays .spin{transform-origin:0 0;animation:turn 90s linear infinite}
+
+/* ── Первый экран: название как на вывеске, медальон зала между словами ── */
+.hero{position:relative;background:var(--black)}
+.hero-stage{position:relative;min-height:calc(100svh - 34px);display:flex;flex-direction:column;overflow:hidden;padding:24px var(--pad) clamp(28px,4vw,48px)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;width:min(var(--wrap),100%);margin-inline:auto;position:relative;z-index:3}
+.place{font:600 .82rem/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d)}
+.hero-tel{font:600 1rem/1 var(--sans);text-decoration:none;font-variant-numeric:tabular-nums}
+.sign{flex:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:calc(var(--medal) * .36);margin:clamp(24px,4vh,48px) 0;position:relative}
+.sign h1{display:contents}
+.word{position:relative;z-index:1;font:800 clamp(3.4rem,9.4vw,10.4rem)/.86 var(--sans);letter-spacing:-.03em;text-transform:uppercase;color:var(--orange);will-change:transform,opacity}
+.word-a{justify-self:end;order:1}
+.word-b{justify-self:start;order:3}
+.medal-slot{position:relative;width:var(--medal);aspect-ratio:1;z-index:2;order:2}
+.medal-slot .rays{left:50%;top:50%;width:calc(var(--medal) * 1.62);height:calc(var(--medal) * 1.62);margin:calc(var(--medal) * -.81) 0 0 calc(var(--medal) * -.81);will-change:transform,opacity}
+.medal{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--black-3);box-shadow:0 0 0 2px var(--black),0 0 0 3.5px var(--orange);will-change:transform}
+.medal-in{position:absolute;inset:0}
+.medal img{width:100%;height:100%;object-fit:cover}
+.hero-foot{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px var(--gx);width:min(var(--wrap),100%);margin-inline:auto}
+.hero .lead{font:700 clamp(1.25rem,1.9vw,1.6rem)/1.25 var(--sans);max-width:28ch;text-wrap:balance}
+.hero .tagline{margin-top:10px;max-width:46ch;color:var(--muted-d);font-size:1.06rem;text-wrap:pretty}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.hero-rate{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:.95rem;color:var(--muted-d)}
+.hero-rate b{color:var(--orange);font:800 1.15rem/1 var(--sans)}
+/* Подпись к залу: видна, когда медальон раскрылся на весь экран (без движения — отдельной полосой). */
+.hero-cap{position:relative;z-index:4;padding:clamp(40px,6vw,72px) 0;background:var(--black-2)}
+.hero-cap h2{max-width:14ch;color:var(--cream)}
+.hero-cap p{margin-top:16px;max-width:40ch;font-size:clamp(1.05rem,1.4vw,1.25rem)}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes medal{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes glow{from{opacity:0;transform:scale(.8) rotate(-30deg)}to{opacity:1;transform:none}}
+.medal-slot{animation:medal 1.1s var(--ease) .1s both}
+.medal-slot .rays .burst{animation:glow 1.6s var(--ease) .35s both;transform-origin:0 0}
+.word-a .w-in,.word-b .w-in{display:inline-block;animation:rise 1s var(--ease) both}
+.word-b .w-in{animation-delay:.14s}
+.hero [data-enter]{animation:rise .9s var(--ease) both}
+.hero [data-enter="1"]{animation-delay:.5s}.hero [data-enter="2"]{animation-delay:.65s}.hero [data-enter="3"]{animation-delay:.8s}
+
+/* Сцена от прокрутки: экран стоит, медальон растёт и открывает зал, слова расходятся. */
+.hero.is-live{height:220svh}
+.hero.is-live .hero-stage{position:sticky;top:0;height:100svh;min-height:0;padding-bottom:calc(clamp(28px,4vw,48px) + 34px)}
+/* +34px: при загрузке над экраном плашка демо-концепта, низ экрана не должен уходить за край */
+.hero.is-live .medal-in{inset:auto;left:50%;top:50%;width:100vw;height:100svh;margin:-50svh 0 0 -50vw;will-change:transform}
+.hero.is-live .hero-cap{position:absolute;left:0;right:0;bottom:0;padding:0 0 clamp(36px,6vw,80px);background:none;opacity:0;pointer-events:none;
+  text-shadow:0 2px 20px rgba(10,8,6,.75),0 0 2px rgba(10,8,6,.5)}
+.hero.is-live .hero-cap::before{content:"";position:absolute;inset:-60% 0 0;background:linear-gradient(180deg,rgba(16,13,11,0),rgba(16,13,11,.55) 45%,rgba(16,13,11,.9));z-index:-1}
+.hero.is-live .hero-cap.is-on{pointer-events:auto}
+.is-gone{pointer-events:none}
+
+/* ── Полоса главного ─────────────────────── */
+.strip dl{display:grid;grid-template-columns:repeat(3,1fr);margin-block:0;padding-block:24px;gap:24px}
+.strip dt{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+.strip dd{margin:0;font-size:1.04rem;font-weight:500}
+.strip ul{list-style:none;margin:0;padding:0}
+.strip a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0}
+
+/* ── Чай: циферблат стоит, позиции листаются ── */
+.dial-sec{padding:var(--sec) 0}
+.dial-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.dial-side{grid-column:1/6;position:sticky;top:max(24px,calc(50vh - 260px))}
+.dial{position:relative;width:min(100%,440px);aspect-ratio:1;margin-inline:auto}
+.dial .rays{inset:0;width:100%;height:100%}
+.dial .rays .r1,.dial .rays .r4{stroke:var(--ink)}
+.dial .rays .r2,.dial .rays .r3{stroke:var(--orange-d)}
+.dial-turn{position:absolute;inset:0;will-change:transform}
+.dial-face{position:absolute;inset:23%;border-radius:50%;background:var(--black);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 2px var(--cream),0 0 0 3.5px var(--orange-d)}
+.dial-n{font:700 .82rem/1 var(--sans);letter-spacing:.14em;color:var(--muted-d);font-variant-numeric:tabular-nums}
+.dial-price{margin-top:8px;font:800 clamp(2rem,3.6vw,3.1rem)/1 var(--sans);letter-spacing:-.03em;color:var(--orange);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dial-unit{margin-top:8px;font:italic 400 1rem/1.2 var(--serif);color:var(--muted-d);min-height:1.2em}
+.dial-face .swap{transition:opacity .25s,transform .35s var(--ease)}
+.dial-face.is-swap .swap{opacity:0;transform:translateY(8px)}
+.dial-body{grid-column:7/13}
+.dial-body .note{margin-top:20px}
+.d-list{list-style:none;margin:clamp(28px,3vw,44px) 0 0;padding:0;border-top:1px solid var(--line)}
+.d-row{position:relative;padding:18px 0;border-bottom:1px solid var(--line);transition:color .25s}
+.d-row::before{content:"";position:absolute;left:-26px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--orange-d);transform:scale(0);transition:transform .35s var(--ease)}
+.d-row.is-on .d-n{color:var(--orange-d)}
+.d-row.is-on::before{transform:scale(1)}
+.d-line{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:4px 16px}
+.d-n{font:700 .8rem/1 var(--sans);letter-spacing:.1em;color:var(--muted);font-variant-numeric:tabular-nums}
+.d-name{font:600 clamp(1.08rem,1.4vw,1.24rem)/1.3 var(--sans)}
+.d-unit{grid-column:2;grid-row:2;font:italic 400 .95rem/1.3 var(--serif);color:var(--muted)}
+.d-price{grid-column:3;grid-row:1;width:7.4ch;text-align:right;font:800 1.18rem/1 var(--sans);white-space:nowrap;font-variant-numeric:tabular-nums}
+.d-desc{margin:4px 0 0 calc(2ch + 16px);font-size:.95rem;color:var(--muted)}
+.dial-body .btn{margin-top:32px}
+
+/* ── Что ещё: список и предметы в круглых рамках ── */
+.more{padding:var(--sec) 0;overflow:hidden}
+.more-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:center}
+.more-head{grid-column:1/6}
+.more-grid>.shelf{grid-column:6/13}
+.more .features{list-style:none;margin:clamp(28px,3vw,40px) 0 0;padding:0}
+.more .features li{display:flex;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid var(--line-d);font:600 clamp(1.15rem,1.7vw,1.5rem)/1.3 var(--sans);transition:color .25s,transform .35s var(--ease)}
+.more .features li:last-child{border-bottom:1px solid var(--line-d)}
+.more .features li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(232,105,42,.22);transform:translateY(-3px)}
+.more .features li:hover{color:var(--orange);transform:translateX(6px)}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,32px);padding:4% 0 14% 6%}
+.sh-cell{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--black-3);box-shadow:0 0 0 2px var(--black),0 0 0 3.5px rgba(232,105,42,.7)}
+.sh-cell:nth-child(3n+2){transform:translateY(34%)}
+.sh-cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.sh-cell:hover img{transform:scale(1.07)}
+.sh-cell:nth-child(n+7){display:none}
+
+/* ── Галерея: колонки, фото в своей пропорции ── */
+.gallery-sec{padding:var(--sec) 0}
+.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:24px}
+.gallery-head .kicker{white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(12,clamp(54px,5.6vw,82px));gap:clamp(12px,1.4vw,20px);margin-top:clamp(40px,5vw,64px)}
+/* Колонки по 12 рядов: у каждой свой ритм высот, но низ у всех на одной линии. */
+.g-cell{position:relative;border-radius:18px;overflow:hidden;background:var(--cream-2)}
+.g-cell img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.g-cell:hover img{transform:scale(1.04)}
+.gallery .g-cell:nth-child(1){grid-area:1/1/4/2}
+.gallery .g-cell:nth-child(2){grid-area:1/2/6/3}
+.gallery .g-cell:nth-child(3){grid-area:1/3/5/4}
+.gallery .g-cell:nth-child(4){grid-area:4/1/9/2}
+.gallery .g-cell:nth-child(5){grid-area:5/3/9/4}
+.gallery .g-cell:nth-child(6){grid-area:6/2/10/3}
+.gallery .g-cell:nth-child(7){grid-area:9/1/13/2}
+.gallery .g-cell:nth-child(8){grid-area:9/3/13/4}
+.gallery .g-cell:nth-child(9){grid-area:10/2/13/3}
+.g-cell:nth-child(n+10){display:none}
+
+/* ── Отзывы: оранжевое поле и официальный виджет Яндекса ── */
+.reviews-sec{padding:var(--sec) 0}
+.reviews-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);align-items:start}
+.reviews-side{grid-column:1/6}
+.rating{margin-top:28px;font-size:1.1rem;font-weight:500}
+.rating .num{display:block;font:800 clamp(2.3rem,5vw,4.4rem)/.9 var(--sans);letter-spacing:-.035em;margin-bottom:12px}
+.reviews-side .btn{margin-top:32px}
+.reviews-box{grid-column:7/13;max-width:760px;width:100%;justify-self:end;background:#fff;border-radius:18px;overflow:hidden}
+.reviews-frame{display:block;width:100%;height:640px;border:0}
+
+/* ── Как найти ───────────────────────────── */
+.visit{padding:var(--sec) 0}
+.visit-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gx);margin-top:clamp(32px,4vw,56px)}
+.visit-info{grid-column:1/7}
+.visit-more{grid-column:8/13;grid-row:1}
+.visit-addr{font:700 clamp(1.5rem,2.4vw,2rem)/1.2 var(--sans);letter-spacing:-.02em}
+.visit-block{margin-top:32px;padding-top:24px;border-top:1px solid var(--line-d)}
+.visit-label{font:700 .76rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:12px}
+.visit .hours{list-style:none;margin:0;padding:0;font-size:1.06rem}
+.visit .tel{display:inline-flex;align-items:center;min-height:44px;font:800 clamp(1.4rem,2.2vw,1.8rem)/1.2 var(--sans);text-decoration:none;font-variant-numeric:tabular-nums}
+.visit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.socials{list-style:none;margin:0;padding:0;display:flex;gap:8px 20px;flex-wrap:wrap}
+.socials a,.reviews-link{display:inline-flex;align-items:center;min-height:44px}
+.facts{margin:0}
+.facts div+div{margin-top:12px}
+.facts dt{font-size:.9rem;color:var(--muted-d)}
+.facts dd{margin:2px 0 0}
+.map{margin-top:28px;height:clamp(320px,27vw,390px);overflow:hidden;border-radius:18px;background:var(--black-2);border:1px solid var(--line-d)}
+.map-frame{display:block;width:100%;height:100%;border:0}
+.door{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--black-2)}
+.door img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.door:hover img{transform:scale(1.03)}
+.visit-more .visit-block:first-of-type{margin-top:32px}
+
+/* ── Подвал ──────────────────────────────── */
+footer{background:var(--black);color:var(--muted-d);padding:56px 0 64px;font-size:.92rem;border-top:1px solid var(--line-d)}
+footer p+p{margin-top:8px}
+footer strong{color:var(--orange);font:800 1.5rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:-.01em;display:block;margin-bottom:12px}
+
+.callbar{display:none}
+
+@media (max-width:899px){
+  :root{--medal:clamp(118px,36vw,220px)}
+  .sign{grid-template-columns:auto 1fr;grid-template-areas:"a a" "m b";justify-items:start;gap:clamp(14px,4vw,28px) clamp(18px,5vw,32px);align-content:center}
+  .word{font-size:clamp(3rem,19vw,8rem)}
+  .word-a{grid-area:a;justify-self:start}
+  .medal-slot{grid-area:m;margin-left:max(0px,calc(var(--medal) * .32 - var(--pad)))}
+  .word-b{grid-area:b;justify-self:start}
+  .hero-foot{grid-template-columns:1fr}
+  .hero-actions{justify-content:flex-start}
+  .dial-side,.dial-body,.more-head,.shelf,.visit-info,.visit-more,.reviews-side,.reviews-box{grid-column:1/-1}
+  .more-grid{display:flex;flex-direction:column;align-items:stretch}
+  .more-head{display:contents}
+  .more-head h2{order:1}
+  .more-grid>.shelf{order:2;margin-top:32px;padding:0 0 12%}
+  .more .features{order:3;margin-top:8px}
+  .d-row::before{left:-14px;width:8px;height:8px;margin-top:-4px}
+  .visit-more{grid-row:auto}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-template-rows:none;grid-auto-rows:46vw}
+  .gallery .g-cell:nth-child(n){grid-area:auto}
+  .gallery .g-cell:nth-child(3n+1),.gallery .g-cell:nth-child(3n+2):last-child{grid-column:1/-1}
+  .gallery-head{flex-direction:column;align-items:start}
+  .strip dl{grid-template-columns:1fr;gap:16px}
+  .map{height:340px}
+  .door{aspect-ratio:4/3;margin-top:32px}
+  /* Циферблат на телефоне: липкая полоска с маленьким кругом и ценой текущей позиции. */
+  .dial-side{position:sticky;top:0;z-index:5;order:2;margin:24px calc(-1 * var(--pad)) 0;padding:10px var(--pad);background:rgba(244,236,225,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .dial{width:auto;aspect-ratio:auto;display:flex;align-items:center;gap:16px;margin:0}
+  .dial .rays,.dial-turn{display:none}
+  .dial-face{position:static;flex-direction:row;gap:14px;background:none;color:var(--ink);box-shadow:none;justify-content:flex-start;text-align:left}
+  .dial-n{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--black);color:var(--orange);box-shadow:0 0 0 2px var(--cream),0 0 0 3.5px var(--orange-d)}
+  .dial-price{margin:0;font-size:1.6rem;color:var(--ink)}
+  .dial-unit{margin:0;color:var(--muted)}
+  .dial-grid{display:flex;flex-direction:column;align-items:stretch}
+  .dial-of{display:none}
+  .dial-body{display:contents}
+  .dial-body h2{order:1}
+  .dial-body .note{order:1}
+  .d-list{order:3}
+  .dial-body .btn{order:4;align-self:flex-start}
+}
+@media (max-width:599px){
+  body{font-size:16px;padding-bottom:84px}
+  .hero-stage{min-height:calc(100svh - 52px)}
+  .hero-tel,.hero-actions{display:none}
+  .hero-foot{padding-bottom:76px}
+  .hero.is-live .hero-stage{padding-bottom:58px}
+  .hero.is-live .hero-cap{padding-bottom:108px}
+  .visit-actions .btn{width:100%}
+  .d-price{font-size:1.06rem}
+  .callbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(16,13,11,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line-d)}
+  .callbar .btn{flex:1;min-width:0;padding-inline:12px;min-height:50px}
+  .callbar .btn-ghost{color:var(--cream)}
+  .callbar{transition:transform .35s var(--ease),opacity .35s,visibility 0s}
+  .callbar.is-hidden{transform:translateY(110%);opacity:0;visibility:hidden;transition:transform .35s var(--ease),opacity .35s,visibility 0s .35s}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/proka-chay/"><meta property="og:title" content="Прока Чай — Воронеж"><meta property="og:description" content="Чайная и магазин посуды. Чай с собой, подарочные наборы и керамическая посуда."><meta property="og:image" content="https://stepanindanil07-source.github.io/proka-chay/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Первый экран">
+  <div class="hero-stage">
+    <div class="hero-top" data-fade>
+      <span class="place">Воронеж · Левобережный район</span>
+      <a class="hero-tel link" href="tel:+79192318004">+7 (919) 231-80-04</a>
+    </div>
+    <div class="sign">
+      <h1><span class="word word-a"><span class="w-in">Прока</span></span> <span class="word word-b"><span class="w-in">Чай</span></span></h1>
+      <div class="medal-slot">
+        <svg class="rays" viewBox="-100 -100 200 200" aria-hidden="true"><g class="burst"><g class="spin">
+          <circle class="r1" r="71"/><circle class="r2" r="66"/><circle class="r3" r="57"/><circle class="r4" r="92"/>
+        </g></g></svg>
+        <div class="medal"><div class="medal-in"><img src="img/y21-1600.webp" alt="Зал чайной: стена с фотографиями в рамках, красный фонарь, синий веер, диван и столы с чайными досками на ковре" width="2400" height="1800" srcset="img/y21-480.webp 480w, img/y21-960.webp 960w, img/y21-1600.webp 1600w" sizes="(max-width: 599px) max(100vw, 174vh), max(100vw, 134vh)" style="object-position:50% 40%" fetchpriority="high"></div></div>
+      </div>
+    </div>
+    <div class="hero-foot" data-fade>
+      <div>
+        <p class="lead" data-enter="1">Чайная и магазин посуды</p>
+        <p class="tagline" data-enter="2">Чай с собой, подарочные наборы и керамическая посуда.</p>
+        <p class="hero-rate" data-enter="2"><b>5,0</b> на Яндекс Картах · отзывов: 53</p>
+      </div>
+      <div class="hero-actions" data-enter="3">
+        <a class="btn btn-main" href="tel:+79192318004">Позвонить</a>
+        <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2061">Проложить маршрут</a>
+      </div>
+    </div>
+    <div class="hero-cap"><div class="wrap">
+      <h2>Чайная на Ленинском</h2>
+      <p>Чай здесь пьют на месте, берут с собой и выбирают в подарок: наборы, сертификат, керамическая посуда.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="strip hot" aria-label="Главное"><dl class="wrap">
+  <div><dt>Часы работы</dt><dd><ul class="hours"><li>Пн–Вс 11:00–22:00</li></ul></dd></div>
+  <div><dt>Адрес</dt><dd>Ленинский проспект, 61</dd></div>
+  <div><dt>Телефон</dt><dd><a class="link num" href="tel:+79192318004">+7 (919) 231-80-04</a></dd></div>
+</dl></section>
+
+<section class="dial-sec light" id="menu"><div class="wrap dial-grid">
+  <div class="dial-side" aria-hidden="true">
+    <div class="dial">
+      <div class="dial-turn"><svg class="rays" viewBox="-100 -100 200 200"><circle class="r1" r="71"/><circle class="r2" r="66"/><circle class="r3" r="57"/><circle class="r4" r="92"/></svg></div>
+      <div class="dial-face">
+        <span class="dial-n"><span class="swap" data-dial="n">01</span><span class="dial-of"> / 10</span></span>
+        <span><span class="dial-price swap" data-dial="price">1 100 ₽</span><br><span class="dial-unit swap" data-dial="unit">плитка</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="dial-body">
+    <h2>Чай и цены</h2>
+    <p class="note">Цены за 10 г, если не указано иначе. С карточки на Яндекс Картах, там они давно не обновлялись: уточняйте по телефону.</p>
+    <ol class="d-list"><li class="d-row" data-i="0" data-price="1 100 ₽" data-unit="плитка"><p class="d-line"><span class="d-n">01</span><span class="d-name">Да Хун Пао Премиум «Го Сян», плитка</span><span class="d-unit">плитка</span><span class="d-price">1 100 ₽</span></p><p class="d-desc">100 г</p></li><li class="d-row" data-i="1" data-price="210 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">02</span><span class="d-name">Фэн Хуан Дань Цун Ми Лань Сянь «Аромат медовой орхидеи»</span><span class="d-unit">за 10 г</span><span class="d-price">210 ₽</span></p></li><li class="d-row" data-i="2" data-price="210 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">03</span><span class="d-name">Габа Алишань «РУБИ», элит.</span><span class="d-unit">за 10 г</span><span class="d-price">210 ₽</span></p></li><li class="d-row" data-i="3" data-price="160 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">04</span><span class="d-name">Бай Хао Инь Чжэнь «Серебряные иглы»</span><span class="d-unit">за 10 г</span><span class="d-price">160 ₽</span></p></li><li class="d-row" data-i="4" data-price="150 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">05</span><span class="d-name">Цзинь Хао Дянь Хун «Золотой пух»</span><span class="d-unit">за 10 г</span><span class="d-price">150 ₽</span></p></li><li class="d-row" data-i="5" data-price="130 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">06</span><span class="d-name">Связанный чай Шуан Лун Си Чжу «Два дракона»</span><span class="d-unit">за 10 г</span><span class="d-price">130 ₽</span></p></li><li class="d-row" data-i="6" data-price="120 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">07</span><span class="d-name">Тегуаньинь категория А</span><span class="d-unit">за 10 г</span><span class="d-price">120 ₽</span></p></li><li class="d-row" data-i="7" data-price="70 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">08</span><span class="d-name">Шоколад с вишней Да Хун Пао</span><span class="d-unit">за 10 г</span><span class="d-price">70 ₽</span></p></li><li class="d-row" data-i="8" data-price="60 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">09</span><span class="d-name">Земляника Улун на основе Те Гуань Инь</span><span class="d-unit">за 10 г</span><span class="d-price">60 ₽</span></p></li><li class="d-row" data-i="9" data-price="50 ₽" data-unit="за 10 г"><p class="d-line"><span class="d-n">10</span><span class="d-name">Гречишный чай «Липовый мёд»</span><span class="d-unit">за 10 г</span><span class="d-price">50 ₽</span></p></li></ol>
+    <a class="btn btn-main" href="tel:+79192318004">Спросить про чай</a>
+  </div>
+</div></section>
+
+<section class="more" id="more"><div class="wrap more-grid">
+  <div class="more-head"><h2>Что ещё есть</h2><ul class="features"><li>Подарочные наборы</li><li>Подарочный сертификат</li><li>Керамическая посуда</li><li>Доставка</li><li>Самовывоз</li><li>Wi-Fi</li><li>Парковка</li><li>Можно с собакой</li></ul></div>
+  <div class="shelf"><div class="sh-cell"><img src="img/y15-1600.webp" srcset="img/y15-480.webp 480w, img/y15-960.webp 960w, img/y15-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Чёрный стакан с собой с круглым логотипом Прока Чай в руке на фоне улицы" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y14-1280.webp" srcset="img/y14-480.webp 480w, img/y14-960.webp 960w, img/y14-1280.webp 1280w" sizes="(min-width: 900px) 28vw, 92vw" alt="Подарочные крафт-коробки с лентой, сертификат Прока Чай и два глиняных чайника на тёмной стойке" width="1280" height="960" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y40-960.webp" srcset="img/y40-480.webp 480w, img/y40-960.webp 960w" sizes="(min-width: 900px) 28vw, 92vw" alt="Рука держит пакетик чая с рисунком тигров, рядом лежат красные и жёлтые пакетики" width="960" height="1280" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y22-1600.webp" srcset="img/y22-480.webp 480w, img/y22-960.webp 960w, img/y22-1600.webp 1600w" sizes="(min-width: 900px) 28vw, 92vw" alt="Фарфоровый чайник и пиалы с синим узором и карпами на деревянной чайной доске" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y26-960.webp" srcset="img/y26-480.webp 480w, img/y26-960.webp 960w" sizes="(min-width: 900px) 28vw, 92vw" alt="Чай льётся из стеклянного кувшина в двойную стеклянную пиалу на чайной доске, на фоне окно с растением" width="960" height="1280" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/y65-1280.webp" srcset="img/y65-480.webp 480w, img/y65-960.webp 960w, img/y65-1280.webp 1280w" sizes="(min-width: 900px) 28vw, 92vw" alt="Полки с блинами пуэра в обёртках на подставках, ниже банки с чаем и ценники" width="1280" height="960" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+<section class="gallery-sec light" id="photos"><div class="wrap">
+  <div class="gallery-head"><h2>Внутри</h2><span class="kicker">Ленинский проспект, 61</span></div>
+  <div class="gallery"><div class="g-cell"><img src="img/y68-1600.webp" srcset="img/y68-480.webp 480w, img/y68-960.webp 960w, img/y68-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Уголок зала в красной подсветке: серый диван, низкий стол с чайной доской, синий веер и бонсай" width="2400" height="1800" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y64-1600.webp" srcset="img/y64-480.webp 480w, img/y64-960.webp 960w, img/y64-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Вид из торгового зала на стеллажи с банками чая и сервизами и на столик с красным фонарём у стены с фотографиями" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y54-1600.webp" srcset="img/y54-480.webp 480w, img/y54-960.webp 960w, img/y54-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стеллаж с банками рассыпного чая и прессованными блинами пуэра на подставках, над ним красный фонарь" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y38-1600.webp" srcset="img/y38-480.webp 480w, img/y38-960.webp 960w, img/y38-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чайная доска с фигуркой дракона и стеклянными пиалами перед синим диваном, на заднем плане полки с чаем" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y37-1600.webp" srcset="img/y37-480.webp 480w, img/y37-960.webp 960w, img/y37-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стол из массива с чайной доской и чайником, мягкие кресла, зонтик и стена с картинами" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y12-1600.webp" srcset="img/y12-480.webp 480w, img/y12-960.webp 960w, img/y12-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Нитяная занавеска, красный фонарь и горшки с растениями, за ней зал со стеной фотографий" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y49-960.webp" srcset="img/y49-480.webp 480w, img/y49-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стена стеллажей с банками рассыпного чая и ценниками в красной подсветке" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y18-1600.webp" srcset="img/y18-480.webp 480w, img/y18-960.webp 960w, img/y18-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Синий расписной веер на стене над лампой и двумя маленькими деревцами на тёмной тумбе" width="1800" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y02-1280.webp" srcset="img/y02-480.webp 480w, img/y02-960.webp 960w, img/y02-1280.webp 1280w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стеллажи с банками чая в красной подсветке и полки с наборами посуды, чайниками и пиалами" width="1280" height="960" loading="lazy" decoding="async"></div></div>
+</div></section>
+
+<section class="reviews-sec hot" id="reviews"><div class="wrap reviews-grid">
+  <div class="reviews-side">
+    <h2>Отзывы</h2>
+    <p class="rating"><span class="num">5,0</span>из 5 на Яндекс Картах, отзывов: 53</p>
+    <a class="btn btn-main" href="https://yandex.ru/maps/org/15927917115/reviews/" rel="noopener">Все отзывы</a>
+  </div>
+  <div class="reviews-box"><iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/15927917115?comments" title="Отзывы о «Прока Чай» на Яндекс Картах" loading="lazy"></iframe></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <h2>Как найти</h2>
+  <div class="visit-grid">
+    <div class="visit-info">
+      <p class="visit-addr">Воронеж, Ленинский проспект, 61</p>
+      <div class="visit-block">
+        <p class="visit-label">Часы работы</p>
+        <ul class="hours"><li>Пн–Вс 11:00–22:00</li></ul>
+      </div>
+      <div class="map"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.650774%2C%22lon%22%3A39.240747%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001088733821%22%7D" title="Прока Чай на карте" loading="lazy"></iframe></div>
+      <div class="visit-block">
+        <p class="visit-label">Телефон</p>
+        <a class="tel" href="tel:+79192318004">+7 (919) 231-80-04</a>
+        <div class="visit-actions">
+          <a class="btn btn-main" href="tel:+79192318004">Позвонить</a>
+          <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2061">Маршрут</a>
+        </div>
+      </div>
+    </div>
+    <div class="visit-more">
+      <figure class="door"><img src="img/y73-1200.webp" srcset="img/y73-480.webp 480w, img/y73-960.webp 960w, img/y73-1200.webp 1200w" sizes="(min-width: 900px) 36vw, 92vw" alt="Вход в Прока Чай вечером: светящаяся вывеска PROKA CHAY, красные бумажные фонари, ступени и освещённая витрина" width="1200" height="1600" style="object-position:50% 50%" loading="lazy" decoding="async"></figure>
+      
+      <div class="visit-block"><p class="visit-label">Отзывы</p><a class="link-u reviews-link" href="https://yandex.ru/maps/org/15927917115/reviews/" rel="noopener">Читать на Яндекс Картах</a></div>
+      <div class="visit-block"><p class="visit-label">Полезно знать</p><dl class="facts"><div><dt>Оплата</dt><dd>наличными и картой</dd></div></dl></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <strong>Прока Чай</strong>
+  <p>Демо-концепт по открытым данным <a class="link-u" href="https://yandex.ru/maps/org/proka_chay/15927917115/" rel="noopener">карточки заведения на карте</a>, не официальный сайт «Прока Чай».</p>
+  <p>Фото: Яндекс Карты</p>
+</div></footer>
+
+<nav class="callbar" aria-label="Быстрые действия">
+  <a class="btn btn-main" href="tel:+79192318004">Позвонить</a>
+  <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2061">Маршрут</a>
+</nav>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v) => Math.min(1, Math.max(0, v));
+  const smooth = (v) => v * v * (3 - 2 * v);
+  // На телефоне нижняя панель не дублирует кнопки блока «Как найти», пока они на экране.
+  const bar = document.querySelector('.callbar');
+  const own = document.querySelector('.visit-actions');
+  if (bar && own && 'IntersectionObserver' in window && matchMedia('(max-width: 599px)').matches) new IntersectionObserver(([e]) => bar.classList.toggle('is-hidden', e.isIntersecting)).observe(own);
+
+  // Первый экран: экран стоит, медальон растёт до всего экрана и открывает зал, слова вывески расходятся.
+  const hero = document.querySelector('.hero');
+  const stage = hero?.querySelector('.hero-stage');
+  const slot = hero?.querySelector('.medal-slot');
+  const medal = hero?.querySelector('.medal');
+  const inner = hero?.querySelector('.medal-in');
+  const rays = slot?.querySelector('.rays');
+  const wordA = hero?.querySelector('.word-a'), wordB = hero?.querySelector('.word-b');
+  const fades = [...(hero?.querySelectorAll('[data-fade]') ?? [])];
+  const cap = hero?.querySelector('.hero-cap');
+  let base = null;
+  const measureHero = () => {
+    if (!slot || !stage) return;
+    const s = stage.getBoundingClientRect(), m = slot.getBoundingClientRect();
+    base = { cx: m.left - s.left + m.width / 2, cy: m.top - s.top + m.height / 2, d: m.width, w: s.width, h: s.height };
+  };
+
+  // Чай: циферблат стоит, лучи поворачиваются от прокрутки, в центре цена позиции на уровне взгляда.
+  const dialSec = document.querySelector('.dial-sec');
+  const turn = dialSec?.querySelector('.dial-turn');
+  const face = dialSec?.querySelector('.dial-face');
+  const out = { n: face?.querySelector('[data-dial="n"]'), price: face?.querySelector('[data-dial="price"]'), unit: face?.querySelector('[data-dial="unit"]') };
+  const rows = [...document.querySelectorAll('.d-row')];
+  let on = -1, swapT = 0;
+  const show = (i) => {
+    if (i === on || !rows[i]) return;
+    on = i;
+    rows.forEach((r, k) => r.classList.toggle('is-on', k === i));
+    const r = rows[i];
+    const put = () => {
+      out.n && (out.n.textContent = String(i + 1).padStart(2, '0'));
+      out.price && (out.price.textContent = r.dataset.price || '—');
+      out.unit && (out.unit.textContent = r.dataset.unit || '');
+      face?.classList.remove('is-swap');
+    };
+    if (still || !face) return put();
+    face.classList.add('is-swap');
+    clearTimeout(swapT);
+    swapT = setTimeout(put, 180);
+  };
+  rows.forEach((r, i) => r.addEventListener('pointerenter', () => show(i)));
+
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const vh = innerHeight, vw = innerWidth;
+    if (hero?.classList.contains('is-live') && base && medal) {
+      const r = hero.getBoundingClientRect();
+      const p = clamp(-r.top / (r.height - vh));
+      const e = smooth(clamp(p / .78));
+      // до какого масштаба расти, чтобы круг закрыл весь экран из его центра
+      const S = Math.hypot(base.w / 2, base.h / 2) / (base.d / 2) * 1.03;
+      const s = Math.exp(Math.log(S) * e);
+      const dx = (base.w / 2 - base.cx) * e, dy = (base.h / 2 - base.cy) * e;
+      medal.style.transform = `translate3d(${dx}px,${dy}px,0) scale(${s})`;
+      // фото внутри: сначала уменьшено (в окошке виден весь зал), к концу — ровно экран
+      const m0 = Math.min(1, Math.max(.36, base.d * 1.08 / Math.min(base.w, base.h)));
+      // но не мельче видимой части круга, чтобы по краям не было пустых полос
+      // (видимая часть — круг, обрезанный краями экрана; считаем от его центра на экране)
+      const R = base.d * s / 2, xc = base.cx + dx, yc = base.cy + dy;
+      const needX = 2 * Math.min(R, Math.max(xc, base.w - xc)) / (base.w * s);
+      const needY = 2 * Math.min(R, Math.max(yc, base.h - yc)) / (base.h * s);
+      const k = Math.max((m0 + (1 - m0) * e) / s, needX, needY);
+      inner.style.transform = `scale(${k})`;
+      if (rays) { rays.style.transform = `scale(${1 + e * .9})`; rays.style.opacity = String(1 - clamp(e * 1.8)); }
+      const away = Math.min(vw * .5, 640) * e;
+      if (wordA) { wordA.style.transform = `translate3d(${-away}px,0,0)`; wordA.style.opacity = String(1 - clamp(e * 1.6)); }
+      if (wordB) { wordB.style.transform = `translate3d(${away}px,0,0)`; wordB.style.opacity = String(1 - clamp(e * 1.6)); }
+      for (const f of fades) { f.style.opacity = String(1 - clamp(e * 2.2)); f.style.transform = `translate3d(0,${e * 30}px,0)`; f.classList.toggle('is-gone', e > .4); }
+      if (cap) {
+        const c = smooth(clamp((p - .8) / .16));
+        cap.style.opacity = String(c);
+        cap.style.transform = `translate3d(0,${(1 - c) * 24}px,0)`;
+        cap.classList.toggle('is-on', c > .5);
+      }
+    }
+    if (dialSec && rows.length) {
+      const r = dialSec.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) {
+        const p = clamp((vh - r.top) / (vh + r.height));
+        if (turn && !still) turn.style.transform = `rotate(${(p - .5) * 220}deg)`;
+        // текущая позиция — та, что пересекает линию на 45% высоты экрана
+        let i = 0;
+        rows.forEach((row, k) => { if (row.getBoundingClientRect().top <= vh * .45) i = k; });
+        show(i);
+      }
+    }
+  };
+  if (rows.length) show(0);
+  if (!still && hero && medal) hero.classList.add('is-live');
+  measureHero();
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  addEventListener('resize', () => { measureHero(); update(); });
+  document.fonts?.ready.then(() => { measureHero(); update(); });
+  addEventListener('load', () => { measureHero(); update(); });
+  update();
+})();
+</script>
+</body>
+</html>
