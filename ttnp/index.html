@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тут так не принято — кофейня в Воронеже</title>
+<meta name="description" content="Кофе без молока и сахара. Воронеж, ул. Мира, 6">
+<meta name="theme-color" content="#f4eedf">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/oswald.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf) format("truetype");font-weight:200 700;font-display:swap}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#191715;--paper:#f6efdf;--red:#b21c1b;--edge:clamp(18px,5vw,100px);--gap:clamp(48px,7vw,128px)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ul,ol,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+ul,ol{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:.24em;display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible{outline:4px solid #0052b8;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+.wrap{width:calc(100% - 2 * var(--edge));max-width:1584px;margin:auto}
+header,nav,.actions{display:flex;align-items:center;gap:clamp(14px,2.6vw,46px)}
+header{justify-content:space-between;font-size:16px;min-height:68px}
+header a{text-decoration:none}
+.mark{font:700 25px/1 Oswald;letter-spacing:-.03em}
+.dish-n{color:var(--red)}
+.hero{display:grid;grid-template-columns:45% 55%;grid-template-rows:1fr auto;min-height:calc(100svh - 103px);border-top:2px solid}
+.intro{display:grid;align-content:center;justify-items:start;padding:4vw var(--edge);gap:clamp(20px,2vw,40px)}
+h1{width:min(100%,44svh,440px);line-height:0}
+svg{display:block;width:100%;overflow:visible}
+.hero text{font:1000 102px Arial,sans-serif;fill:currentColor;stroke:currentColor;stroke-width:4}
+.hero .upright{font-size:64px;stroke-width:2}
+.intro p{font-size:clamp(19px,1.8vw,32px);letter-spacing:-.04em}
+.actions{gap:10px;flex-wrap:wrap}
+.btn:focus-visible{background:#06366f;color:white;outline-color:#06366f}
+.btn{gap:8px;padding:12px clamp(16px,2vw,36px);border:2px solid var(--ink);text-decoration:none;font-weight:700;justify-content:center}
+.primary{color:white;background:var(--red);border-color:var(--red)}
+.room{position:relative;overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.room img{position:absolute}
+.band{grid-column:1/-1;background:var(--red);color:var(--paper);font:600 clamp(17px,2.1vw,38px)/1.2 Oswald;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;padding:22px var(--edge)}
+.band svg,.bolt{width:3.3em;height:1em}
+.menu,.review-grid,.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.menu,.reviews,.visit{padding-block:var(--gap)}
+.stack{display:grid;gap:10px}
+@media(max-width:800px){body:not(.live) .stack{order:2}}
+.stack figure{height:clamp(210px,26vw,410px);overflow:hidden}
+.stack figure:first-child img{object-position:30% 68%}
+h2{font:700 clamp(54px,7.5vw,132px)/1.12 Oswald;text-transform:uppercase;letter-spacing:-.04em;margin-bottom:32px}
+.dish{border-top:2px solid;display:grid;grid-template-columns:2.5em 1fr;padding:clamp(26px,3.8vw,76px) 0}
+.dish-n{font:500 20px Oswald;padding-top:.28em}
+.dish-name,.visit-address,.visit-phone{font-weight:700;font-size:clamp(28px,3.2vw,60px);letter-spacing:-.045em;line-height:1.16}
+.dish-desc{grid-column:2;margin-top:8px}
+.dishes{border-bottom:2px solid;margin-bottom:18px}
+.reviews{background:var(--ink);color:var(--paper)}
+.reviews a:focus-visible,footer a:focus-visible{outline-color:var(--paper);background:var(--paper);color:var(--ink)}
+.reviews-frame{width:100%;height:420px;background:white;border:none}
+.bolt{margin-top:42px;width:144px;height:44px;color:#ed4536}
+.map-frame{display:block;width:100%;height:360px;border:0}
+.hours{margin:22px 0}
+.map-link,.visit-phone{display:flex;width:fit-content}
+.visit-phone{font-size:clamp(23px,2.6vw,40px);margin:18px 0;text-decoration:none}
+h3{margin:24px 0 8px}
+.features li{padding:8px 0;border-bottom:1px solid}
+footer{padding-block:26px;background:var(--ink);color:var(--paper);font-size:15px}
+@media(max-width:800px){
+body{font-size:16px}header{font-size:14px;min-height:54px}.mark{font-size:20px}
+.hero,.menu,.review-grid,.visit-grid{grid-template-columns:100%}
+.hero{grid-template-rows:auto 1fr auto;min-height:calc(100svh - 109px)}
+.intro{padding-block:26px;justify-items:center;gap:18px}
+h1{width:min(62vw,31svh,275px)}
+.room{min-height:clamp(230px,32svh,460px)}
+.room img{object-position:50% 63%}
+.btn{flex:1;padding:11px 8px}.actions{width:100%}
+.band{padding-block:16px}.band svg{width:2em}
+.band{font-size:clamp(14px,4.2vw,20px)}
+.band span{white-space:nowrap}
+h2{margin-bottom:20px}.bolt{display:none}
+.menu,.review-grid,.visit-grid{gap:32px}
+.dish{grid-template-columns:2em 1fr;padding:32px 0}
+.dish-n{font-size:17px}
+.reviews-frame{height:360px}
+.map-frame{height:440px;zoom:.8}
+}
+@media(min-width:420px) and (max-width:800px){.hero{min-height:calc(100svh - 89px)}}
+@media(min-width:801px) and (max-aspect-ratio:4/5){.hero{grid-template-columns:100%;grid-template-rows:auto 1fr auto}.intro{justify-items:center}.room{min-height:36svh}}
+@media(hover:hover){
+a:hover{text-decoration:underline}
+.btn:hover{background:var(--ink);color:white;border-color:var(--ink);text-decoration:none}
+.room:hover img{transform:scale(1.035)}
+}
+@media(prefers-reduced-motion:no-preference){
+.room img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.btn{transition:transform .16s ease-out}
+.btn:active{transform:scale(.97)}
+h1{animation:print .48s cubic-bezier(.2,.7,.2,1)}
+@keyframes print{from{opacity:0;transform:translateY(12px)}}
+.sheet:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.2}}
+.live .stack{position:sticky;top:10svh;height:min(80svh,64vw);overflow:hidden;background:var(--red);z-index:1}
+.live .stack figure{position:absolute;inset:0;height:100%}
+.live .stack figure+figure{overflow:visible;transform:translateY(105%)}
+.live .stack figure+figure:before{content:"";position:absolute;top:-23px;border-top:10px solid var(--red);width:100%;height:14px;background:linear-gradient(135deg,var(--red) 50%,transparent 51%) 0 0/28px 14px,linear-gradient(225deg,var(--red) 50%,transparent 51%) 0 0/28px 14px}
+@media(max-width:800px){
+.live .stack{top:0;height:34svh;box-shadow:0 10px var(--paper)}
+.live .dish{padding-block:6svh}
+}
+}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/ttnp/"><meta property="og:title" content="Тут так не принято — Воронеж"><meta property="og:description" content="Кофе без молока и сахара. Воронеж, ул. Мира, 6."><meta property="og:image" content="https://stepanindanil07-source.github.io/ttnp/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a href="#main" class="skip-link">К содержанию</a>
+<header class="nav wrap"><a class="mark" href="#home" aria-label="Тут так не принято">ТТНП</a><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#reviews">Отзывы</a><a href="#visit">Как найти</a></nav></header>
+<main id="main">
+<section class="hero sheet" id="home">
+<div class="intro">
+<h1 data-enter><span class="sr">Тут так не принято</span>
+<svg viewBox="0 0 294 284" aria-hidden="true">
+<text x="0" y="77" textLength="213" lengthAdjust="spacingAndGlyphs">ТУТ</text>
+<text x="0" y="169" textLength="213" lengthAdjust="spacingAndGlyphs">ТАК</text>
+<text class="upright" transform="translate(288 284) rotate(-90)" textLength="284" lengthAdjust="spacingAndGlyphs">ПРИНЯТО</text>
+<g fill="none" stroke="var(--red)" stroke-width="26" stroke-linejoin="bevel">
+<path d="M25 181l-10 15 11 15-11 15 10 14v44M87 181l-10 15 11 15-11 15 10 14v44M25 248h62M210 192h-70l11 16-11 16 11 15v31h60M145 232h54"/>
+</g></svg></h1>
+<p>Кофе без молока и сахара</p>
+<div class="actions"><a class="btn primary" href="#menu">Меню <span aria-hidden="true">↓</span></a><a class="btn route" href="https://yandex.ru/maps/?rtext=~51.676918%2C39.207626">Маршрут <span aria-hidden="true">↗</span></a></div>
+</div>
+<figure class="room"><img src="img/room-1600.webp" srcset="img/room-480.webp 480w, img/room-960.webp 960w, img/room-1600.webp 1600w" sizes="(max-width:800px) 100vw, 55vw" width="4096" height="3072" alt="Красные стулья у деревянной стойки и ковёр между столиками" fetchpriority="high"></figure>
+<div class="band"><span lang="en">No milk // No sugar</span><svg viewBox="0 0 100 30" aria-hidden="true"><path id="zig" d="M3 24L19 6l16 18L51 6l16 18L83 6l14 18" stroke="currentColor" stroke-width="8" fill="none"/></svg><span>Воронеж, Мира, 6</span></div>
+</section>
+<section class="wrap menu sheet" id="menu">
+<div class="stack">
+<figure><img src="img/print-1600.webp" srcset="img/print-480.webp 480w, img/print-960.webp 960w, img/print-1600.webp 1600w" sizes="(max-width:800px) 100vw, 45vw" width="3024" height="4032" alt="Плакат «Тут так не принято» в рамке рядом с букетом" loading="lazy"></figure>
+<figure><img src="img/bar-960.webp" srcset="img/bar-480.webp 480w, img/bar-960.webp 960w" sizes="(max-width:800px) 100vw, 45vw" width="960" height="1280" alt="Кофейная стойка у серой кирпичной стены" loading="lazy"></figure>
+<figure><img src="img/pour-1280.webp" srcset="img/pour-480.webp 480w, img/pour-960.webp 960w, img/pour-1280.webp 1280w" sizes="(max-width:800px) max(100vw,52svh), max(45vw,120svh)" width="1280" height="854" alt="Бариста льёт воду из чайника с тонким носиком" loading="lazy"></figure>
+</div>
+<div><h2>Меню</h2><ol class="dishes"><li class="dish" data-dish="0"><span class="dish-n">01</span><span class="dish-name">Эспрессо</span></li><li class="dish" data-dish="1"><span class="dish-n">02</span><span class="dish-name">Фильтр</span><p class="dish-desc">250 или 350 мл</p></li><li class="dish" data-dish="2"><span class="dish-n">03</span><span class="dish-name">Микролот</span><p class="dish-desc">Воронка, аэропресс или американ-пресс</p></li><li class="dish" data-dish="3"><span class="dish-n">04</span><span class="dish-name">Альтернатива</span><p class="dish-desc">Воронка, аэропресс или американ-пресс</p></li><li class="dish" data-dish="4"><span class="dish-n">05</span><span class="dish-name">Лимонад</span><p class="dish-desc">В банке, вкусы на выбор</p></li><li class="dish" data-dish="5"><span class="dish-n">06</span><span class="dish-name">Десерты дня</span><p class="dish-desc">В разные дни здесь были тирамису, шоколадные кукисы и улитки с маком. Выбор на сегодня смотрите в канале кофейни.</p></li></ol><ul class="socials"><li><a href="https://t.me/ttnp_coffee" rel="noopener">Telegram</a></li></ul><p>Цены и наличие уточняйте у бариста.</p></div>
+</section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/58931697279/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+<svg class="bolt" viewBox="0 0 100 30" aria-hidden="true"><use href="#zig"/></svg>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/58931697279?comments" title="Отзывы о «Тут так не принято» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, ул. Мира, 6, цокольный этаж</p>
+        <ul class="hours"><li>Пн–Пт 09:00–20:00</li><li>Сб–Вс 10:00–20:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.676918%2C%22lon%22%3A39.207626%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001061598960%22%7D" title="Тут так не принято на карте" loading="lazy"></iframe>
+        <div><a class="map-link" href="https://2gis.ru/voronezh/firm/70000001061598960">Открыть в 2ГИС <span aria-hidden="true">↗</span></a></div>
+        <a class="visit-phone" href="tel:+79805538976">+7 (980) 553-89-76</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.676918%2C39.207626">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79805538976">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+        <p>Спуститесь по лестнице под металлическим козырьком.</p>
+        <h3>Полезно знать</h3><ul class="features"><li>Кофе с собой</li><li>Можно с собакой</li><li>Можно с ноутбуком</li><li>Wi-Fi и розетки</li></ul>
+        <h3>Соцсети</h3><ul class="socials"><li><a href="https://t.me/ttnp_coffee" rel="noopener">Telegram</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+  <p>Фото без подтверждённых дат публикации.</p><p><a href="https://yandex.ru/maps/org/tut_tak_ne_prinyato/58931697279/">Фото: Яндекс Карты</a></p>
+</div></footer>
+<script>
+const menu=document.querySelector('#menu'),panels=menu.querySelectorAll('figure');
+const motion=matchMedia('(prefers-reduced-motion:no-preference)');
+function sync(){
+  document.body.classList.toggle('live',motion.matches);
+  if(!motion.matches){panels.forEach(f=>f.style.removeProperty('transform'));return}
+  const box=menu.getBoundingClientRect();
+  const travel=Math.max(300,box.height-innerHeight*.78);
+  const position=(innerHeight*.04-box.top)/travel;
+  panels.forEach((f,i)=>{
+    if(i) f.style.transform='translateY('+115*Math.min(1,Math.max(0,1-(position-(i===1 ? .16 : .57))/.26))+'%)';
+  });
+}
+motion.addEventListener('change',sync);
+addEventListener('scroll',sync,{passive:true});
+addEventListener('resize',sync);
+sync();
+</script>
+</body></html>

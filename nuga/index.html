@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NUGA — кофейня в Воронеже</title>
+<meta name="description" content="Кофейня NUGA в Воронеже. Воронеж, Студенческая, 1">
+<meta name="theme-color" content="#fff6e6">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#291a14;--paper:#fff6e6;--red:#b82013;--mark:#df2424}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+.demo-banner{font:400 12px/1.25 Onest,sans-serif!important;padding:7px!important}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+:focus-visible{outline:3px solid #006bb3;outline-offset:3px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+ul{list-style:none}
+.wrap{width:min(88%,1220px);margin:auto}
+.topline,nav,.address,.actions{display:flex;align-items:center;justify-content:space-between;font-weight:650}
+.topline{height:78px}
+nav,.actions{gap:26px}
+nav a,.btn,.visit-phone{text-decoration:none}
+.chapter,.review-grid,.visit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:7%}
+.wrap.lead{display:grid;grid-template-columns:48% 52%;align-items:center;width:100%;margin:auto;border-top:1px solid #291a142b}
+.intro{padding-left:clamp(6vw,(100vw - 1220px)/2,13vw);padding-right:7vw}
+.city{display:flex;align-items:center;gap:14px;font-weight:650;font-size:clamp(18px,1.55vw,26px)}
+.city:before{content:"";width:2.6em;height:3px;background:var(--mark)}
+.word{display:block;width:100%;height:auto;fill:currentColor}
+.contact{font-size:clamp(17px,1.45vw,22px);font-weight:550;margin-bottom:28px}
+.address{justify-content:start;gap:22px}
+.phone{text-decoration:none}
+@media(min-width:851px){
+.poster{height:clamp(max(550px,54vw),calc(100svh - 107px),67vw)}
+.poster img{object-position:center 55%}
+.sign{width:max(134px,24%);left:-10%;top:9%}
+.sign svg{width:max(88px,15.8cqw)}
+
+.mobile{display:none}
+}
+
+.poster{position:relative;grid-column:2;grid-row:1;width:100%;container-type:inline-size}
+.poster img{position:absolute;inset:0}
+.sign{position:absolute;background:var(--mark);color:white;aspect-ratio:1;transform:rotate(-6deg);display:grid;place-content:center;justify-items:center;gap:1cqw}
+
+.sign em{font:italic 600 max(14px,2.55cqw)/1.2 Lora,serif}
+h1,h2,h3{letter-spacing:-.055em;line-height:1.03;text-wrap:balance}
+h1{margin:28px 0 34px}
+.story em{font-family:Lora,serif;font-weight:500;color:var(--red)}
+.address{font-size:clamp(17px,1.3vw,22px);letter-spacing:-.03em}
+.btn{background:var(--red);color:white;padding:14px 21px;border-radius:32px;font:650 16px/1.2 Onest,sans-serif;letter-spacing:0;justify-content:center;white-space:nowrap}
+h2{font-size:clamp(44px,6vw,88px);margin-bottom:24px}
+h3{font-size:clamp(32px,3.8vw,60px);margin-bottom:28px}
+.menu{background:#ffebcd;padding-block:6vw}
+.menu-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.chapter{margin-top:4vw;position:relative;grid-template-rows:auto auto;align-content:center;row-gap:0}
+.chapter-photo{position:relative;aspect-ratio:1;grid-row:1/3;grid-column:1;overflow:hidden}
+.chapter:nth-child(even) .chapter-photo{grid-column:2}
+.chapter-photo img{position:absolute;inset:0;transform:scale(var(--zoom,1))}
+.chapter-num{position:absolute;top:6%;left:3%;background:var(--red);color:white;font:italic 600 clamp(32px,4vw,60px)/1 Lora;display:grid;place-items:center;width:10%;aspect-ratio:1;transform:translateX(var(--slide,0%)) rotate(var(--angle,-7deg))}
+.chapter:nth-child(even) .chapter-num{left:56.5%}
+.chapter h3{align-self:end}
+.rows{align-self:start;font-size:clamp(18px,1.5vw,24px)}
+.rows li{border-top:1px solid #bca185;padding:12px 0}
+.story,.visit{padding-block:7vw}
+.story{display:grid;grid-template-columns:1.15fr 1fr;gap:3vw 6%;align-items:center}
+.story h2{margin-bottom:20px}
+.story img{height:auto;aspect-ratio:4/5}
+.story img:first-child{grid-row:1/3}
+.story img:last-child{aspect-ratio:1.34;object-position:50% 63%}
+.story p{text-wrap:balance;max-width:32ch;font-size:clamp(19px,1.8vw,30px)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5vw;padding-bottom:7vw}
+.gallery img{aspect-ratio:3/4;height:auto}
+.gallery a,.entrance a{display:block;cursor:zoom-in;overflow:hidden}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;width:100%}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+.reviews,.closing{color:var(--paper);background:var(--ink);padding:56px 0}
+.reviews-frame{border:0;width:100%;height:480px;background:white}
+.visit-grid{align-items:start}
+.visit-address,.visit-phone{font-size:clamp(22px,2.1vw,34px);font-weight:650;letter-spacing:-.04em}
+.hours{margin:8px 0 20px}
+.map-frame{display:block;border:0;width:100%;height:350px}
+.map-link,.visit-phone{display:flex;width:fit-content}
+.visit-phone{margin:18px 0}
+.actions,.features,.socials{display:flex;justify-content:start;flex-wrap:wrap;gap:10px 18px}
+.actions a+a{color:var(--red);background:transparent;box-shadow:inset 0 0 0 1px}
+.entrance img{height:auto;object-fit:contain}
+.entrance p,.features{margin:15px 0}
+.features{border-block:1px solid #cdb598;padding-block:14px}
+.closing{padding:24px 0;font-size:16px}
+@media(max-width:850px){
+.wrap{width:90%}
+nav{gap:14px}
+.chapter,.wrap.lead,.story,.visit-grid,.review-grid{grid-template-columns:100%;gap:24px}
+.wrap.lead{width:min(100%,520px);padding:0;gap:0}
+.topline.wrap{width:min(90%,480px);height:58px;font-size:16px}
+.desktop{display:none}
+.intro{padding:0}
+.sr,h1{margin:0;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+nav{display:none}
+.poster{grid-column:1;aspect-ratio:390/545}
+.sign{width:40%;top:3.12%;left:3.85%;gap:1.54cqw}
+.sign svg{width:26.41cqw}
+.sign em{font-size:4.1cqw}
+.address{justify-content:space-between;gap:8px;height:94px;padding-inline:5.12%;font-size:clamp(17px,4.87vw,22px)}
+.btn{font-size:15px;padding:14px 19px}
+.menu{padding:0 0 44px}
+.menu .wrap{width:min(100%,520px);position:relative;padding-top:clamp(240px,72vw,375px)}
+.menu-head{display:block;padding:28px 5% 0}
+.menu-head h2{margin-bottom:12px}
+.chapter{position:static;display:block;margin-top:30px}
+.chapter-photo{height:clamp(240px,72vw,375px);aspect-ratio:auto;width:100%;margin-bottom:24px}
+.chapter:first-child .chapter-photo{position:absolute;inset:0}
+.chapter h3,.rows{margin-inline:5%}
+.chapter h3{margin-bottom:18px}
+.chapter-num,.chapter:nth-child(even) .chapter-num{position:relative;display:grid;left:6%;width:65px;margin:-110px 0 45px}
+.chapter:first-child .chapter-num{position:absolute;top:24px;margin:0}
+.chapter:not(:first-child) .chapter-num{top:-12px}
+.story,.visit{padding-block:52px}
+.story{grid-template-columns:1fr 1fr;gap:24px 10px}
+.story div{grid-column:1/-1;grid-row:1}
+.story img:first-child{grid-row:auto}
+.story img,.story img:last-child{aspect-ratio:1/2}
+.story p{max-width:38ch}
+.story h2{font-size:clamp(38px,11vw,62px)}
+.gallery{grid-template-columns:repeat(2,1fr);gap:10px;padding-bottom:48px}
+.gallery img{aspect-ratio:3/4}
+
+.reviews{padding:40px 0}
+.reviews-frame{height:435px}
+.closing a{display:inline}
+}
+@media(hover:hover){a:hover{text-decoration:underline}.btn:hover{background:#8c170f;color:white}.gallery a:hover img{transform:scale(1.035)}}
+@media(prefers-reduced-motion:no-preference){
+.sign{animation:land .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes land{from{opacity:0;transform:translateY(-12px) rotate(-13deg) scale(1.07)}}
+.btn,.gallery img{transition:transform .2s ease-out}
+.btn:active{transform:scale(.97)}
+.sheet:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.3}}
+}
+</style><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/nuga/"><meta property="og:title" content="NUGA — Воронеж"><meta property="og:description" content="Кофейня NUGA в Воронеже. Воронеж, Студенческая, 1."><meta property="og:image" content="https://stepanindanil07-source.github.io/nuga/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head><body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="nav"><div class="topline wrap">Кофейня<nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#inside">Внутри</a><a href="#visit">Как найти</a></nav><span class="mobile">Воронеж</span><a class="phone desktop" href="tel:+79507744377">+7 (950) 774-43-77</a></div></header>
+<main>
+<section class="hero"><div class="wrap lead">
+<figure class="poster"><img src="img/poster-720.webp" width="720" height="1280" alt="Сэндвич на тостах и кофе со знаком NUGA" fetchpriority="high">
+<div class="sign"><svg viewBox="0 0 160 166" aria-label="NUGA" role="img" fill="currentColor">
+<path d="M3 83V0L51 39V1H74V84L26 45V83ZM92 21H112V54A10 10 0 0 0 132 54V21H152V54A30 30 0 0 1 92 54Z"/>
+<path fill-rule="evenodd" d="M78 164L118 86L158 164H135L130 154H106L101 164ZM109 138H127L118 118Z"/>
+<path d="M77 119H37V136H55C46 152 22 145 22 126C22 106 45 100 55 113H76C64 76 1 81 1 126C1 178 79 178 77 119Z"/></svg><em>кофе, чай, еда</em></div>
+</figure>
+<div class="intro"><p class="city desktop">Воронеж</p>
+<h1 aria-label="Кофейня NUGA"><svg class="word" viewBox="0 0 340 88" aria-hidden="true">
+<path d="M1 85V1L52 43V3H74V87L23 45V85ZM86 3H109V51A15 15 0 0 0 139 51V3H162V51A38 36 0 0 1 86 51Z"/>
+<path d="M258 38H215V55H233C225 73 195 68 195 44C195 22 219 15 231 30H256C243 -14 172 -7 172 44C172 100 262 103 258 38Z"/>
+<path fill-rule="evenodd" d="M253 85L296 1L339 85H314L309 74H283L278 85ZM289 57H303L296 41Z"/></svg></h1>
+<p class="contact desktop">Студенческая, 1</p>
+<div class="address"><span class="mobile">Студенческая, 1</span><a class="btn" href="https://2gis.ru/voronezh/firm/70000001095374559">На карте ↗</a><a class="desktop" href="#menu">Смотреть меню ↓</a></div></div>
+</div></section>
+<section class="menu sheet" id="menu"><div class="wrap">
+<div class="menu-head"><h2>Меню</h2><p>Что сегодня на витрине, подскажут <a href="tel:+79507744377">по телефону</a>.</p></div>
+<div class="selection"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/sweets-1086.webp" srcset="img/sweets-480.webp 480w, img/sweets-960.webp 960w, img/sweets-1086.webp 1086w" sizes="100vw" alt="Пирожные в шоколаде с ягодной крошкой" width="1086" height="1448" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Десерты</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Ванильная «Картошка» в молочном шоколаде</span></div></li><li><div class="row-head"><span class="row-name">Трайфл «Чёрный лес»</span></div></li><li><div class="row-head"><span class="row-name">Трайфл «Яблочный бисквит»</span></div></li><li><div class="row-head"><span class="row-name">Шарлотка с яблоками</span></div></li><li><div class="row-head"><span class="row-name">Печенье «Шоколадный трюфель»</span></div></li><li><div class="row-head"><span class="row-name">Злаковое печенье с клюквой и шоколадом</span></div></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/dog-1086.webp" srcset="img/dog-480.webp 480w, img/dog-960.webp 960w, img/dog-1086.webp 1086w" sizes="100vw" alt="Круассан-дог с овощами и двумя соусами" width="1086" height="1448" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Круассаны и сэндвичи</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Сливочный круассан</span></div></li><li><div class="row-head"><span class="row-name">Круассан с вишней и творожным кремом</span></div></li><li><div class="row-head"><span class="row-name">Круассан-дог с двумя соусами</span></div></li><li><div class="row-head"><span class="row-name">Бриошь с форелью и творожным сыром</span></div></li><li><div class="row-head"><span class="row-name">Сэндвич с курицей</span></div></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/bar-1600.webp" srcset="img/bar-480.webp 480w, img/bar-960.webp 960w, img/bar-1600.webp 1600w" sizes="100vw" alt="Красные стаканы над кофемашиной и вывеска NUGA" width="2976" height="3968" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Кофе и чай</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Капучино</span></div></li><li><div class="row-head"><span class="row-name">Латте</span></div></li><li><div class="row-head"><span class="row-name">Малиновый раф с сырно-фисташковой пенкой</span></div></li><li><div class="row-head"><span class="row-name">Чай</span></div></li></ul></article></div></div></section>
+<section class="sheet" id="takeaway"><div class="wrap"><div class="story">
+<img src="img/packed-1600.webp" srcset="img/packed-480.webp 480w, img/packed-960.webp 960w, img/packed-1600.webp 1600w" sizes="(max-width:850px) 68vw, 48vw" width="3024" height="4032" alt="Два напитка и сэндвичи в бумажных пакетах NUGA у окна" loading="lazy">
+<div><h2>С <em>собой</em></h2><p>К кофе на прогулку можно взять сэндвич с курицей, сливочный круассан или злаковое печенье с клюквой и шоколадом.</p></div>
+<img src="img/outside-1600.webp" srcset="img/outside-480.webp 480w, img/outside-960.webp 960w, img/outside-1600.webp 1600w" sizes="(max-width:850px) 68vw, 46vw" width="4284" height="5712" alt="Стакан кофе с наклейкой на фоне входа в NUGA" loading="lazy">
+</div>
+<h2 class="sheet" id="inside">Внутри «Нуги»</h2><div class="gallery"><div class="g-cell"><img src="img/room-1600.webp" srcset="img/room-480.webp 480w, img/room-960.webp 960w, img/room-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Вид от стола на барную стойку, кирпичную стену и гирлянды" width="4284" height="5712" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/table-922.webp" srcset="img/table-480.webp 480w, img/table-922.webp 922w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стол у высокого окна и зеркало на кирпичной стене" width="922" height="1230" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/shelf-1600.webp" srcset="img/shelf-480.webp 480w, img/shelf-960.webp 960w, img/shelf-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Полка с подсветкой и стаканчиками над меню" width="4284" height="4284" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/hall-1600.webp" srcset="img/hall-480.webp 480w, img/hall-960.webp 960w, img/hall-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал с круглыми столиками и вывеской над стойкой" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/counter-1440.webp" srcset="img/counter-480.webp 480w, img/counter-960.webp 960w, img/counter-1440.webp 1440w" sizes="(min-width: 900px) 50vw, 92vw" alt="Бариста за стойкой под красной вывеской" width="1440" height="2560" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/window-1600.webp" srcset="img/window-480.webp 480w, img/window-960.webp 960w, img/window-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Место у окна с видом на деревья" width="2002" height="3558" loading="lazy" decoding="async"></div></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/216172705725/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/216172705725?comments" title="Отзывы о «NUGA» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, Студенческая, 1</p>
+        <ul class="hours"><li>Пн–Пт 07:30–20:00</li><li>Сб 07:30–18:00</li><li>Вс 10:00–18:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.677247%2C%22lon%22%3A39.205926%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001095374559%22%7D" title="NUGA на карте" loading="lazy"></iframe>
+        <a class="map-link" href="https://2gis.ru/voronezh/firm/70000001095374559">Найти в 2ГИС ↗</a>
+        <a class="visit-phone" href="tel:+79507744377">+7 (950) 774-43-77</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.677247%2C39.205926">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79507744377">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/front-1600.webp" srcset="img/front-480.webp 480w, img/front-960.webp 960w, img/front-1600.webp 1600w" sizes="(max-width:850px) 90vw, 42vw" width="4032" height="2268" alt="Белая дверь с вывеской NUGA на солнечной стороне дома" loading="lazy">        <p>Ищите белую дверь под вывеской NUGA. Справа от букв — красная табличка.</p></div>
+        <ul class="features"><li>Можно с собакой</li><li>Кофе с собой</li><li>Еда навынос</li></ul>
+        <ul class="socials"><li><a href="https://vk.ru/nuga_cafe" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/nuga_vrn" rel="noopener">Telegram</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото из <a href="https://vk.ru/nuga_cafe">ВКонтакте</a> и с <a href="https://yandex.ru/maps/org/nuga/216172705725/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото кофейни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const frames=[...document.querySelectorAll('.chapter-photo')];
+function paint(){
+  const positions=frames.map(frame=>frame.getBoundingClientRect());
+  frames.forEach((frame,i)=>{
+    const box=positions[i];
+    const t=motion.matches?1:Math.min(1,Math.max(0,(innerHeight-box.top)/(innerHeight*.45+box.height*.5)));
+    frame.parentElement.style.setProperty('--angle',(9-15*t)+'deg');
+    frame.parentElement.style.setProperty('--slide',180*(1-t)+'%');
+    frame.style.setProperty('--zoom',1.09-.09*t);
+  });
+}
+addEventListener('scroll',paint,{passive:true});
+addEventListener('resize',paint);
+motion.addEventListener('change',paint);
+paint();
+</script></body></html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fancy Coffee — кофейня в Воронеже</title>
+<meta name="description" content="Классика и фирменные рафы. Кофейня «Фэнси» на улице Мира в Воронеже">
+<meta name="theme-color" content="#153126">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/oswald.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf) format("truetype");font-weight:200 700;font-display:swap}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{
+  --green:#153126;--cream:#f6ead0;--label:#edce95;--line:#a9aa91;--light-line:#6f8373;
+  --edge:clamp(16px,5vw,88px);--space:clamp(48px,8vw,112px);
+  --display:Oswald,Onest,system-ui,sans-serif;--ease:cubic-bezier(.23,1,.32,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--green);font:400 16px/1.5 Onest,system-ui,sans-serif}
+h1,h2,h3,p,figure,ul{margin:0}
+ul{list-style:none;padding:0}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.27em;touch-action:manipulation}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1;letter-spacing:-.025em}
+h2{font-size:clamp(48px,7vw,106px)}
+h3{font-size:clamp(25px,3vw,42px)}
+.wrap{width:min(100% - var(--edge)*2,1328px);margin-inline:auto}
+.skip-link{position:absolute;z-index:10;inset:8px auto auto 8px;transform:translateY(-200%);background:var(--cream);padding:12px}
+.skip-link:focus{transform:none}
+.nav,.hero,.journey{background:var(--green);color:var(--cream)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.wordmark{font-family:var(--display);font-size:24px;line-height:1;font-weight:650;text-transform:uppercase;text-decoration:none}
+.top ul{display:flex;gap:clamp(16px,3vw,40px);font-size:14px}
+.top a{display:inline-flex;align-items:center;min-height:44px}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+section[id]{scroll-margin-top:12px}
+.hero{min-height:calc(100svh - 99px);display:grid;grid-template-rows:1fr auto}
+.hero-stage{position:relative;display:grid;align-items:end;isolation:isolate;overflow:hidden;min-height:clamp(468px,63svh,810px)}
+.hero-photo,.hero-photo img{position:absolute;inset:0;width:100%;height:100%}
+.hero-photo img{object-fit:cover;object-position:52% 39%}
+.hero-title{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:clamp(8px,2.4vw,36px);padding-block:clamp(16px,3.3vw,75px);margin-bottom:clamp(28px,6vw,104px)}
+.hero-title::before{content:"";position:absolute;inset:-1px calc(-1 * var(--edge) - 5vw);z-index:-1;background:var(--label);transform:skewY(-5deg)}
+.hero-title h1{font-size:clamp(43px,13.55vw,216px);line-height:.98;color:var(--green);text-transform:uppercase;white-space:nowrap;letter-spacing:-.042em}
+.seal{width:clamp(43px,9vw,142px);flex:none;clip-path:circle(49%);mix-blend-mode:multiply}
+.hero-rail{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:128px;padding-block:20px 24px}
+.hero-rail p{font-size:clamp(20px,2.7vw,42px);line-height:1.04;font-family:var(--display);font-weight:550;letter-spacing:-.023em}
+.hero-rail span.street{display:block;margin-top:8px;color:#eddfbd}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:10px 18px;font-weight:600;text-decoration:none;border:1px solid currentColor;border-radius:4px;transition:opacity 180ms var(--ease),transform 160ms var(--ease)}
+.btn.primary{background:var(--green);border-color:var(--green);color:var(--cream)}
+.hero .btn.primary{background:var(--label);border-color:var(--label);color:var(--green)}
+.btn.primary:focus-visible{outline-color:var(--green)}
+.hero .btn.primary:focus-visible{outline-color:var(--cream)}
+.btn:active{transform:scale(.97)}
+.photo{overflow:hidden}
+.photo img,.g-cell img{height:100%;object-fit:cover;transition:transform 240ms var(--ease)}
+@media(hover:hover) and (pointer:fine){.btn:hover{opacity:.83;transform:translateY(-2px)}.btn:active{transform:scale(.97)}.photo:hover img,.g-cell:hover img{transform:scale(1.025)}}
+.journey{padding-block:var(--space);border-top:1px solid var(--light-line)}
+.journey-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(24px,4vw,60px)}
+.journey-head p{max-width:31ch;color:#eddfbd}
+.journey-head h2{color:var(--label)}
+.view-track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.view-frame{border:6px solid var(--label);padding:4px;background:var(--green);position:relative;overflow:hidden}
+.view-frame img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
+.view-street{aspect-ratio:1.42;object-position:52% 43%}
+.view-inside{display:grid;grid-template-columns:55% 45%;grid-template-rows:minmax(0,1fr);aspect-ratio:1.42;min-height:0;overflow:hidden}
+.view-inside img{object-position:43% 46%}
+@supports(animation-timeline:view()){
+  @media(prefers-reduced-motion:no-preference) and (scripting:enabled){
+    .journey.has-interior{view-timeline-name:--ride;view-timeline-axis:block;padding-block:0;min-height:178svh}
+    .has-interior .passage{position:sticky;top:10px;padding-block:clamp(24px,4vh,58px)}
+    .has-interior .view-frame{height:min(58svh,690px)}
+    .has-interior .view-track{display:flex;gap:0;height:100%;animation:pass linear both;animation-timeline:--ride;animation-range:contain 8% contain 92%}
+    .has-interior .view-track > *{width:100%;flex:none;aspect-ratio:auto}
+    .has-interior .view-inside{grid-template-columns:minmax(0,60%) 40%}
+    @keyframes pass{to{transform:translateX(-100%)}}
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  [data-enter]{animation:enter 520ms var(--ease) both}
+  @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .sheet:target{animation:arrive 150ms var(--ease)}
+  @keyframes arrive{from{opacity:.84}to{opacity:1}}
+}
+.menu{padding-block:var(--space)}
+.menu-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:clamp(24px,4vw,52px)}
+.menu-head p{margin-bottom:5px}
+.menu-board{columns:2;column-gap:clamp(12px,4vw,60px);column-rule:1px solid var(--line)}
+.kg{display:inline-block;width:100%;margin-bottom:20px;break-inside:avoid;border-bottom:1px solid var(--line)}
+.kg h3{display:flex;align-items:center;padding:12px 16px;min-height:62px;background:var(--green);color:var(--cream);font-size:clamp(22px,2.5vw,38px)}
+.bare,.lines{padding:10px 0 16px}
+.bare li,.ln{padding-block:8px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.bare li:last-child,.ln:last-child{border-bottom:0}
+.ln{display:flex;justify-content:space-between;gap:8px}
+.sz{display:block;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sz i{font-style:normal}
+.view-inside img+img{border-left:4px solid var(--green);object-position:55% 52%}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1vw,16px);margin-top:clamp(24px,4vw,56px)}
+.g-cell{overflow:hidden;aspect-ratio:1/1}
+.g-cell:nth-child(2) img{object-position:70% 41%}
+.g-cell:nth-child(3) img{object-position:50% 92%}
+.g-cell:nth-child(5) img{object-position:50% 78%}
+.reviews{background:var(--label);padding-block:var(--space)}
+.review-grid{display:grid;grid-template-columns:minmax(160px,.74fr) minmax(0,1.26fr);gap:clamp(24px,5vw,72px);align-items:start}
+.review-grid h2{margin-bottom:12px}
+.review-grid a,.map-link,.visit-more .walk{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.reviews-frame,.map-frame{display:block;width:100%;border:0;background:#fff}
+.reviews-frame{height:440px}
+.visit{padding-block:var(--space)}
+.visit h2{margin-bottom:clamp(24px,5vw,64px)}
+.visit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,96px)}
+.visit-address{font-family:var(--display);font-size:clamp(27px,4vw,52px);font-weight:550;line-height:1.05;letter-spacing:-.03em}
+.hours{margin:8px 0 16px;font-variant-numeric:tabular-nums}
+.map-frame{height:352px}
+.map-shell{border:1px solid var(--line)}
+.visit-phone{display:inline-flex;align-items:center;min-height:44px;font-size:clamp(23px,3vw,38px);font-weight:600;line-height:1.15;margin:6px 0 12px}
+.visit-more > p{max-width:42ch}
+.visit-more .walk{margin-bottom:8px}
+.visit-more .photo{aspect-ratio:1.35;margin-bottom:16px}
+.visit-more img{object-position:50% 7%}
+.visit-more h3{font-size:clamp(22px,2.3vw,32px);margin-top:24px;margin-bottom:9px}
+.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
+.socials a,.foot a{display:inline-flex;align-items:center;min-height:44px}
+.closing{background:var(--green);color:var(--cream)}
+.foot{padding-block:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px}
+@media(min-width:621px){.hero-photo{left:-18%;width:118%}}
+@media(max-width:850px){
+  .hero-rail{min-height:120px}
+  .hero-title h1{font-size:13.9vw}
+  .hero-title .seal{width:8.5vw}
+}
+@media(max-width:620px){
+  .top{min-height:54px}
+  .top ul{gap:14px}
+  .hero{min-height:calc(100svh - 109px)}
+  .hero-stage{min-height:clamp(330px,51svh,552px)}
+  .hero-title{padding-block:14px;margin-bottom:clamp(42px,8svh,78px)}
+  .hero-title h1{font-size:13.8vw}
+  .hero-title .seal{width:10vw}
+  .hero-rail{display:grid;min-height:0;gap:12px;padding-block:18px 22px}
+  .hero-rail p{font-size:clamp(23px,6.3vw,32px)}
+  .hero-rail span.street{margin-top:6px;font-size:14px}
+  .hero .btn,.visit .btn{padding-inline:12px;font-size:14px}
+  .journey-head,.menu-head{display:block}
+  .journey-head h2{margin-bottom:10px}
+  .journey-head p{font-size:15px}
+  .view-track{grid-template-columns:1fr}
+  .view-inside{grid-template-columns:60% 40%}
+  @supports(animation-timeline:view()){
+    @media(prefers-reduced-motion:no-preference) and (scripting:enabled){
+      .has-interior .view-frame{height:min(53svh,490px)}
+      .has-interior .view-inside{grid-template-columns:minmax(0,65%) 35%}
+    }
+  }
+  .view-frame{border-width:4px}
+  .view-street{object-position:42% 49%}
+  .menu-head p{margin-top:10px}
+  .kg h3{min-height:56px;padding:10px;font-size:clamp(21px,5.5vw,28px)}
+  .bare,.lines{padding:6px 0 10px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,4vw,60px)}
+  .g-cell{aspect-ratio:3/4}
+  .review-grid,.visit-grid{grid-template-columns:1fr}
+  .review-grid{gap:12px}
+  .reviews-frame{height:400px}
+  .foot{display:block}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/fancy/"><meta property="og:title" content="Fancy Coffee — Воронеж"><meta property="og:description" content="Классика и фирменные рафы. Кофейня «Фэнси» на улице Мира в Воронеже."><meta property="og:image" content="https://stepanindanil07-source.github.io/fancy/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a href="#main" class="skip-link">К содержанию</a>
+<header class="nav"><div class="wrap top">
+  <a class="wordmark" href="#home">Фэнси</a>
+  <nav aria-label="Разделы"><ul>
+    <li><a href="#menu">Меню</a></li>
+    <li><a href="#visit">Как найти</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="hero sheet" id="home">
+  <div class="hero-stage">
+    <figure class="hero-photo">
+      <img src="img/counter-1600.webp" srcset="img/counter-480.webp 480w, img/counter-960.webp 960w, img/counter-1600.webp 1600w" sizes="(max-width:620px) max(680px, 94svh), max(100vw, 130svh)" width="2200" height="1536" alt="Стойка Fancy Coffee у окна с подвесными лампами" fetchpriority="high">
+    </figure>
+    <div class="wrap hero-title hero-text" data-enter>
+      <h1 translate="no">Fancy Coffee</h1>
+      <img class="seal" src="img/seal-480.webp" alt="" width="140" height="140" decoding="async">
+    </div>
+  </div>
+  <div class="wrap hero-rail">
+    <div>
+      <p>Классика и фирменные рафы</p>
+      <span class="street">Воронеж · ул. Мира, 2</span>
+    </div>
+    <div class="actions">
+      <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.678157%2C39.206775">Маршрут <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
+<section class="journey has-interior" id="place">
+  <div class="wrap passage">
+    <div class="journey-head">
+      <h2>Кофе у окна</h2>
+      <p>За стойкой два места. Можно посидеть с чашкой кофе или взять его с собой.</p>
+    </div>
+    <div class="view-frame">
+      <div class="view-track">
+        <img class="view-street" src="img/window-1600.webp" srcset="img/window-480.webp 480w, img/window-960.webp 960w, img/window-1600.webp 1600w" sizes="(max-width:620px) max(560px, 80svh), 90vw" width="2200" height="1528" alt="Окно «Фэнси» с лампочками, скамейка и белая дверь справа" loading="lazy" decoding="async">
+        <figure class="view-inside">
+          <img src="img/bar-1600.webp" srcset="img/bar-480.webp 480w, img/bar-960.webp 960w, img/bar-1600.webp 1600w" sizes="(max-width:620px) 65vw, 55vw" width="1920" height="2560" alt="Стойка с высокими стульями у окна «Фэнси»" loading="lazy" decoding="async">
+          <img src="img/lights-1600.webp" srcset="img/lights-480.webp 480w, img/lights-960.webp 960w, img/lights-1600.webp 1600w" sizes="(max-width:620px) 50vw, 40vw" width="3024" height="4032" alt="Подвесные лампы и флажки над стойкой" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="menu sheet" id="menu">
+  <div class="wrap">
+    <div class="menu-head">
+      <h2>Меню</h2>
+      <p>Наличие и цены подскажут в кофейне.</p>
+    </div>
+    <div class="menu-board"><section class="kg" id="m-1" data-k="0"><h3>Классика</h3><ul class="bare"><li>Двойной эспрессо</li><li>Американо</li><li>Капучино</li><li>Флэт-уайт</li><li>Латте</li><li>Раф</li></ul></section><section class="kg" id="m-2" data-k="1"><h3>Фирменный кофе</h3><ul class="bare"><li>Малиново-миндальный раф</li><li>Бананово-арахисовый раф</li></ul></section><section class="kg" id="m-3" data-k="2"><h3>Холодный кофе</h3><ul class="bare"><li>Бамбл с апельсином или гранатом</li><li>Эспрессо-тоник</li><li>Айс-латте</li></ul></section><section class="kg" id="m-4" data-k="3"><h3>Чай и другие напитки</h3><ul class="bare"><li>Чай с клюквой и можжевельником</li><li>Листовой чай</li><li>Матча-латте</li><li>Какао</li><li>Горячий шоколад</li><li>Цикорий-латте</li><li>Лимонад «Мармелад»</li><li>Молочный коктейль</li></ul></section></div>
+    <div class="gallery"><div class="g-cell"><img src="img/latte-1600.webp" srcset="img/latte-480.webp 480w, img/latte-960.webp 960w, img/latte-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чашка кофе с рисунком из молочной пены" width="1650" height="2200" style="object-position:50% 45%" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/planter-1600.webp" srcset="img/planter-480.webp 480w, img/planter-960.webp 960w, img/planter-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Кашпо и лампа у окна" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/heart-1600.webp" srcset="img/heart-480.webp 480w, img/heart-960.webp 960w, img/heart-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стакан с чёрным сердцем на стойке" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/branded-1600.webp" srcset="img/branded-480.webp 480w, img/branded-960.webp 960w, img/branded-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Розовый напиток в стакане с надписью «Фэнси»" width="2736" height="3648" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/cups-1600.webp" srcset="img/cups-480.webp 480w, img/cups-960.webp 960w, img/cups-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Три стакана кофе на деревянной стойке" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/wreath-1600.webp" srcset="img/wreath-480.webp 480w, img/wreath-960.webp 960w, img/wreath-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Венок в окне кофейни" width="3024" height="4032" loading="lazy" decoding="async"></div></div>
+  </div>
+</section>
+<section class="reviews" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/57704041134/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/57704041134?comments" title="Отзывы о «Fancy Coffee» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, ул. Мира, 2</p>
+        <ul class="hours"><li>Ежедневно 08:00–19:50</li></ul>
+        <div class="map-shell"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.678157%2C%22lon%22%3A39.206775%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001037579873%22%7D" title="Fancy Coffee на карте" loading="lazy"></iframe></div>
+        <div><a class="map-link" href="https://2gis.ru/voronezh/firm/70000001037579873">Открыть в 2ГИС <span aria-hidden="true">↗</span></a></div>
+        <a class="visit-phone" href="tel:+79601356737">+7 (960) 135-67-37</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.678157%2C39.206775">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79601356737">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+        <p>Ищите окно с лампочками и вывеску fancy coffee. Белая дверь — справа.</p>
+        <a class="walk" href="https://2gis.ru/voronezh/directions/tab/pedestrian/points/39.206252,51.679694%7C39.206775,51.678157;70000001037579873">Пешком от вокзала <span aria-hidden="true">↗</span></a>
+        <figure class="photo">
+          <img src="img/facade-960.webp" srcset="img/facade-480.webp 480w, img/facade-960.webp 960w" sizes="(max-width:620px) 95vw, 45vw" width="960" height="1280" alt="Вывеска fancy coffee над арочным окном. Справа от окна видна белая дверь" loading="lazy" decoding="async">
+        </figure>
+        <h3>Полезно знать</h3><ul class="features"><li>Кофе с собой</li><li>Можно с собакой</li><li>Wi-Fi</li><li>Можно зарядить телефон</li></ul>
+        <h3>Соцсети</h3><ul class="socials"><li><a href="https://t.me/fancy_coffee" rel="noopener">Telegram</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+  <p>Фото без подтверждённых дат публикации.</p><p><a href="https://yandex.ru/maps/org/fensi/57704041134/">Фото: Яндекс Карты</a></p>
+</div></footer>
+</body>
+</html>

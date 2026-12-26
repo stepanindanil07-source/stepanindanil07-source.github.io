@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>НомНом — кофейня в Воронеже</title>
+<meta name="description" content="Кофе с вашим рисунком. Кофейня в Воронеже на проспекте Революции, 9А">
+<meta name="theme-color" content="#ffbfd8">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#221e20;--pink:#ffbfd8;--green:#cbec81;--cream:#fff8ec;--edge:clamp(20px,5vw,110px);--gap:clamp(54px,7vw,136px)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ul,figure{margin:0}
+body{background:var(--pink);color:var(--ink);font:500 18px/1.4 Onest,sans-serif}
+ul{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px;gap:8px;transition:transform .2s}
+a:focus-visible{outline:3px solid #4940cc;outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{width:calc(100% - var(--edge) * 2);max-width:1600px;margin:auto}
+header,nav,.actions,.intro{display:flex;align-items:center;gap:clamp(14px,3vw,56px)}
+header,.intro{justify-content:space-between}
+header{height:74px;font-size:17px;font-weight:650}
+nav a,.btn{text-decoration:none}
+.hero,.columns,.review-grid,.visit-grid{display:grid;grid-template-columns:1fr 1fr}
+.hero{border-block:2px solid;min-height:min(calc(100svh - 110px),1100px)}
+.copy{padding:4vw var(--edge);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+h1{font-size:clamp(84px,11vw,200px);width:min(100%,54svh,570px);aspect-ratio:1.52;overflow:hidden;mix-blend-mode:multiply}
+h1 img{object-fit:cover}
+h2,h3,.lead{font-weight:850;line-height:1;letter-spacing:-.055em;text-wrap:balance}
+.lead{font-size:clamp(29px,3.2vw,64px);margin:28px 0 0}
+.copy p:not(.location){max-width:36ch;text-wrap:balance}
+.actions{gap:12px;margin-top:30px}
+.btn{padding:14px clamp(21px,2.4vw,48px);border:2px solid var(--ink);font-weight:700;border-radius:60px;justify-content:center;line-height:1.2}
+.primary{background:var(--ink);color:white}
+.cup{position:relative;border-left:2px solid;overflow:hidden;background:#acd261}
+.cup img{position:absolute;object-position:50% 46%}
+.time{position:absolute;bottom:5%;right:5%;display:flex;flex-direction:column;justify-content:center;text-align:center;aspect-ratio:1;width:clamp(112px,13vw,230px);background:var(--pink);clip-path:url(#flower);transform:rotate(9deg);font-size:clamp(13px,1.3vw,24px);line-height:1.3}
+.time strong{font-size:1.23em;letter-spacing:-.05em}
+@media(min-width:761px){.location{display:none}}
+.visit-more p{margin-bottom:28px}
+.more{margin-top:24px;font-weight:700}
+.menu:before,footer:before{content:"";position:absolute;inset:0 0 auto;height:clamp(30px,4vw,74px);background:repeating-conic-gradient(var(--ink) 0 25%,var(--cream) 0 50%) 0 0/auto 100%;background-size:clamp(30px,4vw,74px) 100%}
+h2{font-size:clamp(46px,calc(26px + 6vw),150px)}
+h3{font-size:clamp(38px,4vw,82px)}
+section:not(.hero){padding-block:var(--gap)}
+.menu,footer{position:relative}
+section.menu{background:var(--cream);padding-top:calc(var(--gap) + clamp(30px,4vw,74px))}
+.intro{margin-bottom:44px;align-items:baseline}
+.columns,.visit-grid,.review-grid{gap:4vw}
+.tray{display:grid;gap:30px;align-content:start}
+.tray img{aspect-ratio:1;height:auto;clip-path:url(#flower)}
+.menu-card+ .menu-card{margin-top:64px}
+.services{margin-top:22px}
+.services li{border-bottom:1px solid #221e2050;padding:13px 0;font-size:clamp(19px,1.65vw,32px);letter-spacing:-.025em}
+.room h2,.visit h2{margin-bottom:36px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+.gallery img{border-radius:8% / 6%;aspect-ratio:3/4;height:auto}
+.reviews{background:var(--green)}
+.reviews a{margin-top:20px}
+iframe{width:100%;border:0;height:380px;background:white;border-radius:20px}
+.visit{background:var(--cream)}
+.visit-address,.visit-phone{font-size:clamp(24px,2.4vw,48px);font-weight:750;letter-spacing:-.04em}
+.hours{margin:10px 0 22px}
+.visit-phone{display:flex;width:fit-content;margin-top:16px}
+.visit-more h3{margin:0 0 18px;font-size:clamp(30px,3vw,52px)}
+.visit-more ul+h3{margin-top:40px}
+.visit-more li{padding-block:10px;border-bottom:1px solid #221e2050}
+.foot{padding:calc(32px + clamp(30px,4vw,74px)) 0 32px;font-size:15px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.foot a:last-child{justify-self:end}
+@media(max-width:540px){
+.foot{grid-template-columns:1fr;justify-items:center;gap:4px;padding-block:54px 20px}
+.foot a:last-child{justify-self:center}
+}
+@media(max-width:760px){
+body{font-size:16px}
+header{height:54px;font-size:14px;gap:0}
+nav{gap:16px}
+header>span{display:none}
+nav{width:100%;justify-content:space-between}
+.hero,.columns,.visit-grid,.review-grid{grid-template-columns:100%;gap:0}
+.copy{padding:16px}
+.location{font-size:clamp(12px,3.55vw,15px);margin-bottom:10px}
+h1{width:min(57vw,24svh,315px)}
+.lead{font-size:clamp(23px,7vw,40px);margin:10px 0 0}
+.actions{margin-top:18px;gap:9px}
+.btn{padding:13px 19px}
+.cup{border-left:none;border-top:2px solid;height:min(99vw,59svh)}
+.intro{display:block;margin-bottom:20px}
+.intro p{margin-top:12px}
+.tray{display:flex;gap:2%;margin-bottom:18px}
+.tray img{width:32%}
+.review-grid,.visit-grid{gap:30px}
+.gallery{grid-template-columns:1fr 1fr;gap:12px}
+.gallery img:first-child{grid-column:span 2;aspect-ratio:1}
+.menu-card+.menu-card{margin-top:44px}
+}
+@media(prefers-reduced-motion:no-preference){
+@keyframes enter{from{opacity:0;transform:translateY(12px) scale(.96)}}
+h1{animation:enter .48s cubic-bezier(.2,.8,.2,1)}
+section:target{animation:sheet .15s ease-out}
+@keyframes sheet{from{opacity:.55}}
+.live .tray{position:sticky;top:10svh;display:grid;place-items:center;align-self:start;height:78svh;align-content:center}
+.live .tray img{grid-area:1/1;width:min(100%,74svh);opacity:0;transform:rotate(-12deg) scale(.88);transition:opacity .28s,transform .4s cubic-bezier(.2,.8,.25,1)}
+.live .tray img.on{opacity:1;transform:none}
+@media(max-width:760px){
+.live .tray{height:30svh;top:0;background:var(--cream);z-index:1;margin:0}
+.live .tray img{width:min(88vw,27svh)}
+}
+@media(hover:hover){a:hover{transform:translateY(-2px);text-decoration:underline}.btn:hover{background:var(--green);color:var(--ink);text-decoration:none}}
+a:active{transform:scale(.97)}
+@media(hover:hover){.gallery img{transition:transform .24s}.gallery img:hover{transform:scale(1.025)}}
+}
+</style><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/nomnom/"><meta property="og:title" content="НомНом — Воронеж"><meta property="og:description" content="Кофе с вашим рисунком. Кофейня в Воронеже на проспекте Революции, 9А."><meta property="og:image" content="https://stepanindanil07-source.github.io/nomnom/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="flower" clipPathUnits="objectBoundingBox"><path d="M.32 .13 C.38 -.04 .62 -.04 .68 .13 C.88 .06 1 .25 .91 .405 C1.08 .51 .995 .75 .83 .75 C.85 .96 .63 1.06 .5 .91 C.37 1.06 .15 .96 .17 .75 C.005 .75 -.08 .51 .09 .405 C0 .25 .12 .06 .32 .13Z"/></clipPath></defs></svg>
+<header class="nav wrap"><span>Кофейня · Воронеж, просп. Революции, 9А</span><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#room">Зал</a><a href="#reviews">Отзывы</a><a href="#visit">Как найти</a></nav></header>
+<main>
+<section class="hero" id="home">
+<div class="copy">
+<p class="location">Кофейня · Воронеж, просп. Революции, 9А</p>
+<h1><img src="img/mark-480.webp" alt="НомНом" width="480" height="480"></h1>
+<p class="lead">Кофе с вашим рисунком</p>
+<div class="actions"><a class="btn primary" href="#menu">Меню ↓</a><a class="btn" href="https://yandex.ru/maps/?rtext=~51.678036%2C39.214768">Маршрут ↗</a></div>
+</div>
+<figure class="cup"><img src="img/foam-1600.webp" srcset="img/foam-480.webp 480w, img/foam-960.webp 960w, img/foam-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="4800" height="6000" alt="Рисунок на пенке в клетчатом стакане НомНом" fetchpriority="high"><span class="time">Каждый день<strong>09:00–21:00</strong></span></figure>
+</section>
+<section class="menu" id="menu"><div class="wrap">
+<div class="intro"><h2>Меню</h2><p>Цены и наличие уточняйте у бариста.</p></div>
+<div class="columns"><div class="tray">
+<img src="img/drinks-1600.webp" srcset="img/drinks-480.webp 480w, img/drinks-960.webp 960w, img/drinks-1600.webp 1600w" sizes="(max-width:760px) 30vh, 42vw" alt="Три напитка в цветных чашках" width="3996" height="5000" loading="lazy">
+<img src="img/sandwich-1600.webp" srcset="img/sandwich-480.webp 480w, img/sandwich-960.webp 960w, img/sandwich-1600.webp 1600w" sizes="(max-width:760px) 30vh, 42vw" alt="Сэндвич на клетчатой бумаге" width="2045" height="2560" loading="lazy">
+<img src="img/sweet-1600.webp" srcset="img/sweet-480.webp 480w, img/sweet-960.webp 960w, img/sweet-1600.webp 1600w" sizes="(max-width:760px) 30vh, 42vw" alt="Розовые пирожные на голубой подставке" width="3990" height="5000" loading="lazy">
+</div><div><div class="menu-card"><h3 class="menu-group">Напитки</h3><ul class="services"><li><span class="service-name">Эспрессо</span></li><li><span class="service-name">Фильтр</span></li><li><span class="service-name">Капучино</span></li><li><span class="service-name">Латте</span></li><li><span class="service-name">Флэт-уайт</span></li><li><span class="service-name">Сливочный кофе (раф)</span></li><li><span class="service-name">Какао «Кедровый орех»</span></li><li><span class="service-name">Матча «Тирамису»</span></li><li><span class="service-name">Чай Малина-Ежевика</span></li><li><span class="service-name">Кофе с апельсиновым соком (бамбл)</span></li><li><span class="service-name">Эспрессо-тоник</span></li><li><span class="service-name">Матча-тоник</span></li></ul></div><div class="menu-card"><h3 class="menu-group">Закуски</h3><ul class="services"><li><span class="service-name">Сэндвич с индейкой</span></li><li><span class="service-name">Сэндвич с лососем</span></li><li><span class="service-name">Сэндвич с мортаделлой</span></li><li><span class="service-name">Салат с лососем</span></li><li><span class="service-name">Салат с индейкой</span></li><li><span class="service-name">Сырники с домашним вареньем</span></li></ul></div><div class="menu-card"><h3 class="menu-group">Десерты</h3><ul class="services"><li><span class="service-name">Японское пирожное из рисового теста (моти)</span></li><li><span class="service-name">Макарон</span></li><li><span class="service-name">Трубочка со сгущенкой</span></li><li><span class="service-name">Тарталетка Лимон-Меренга</span></li><li><span class="service-name">Эклер Ваниль-Черника</span></li><li><span class="service-name">Тарталетка Клубника-Малина</span></li><li><span class="service-name">Тарталетка Груша-Карамель</span></li><li><span class="service-name">Наполеон</span></li><li><span class="service-name">Домашнее печенье</span></li></ul></div><a class="more" href="https://yandex.ru/maps/org/nomnom/149543947648/menu/">Всё меню на Яндекс Картах ↗</a></div></div></div></section>
+<section class="room" id="room"><div class="wrap"><h2>Внутри</h2><div class="gallery"><img src="img/room-1280.webp" srcset="img/room-480.webp 480w, img/room-960.webp 960w, img/room-1280.webp 1280w" sizes="(min-width: 900px) 760px, 100vw" alt="Зелёные диваны у окна" width="1280" height="1921" loading="lazy" decoding="async"><img src="img/table-1280.webp" srcset="img/table-480.webp 480w, img/table-960.webp 960w, img/table-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Столик в форме цветка у светящейся вывески" width="1280" height="1921" loading="lazy" decoding="async"><img src="img/counter-1280.webp" srcset="img/counter-480.webp 480w, img/counter-960.webp 960w, img/counter-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовая стойка и витрина десертов" width="1280" height="1921" loading="lazy" decoding="async"></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/149543947648/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/149543947648?comments" title="Отзывы о «НомНом» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, просп. Революции, 9А</p>
+        <ul class="hours"><li>Ежедневно 09:00–21:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.678036%2C%22lon%22%3A39.214768%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001076642784%22%7D" title="НомНом на карте" loading="lazy"></iframe>
+        <div><a class="map-link" href="https://2gis.ru/voronezh/firm/70000001076642784">Открыть в 2ГИС <span aria-hidden="true">↗</span></a></div>
+        <a class="visit-phone" href="tel:+74732029777">+7 (473) 202-97-77</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.678036%2C39.214768">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+74732029777">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+        <p>Кофейня на первом этаже.</p>
+        <h3>Полезно знать</h3><ul class="features"><li>Можно с собакой</li><li>Кофе с собой</li><li>Wi-Fi</li><li>Оплата картой и наличными</li></ul>
+        <h3>Соцсети</h3><ul class="socials"><li><a href="https://vk.ru/nomnom.coffee" rel="noopener">ВКонтакте</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot"><span>Фото и логотип НомНом</span><a href="https://vk.ru/nomnom.coffee">ВКонтакте</a><a href="https://yandex.ru/maps/org/nomnom/149543947648/gallery/">Яндекс Карты</a></div></footer>
+<script>
+const motion=matchMedia('(prefers-reduced-motion:no-preference)');
+const groups=[...document.querySelectorAll('.menu-card')], pictures=document.querySelectorAll('.tray img');
+function update(){
+  const current=Math.max(0,groups.findLastIndex(group=>group.getBoundingClientRect().top<=innerHeight*.57));
+  pictures.forEach((photo,i)=>photo.classList.toggle('on',i===current));
+}
+function setup(){
+  document.body.classList.toggle('live',motion.matches);
+  for(const event of ['scroll','resize']) {
+    if(motion.matches) addEventListener(event,update,{passive:true});
+    else removeEventListener(event,update);
+  }
+  update();
+}
+motion.addEventListener('change',setup);
+setup();
+</script></body></html>

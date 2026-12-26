@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Котокафе Mr. Moore — Воронеж</title>
+<meta name="description" content="Котокафе в Воронеже. Приходите на чай к котам. А если подружитесь, одного из них можно взять домой.">
+<meta name="theme-color" content="#fff6e5">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1600.webp" imagesrcset="img/hero-480.webp 480w, img/hero-960.webp 960w, img/hero-1600.webp 1600w" imagesizes="(max-width:760px) 95vw, 52vw">
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Lora";src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--ink:#39221c;--paper:#fff6e5;--red:#96291f;--peach:#ffcfad;--line:#bc9272;--g:max(5.5vw,(100vw - 1260px)/2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:clamp(17px,1.42vw,21px)/1.5 Onest,sans-serif}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;transition:opacity .18s,transform .18s}
+a:focus-visible,iframe:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+a:active{transform:scale(.97)}
+ul{list-style:none}
+h1,h2,h3,.tel,.addr{font:700 clamp(42px,5.2vw,80px)/1.04 Lora,serif;letter-spacing:-.055em;text-wrap:balance}
+h3,.tel,.addr{font-size:clamp(27px,3vw,46px);line-height:1.13}
+p{max-width:46ch;text-wrap:pretty}
+.nav .wrap,nav,.actions,.socials{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);flex-wrap:wrap}
+.nav .wrap{margin:0 var(--g);justify-content:space-between;border-bottom:1px solid;min-height:84px;font-size:16px;font-weight:600}
+header a,.btn,.socials a,.link{display:inline-flex;align-items:center;min-height:46px}
+header a{text-decoration:none}
+.logo{width:72px;color:var(--ink)}
+.btn{background:var(--red);color:white;text-decoration:none;border-radius:100px;padding:17px 30px;gap:12px;font-weight:600;font-size:18px;justify-content:center}
+.link{font-weight:600;gap:8px}
+.hero,.pair,.story,.visit-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:clamp(65px,7vw,114px) var(--g)}
+.hero{padding-block:clamp(48px,5vw,86px);min-height:calc(100svh - 108px);text-align:center;overflow:clip;gap:4%}
+.intro{position:relative;z-index:1}
+h1{font-size:min(8.7vw,124px);color:var(--red);letter-spacing:-.081em;white-space:nowrap;line-height:1.07;padding-right:.07em}
+.kicker{margin:auto;width:55%;transform:rotate(-3deg)}
+.hero p{margin:24px auto 30px;max-width:32ch;font-size:clamp(19px,1.62vw,24px)}
+.hero .actions{justify-content:center}
+.portrait{position:relative;width:87%;justify-self:center;aspect-ratio: .88;transform:rotate(5deg)}
+.portrait img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:67% 38%;transform:scale(1.29) rotate(-5deg);transform-origin:75% 33%}
+.oval{position:absolute;inset:0;border-radius:50%;overflow:hidden}
+.trim{position:absolute;inset:-6%;width:112%;max-width:none;height:112%;fill:none;stroke:var(--red)}
+.note{position:absolute;bottom:2%;right:0;background:var(--paper);border:2px solid var(--red);padding:6px 24px;color:var(--red);border-radius:50%;transform:rotate(-14deg);font:italic 700 clamp(22px,2.5vw,38px) Lora,serif}
+.thread{position:absolute;width:100%;left:-46%;bottom:-9%;overflow:visible;color:var(--red);transform:rotate(-5deg)}
+#meet{background:var(--peach);padding:clamp(56px,6vw,92px) var(--g);position:relative}
+#meet:before,#meet:after{content:"";position:absolute;inset:-13px 0 auto;height:14px;background:radial-gradient(ellipse at bottom,var(--peach) 67%,transparent 70%) center/34px 14px}
+#meet:after{top:auto;bottom:-13px;transform:rotate(180deg)}
+#meet h2{text-align:left}
+.story{align-items:start;padding:0;gap:6%;margin-top:5vw}
+.frames{position:sticky;top:15vh;height:min(70vh,41vw);margin:0 3%}
+.chapter-media-item{position:absolute;inset:0;overflow:hidden;border:10px solid var(--paper);transform:rotate(5deg) translateY(3%);opacity:0;transition:transform .38s ease-out,opacity .28s}
+.chapter-media-item.is-active{opacity:1;transform:rotate(-3deg)}
+.chapter-media-item:nth-child(2).is-active{transform:rotate(3deg)}
+.chapter-media-item img{width:100%;height:100%;object-fit:cover}
+.chapter-photo{display:none}
+.chapter{min-height:min(54vh,34vw);display:flex;flex-direction:column;justify-content:center;align-items:start;gap:18px}
+.chapter+.chapter{border-top:1px solid var(--line)}
+.chapter-num{color:var(--red);font:italic 700 24px Lora,serif}
+.pair img,.visit-grid img{width:100%;border-radius:46% 46% 4px 4px}
+.copy>*+*,.visit-grid div>*+*{margin-top:24px}
+.copy h3{margin-top:38px}
+#prices,footer{background:var(--red);color:var(--paper)}
+#prices{gap:4%;grid-template-columns: .85fr 1.15fr;align-items:start}
+#prices .btn,footer .btn{color:var(--red);background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #ffdfbe88;padding:20px 0}
+th:first-child{text-align:left;font-weight:400}
+thead th{color:#ffdfbe}
+tr:last-child td{font-weight:700}
+#games img{border-radius:45%}
+#visit{background:var(--ink);color:var(--paper);padding:6vw var(--g)}
+.visit-grid{align-items:start;padding:4vw 0 0;gap:9%}
+.visit-grid img{border-radius:0;max-height:340px;object-fit:cover}
+#visit .btn{color:var(--ink);background:var(--peach)}
+.map-frame,.reviews-frame{width:100%;border:0;height:340px;display:block}
+.reviews-frame{height:470px}
+footer{padding:24px var(--g);font-size:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sheet{position:fixed;inset:0;background:var(--paper);pointer-events:none;z-index:9;opacity:0}
+@keyframes enter{from{transform:translateY(12px);opacity:0}}
+@media(prefers-reduced-motion:no-preference){.intro,.oval{animation:enter .5s ease-out both}}
+@media(hover:hover){a:hover{opacity:.76}.btn:hover{transform:translateY(-2px)}.pair img,.visit-grid img{transition:transform .3s}.pair img:hover,.visit-grid img:hover{transform:scale(1.018)}}
+@media(max-width:980px){
+  .nav .wrap{font-size:15px}.btn{font-size:16px;padding:14px 21px}
+  .hero p{font-size:18px}
+  #prices{grid-template-columns:1fr 1.3fr}
+}
+@media(max-width:760px){
+  .nav .wrap{min-height:66px;gap:8px;flex-wrap:nowrap}
+  .logo{width:53px}.location{display:none}
+  nav{gap:4vw;font-size:clamp(14px,3.8vw,16px)}
+  .hero,.pair,.story,.visit-grid,#prices{grid-template-columns:100%;gap:34px}
+  .hero{padding-block:26px 56px;gap:38px;min-height:auto}
+  h1{font-size:min(18vw,108px)}
+  .kicker{width:min(52%,250px)}
+  .hero p{font-size:clamp(16px,4.5vw,19px);margin:14px auto 20px}
+  .portrait{width:min(78%,390px);aspect-ratio:.96}
+  .thread{left:-22%;bottom:-9%;width:92%}
+  h2{font-size:clamp(34px,10.6vw,54px)}
+  #meet h2{margin-bottom:32px;text-align:center}
+  .story{display:block}
+  .frames{position:relative;top:auto;height:min(37svh,78vw);margin:0 6%}
+  .chapter-media-item{border-width:7px}
+  .chapter{min-height:0;gap:12px;padding:38px 0 0}
+  .chapter+.chapter{border:none}
+  .steps{position:relative}
+  @media(prefers-reduced-motion:no-preference) and (min-height:521px){
+    .moving .track{height:184svh}
+    .moving .story{position:sticky;top:7svh}
+    .moving .steps{display:grid}
+    .moving .chapter{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .28s}
+    .moving .chapter.active{visibility:visible;opacity:1;transform:none}
+    .moving .chapter-num::after{content:" / 03";font-size:16px}
+  }
+  .pair{padding-block:54px}
+  .copy>*+*,.visit-grid div>*+*{margin-top:18px}
+  .pair img{max-height:340px;object-fit:cover}
+  #prices table{font-size:clamp(14px,4vw,18px)}
+  th,td{padding:14px 0}
+  th:first-child{width:36%}
+  #games img{order:2}
+  #visit{padding-block:52px}
+  .visit-grid{padding-top:30px}
+  .actions{gap:16px}
+}
+@media(prefers-reduced-motion:reduce),(max-height:520px){
+  *{transition:none!important;animation:none!important}
+  .story{display:block}.frames{display:none}.chapter-photo{display:block;width:100%}
+  .chapter-photo img{width:100%;height:min(74vw,340px);object-fit:cover}
+  .chapter{padding-block:30px;min-height:0}
+  @media(min-width:761px){
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+    .chapter{justify-content:start}
+    .chapter+.chapter{border:none}
+    .chapter-photo img{height:min(25vw,360px)}
+  }
+}
+#prices{position:relative}
+.peek{position:absolute;width:clamp(128px,14vw,200px);left:var(--g);bottom:100%;transform:translateY(23%)}
+#home{padding-bottom:max(100px,8vw)}
+@media(max-width:760px){.peek{left:auto;right:var(--g)}}
+.skip-link{position:absolute;left:8px;top:-100px;z-index:10;background:var(--paper);padding:10px}
+.skip-link:focus{top:8px}
+.tel{display:inline-flex;min-height:46px;align-items:center}
+.hero .btn:focus-visible,#games .btn:focus-visible{outline-color:var(--ink)}
+#prices .btn:focus-visible,#visit .btn:focus-visible{outline-color:var(--paper)}
+@media(min-width:761px) and (max-width:980px) and (orientation:portrait){
+  .hero{grid-template-columns:100%;gap:40px;padding-block:42px 65px}
+  .portrait{width:45%;aspect-ratio:1}
+  .kicker{width:210px}
+  .hero p{margin-block:15px}
+  .thread{left:-28%}
+}
+</style>
+<noscript><style>.frames{display:none}.story,.chapter-photo{display:block}.chapter{padding-block:24px}</style></noscript>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/mr-moore/"><meta property="og:title" content="Котокафе Mr. Moore — Воронеж"><meta property="og:description" content="Котокафе в Воронеже. Приходите на чай к котам. А если подружитесь, одного из них можно взять домой."><meta property="og:image" content="https://stepanindanil07-source.github.io/mr-moore/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#main">К содержанию</a>
+<header class="nav"><div class="wrap">
+  <a href="#home" aria-label="Взять кота домой"><svg class="logo" viewBox="0 0 94 68" aria-hidden="true">
+    <path fill="currentColor" d="M13 30Q11 3 16 3Q19 2 34 14Q46 10 59 14Q73 1 77 3Q81 6 80 32C91 69 4 69 13 30"/>
+    <g fill="none" stroke="#fff6e5" stroke-width="2.6" stroke-linecap="round"><path d="M26 32q5 7 11 0m18 0q5 7 11 0M40 43q3 4 6-1q4 5 7 1M45 39h3l-2 2Z"/></g>
+    <path fill="#96291f" d="M46 56Q24 42 30 67L46 61Q68 74 62 50Z"/>
+    <path stroke="currentColor" stroke-width="2" d="M20 40 0 36m20 8L2 49m70-9 22-4m-22 8 19 5"/>
+  </svg></a>
+  <nav aria-label="Разделы"><a href="#meet">Коты</a><a href="#prices">Цены</a><a href="#games">Игры</a><a href="#visit">Как найти</a></nav>
+  <a href="#visit" class="location">Воронеж, ул. Никитинская, 44</a>
+</div></header>
+<main id="main">
+<section class="hero">
+  <div class="intro">
+    <svg class="kicker" viewBox="0 0 320 88" aria-hidden="true">
+      <path d="M14 59l24 7M7 79l28-2M27 42l18 13M278 60l21-12m-16 21 29-5m-28 15 25 3M53 51Q56 25 66 8Q72 3 100 30M211 29Q240 2 246 10Q255 23 260 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"/>
+      <text x="159" y="76" font-family="Lora,serif" text-anchor="middle" font-weight="700" font-size="39">Котокафе</text>
+    </svg>
+    <h1 aria-label="Котокафе Mr. Moore">Mr. Moore</h1>
+    <p>Приходите на чай к котам. А если подружитесь, одного из них можно взять домой.</p>
+    <div class="actions"><a class="btn" href="tel:+79601390309">Записаться <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4q-1 16 17 17l1-5-5-2-2 2q-5-2-6-6l2-2-2-5Z"/></svg></a><a class="link" href="#prices">Цены ↓</a></div>
+  </div>
+  <div class="portrait">
+    <svg class="trim" viewBox="0 0 500 560" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="250" cy="280" rx="230" ry="256" stroke-width="2"/><ellipse cx="250" cy="280" rx="237" ry="263" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/></svg>
+    <div class="oval"><img src="img/hero-1600.webp" srcset="img/hero-480.webp 480w, img/hero-960.webp 960w, img/hero-1600.webp 1600w" sizes="(max-width:760px) 95vw, 52vw" alt="Полосатый Барс в зале котокафе" width="1920" height="2560" fetchpriority="high"></div>
+    <span class="note">Барс</span>
+    <svg class="thread" viewBox="0 0 530 164" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" aria-hidden="true">
+      <path d="M-680 100C-160 190-71 21 90 90S293 94 260 68C226 42 225 91 267 114C296 98 322 49 289 53Q270 53 267 75C278 136 372 146 417 100"/>
+      <g class="ball" transform="translate(455 82)"><circle r="63" fill="#ffb28e"/><path d="M-59 21Q-12-9 47-42M-61 8Q-21-19 38-50M-62-6Q-17-35 26-57M-50 37Q-4 4 55-29M-38 49Q-16 28 11 17Q21 39 15 61M-26 57Q-18 30 7 26M-8 62Q-4 34 13 37M29 55Q37 24 23 9M43 44Q51 17 35 1M55 29Q61 10 47-6M-49-16Q-47-45-27-56M-35-23Q-32-53-10-62M-19-33Q-14-55 5-62"/></g>
+    </svg>
+  </div>
+</section>
+<section id="meet">
+  <h2>Как подружиться с котом</h2>
+  <div class="track"><div class="story">
+    <div class="frames"><div class="chapter-media-item is-active" data-media="0"><img src="img/gallery-01-1350.webp" srcset="img/gallery-01-480.webp 480w, img/gallery-01-960.webp 960w, img/gallery-01-1350.webp 1350w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Рыжий кот сидит на ковре" width="1350" height="1800" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="1"><img src="img/gallery-02-1600.webp" srcset="img/gallery-02-480.webp 480w, img/gallery-02-960.webp 960w, img/gallery-02-1600.webp 1600w" sizes="(min-width: 900px) max(42vw, 112vh), 100vw" alt="Черепаховая кошка лежит на белой поверхности" width="1800" height="1350" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="2"><img src="img/gallery-03-1600.webp" srcset="img/gallery-03-480.webp 480w, img/gallery-03-960.webp 960w, img/gallery-03-1600.webp 1600w" sizes="(min-width: 900px) max(42vw, 112vh), 100vw" alt="Серо-белый кот спит на мягкой лежанке" width="1800" height="1350" loading="lazy" decoding="async"></div></div>
+    <div class="steps"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/gallery-01-1350.webp" srcset="img/gallery-01-480.webp 480w, img/gallery-01-960.webp 960w, img/gallery-01-1350.webp 1350w" sizes="100vw" alt="Рыжий кот сидит на ковре" width="1350" height="1800" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Пусть подойдёт сам</h3><p class="chapter-text">Не хватайте кота и не удерживайте его рядом. Дайте ему уйти, когда захочет. Фотографируйте без вспышки.</p></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/gallery-02-1600.webp" srcset="img/gallery-02-480.webp 480w, img/gallery-02-960.webp 960w, img/gallery-02-1600.webp 1600w" sizes="100vw" alt="Черепаховая кошка лежит на белой поверхности" width="1800" height="1350" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Угощение подождёт</h3><p class="chapter-text">Прежде чем покормить кота, спросите разрешения у администратора. Пока кот ест, не отвлекайте его.</p></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/gallery-03-1600.webp" srcset="img/gallery-03-480.webp 480w, img/gallery-03-960.webp 960w, img/gallery-03-1600.webp 1600w" sizes="100vw" alt="Серо-белый кот спит на мягкой лежанке" width="1800" height="1350" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Сон по расписанию кота</h3><p class="chapter-text">Спящего кота не будите. Пока он дремлет, можно налить себе чаю с печеньем или сыграть в настольную игру.</p></article></div>
+  </div></div>
+</section>
+<section class="pair" id="home">
+  <div class="copy">
+    <h2>Взять кота домой</h2><p>Карамелька и Куколка уже дома. Узнайте у администратора, кто из котов сейчас ищет семью и как заполнить анкету будущего хозяина.</p>
+    <a class="link" href="https://vk.ru/mr.moore_catcafe">Истории котов в ВК ↗</a>
+    <h3>Как ещё помочь</h3>
+    <p>Можно принести корм, наполнитель, пелёнки, игрушки или когтеточку. У входа стоит ящик для пожертвований.</p>
+  </div>
+  <img loading="lazy" src="img/about-1600.webp" srcset="img/about-480.webp 480w, img/about-960.webp 960w, img/about-1600.webp 1600w" sizes="(max-width:760px) 90vw, 43vw" width="4000" height="3000" alt="Зал котокафе: коты отдыхают на ковре и диване">
+</section>
+<section id="prices" class="pair">
+  <svg class="peek" viewBox="0 0 220 104" aria-hidden="true" fill="#ffb28e" stroke="#39221c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 64Q37 44 43 7Q48 3 81 25Q109 14 137 25Q170 1 175 6Q179 49 170 63Q166 88 110 88Q53 88 47 64Z"/>
+    <path d="M54 34 52 18 68 29M151 28 166 17 164 34" fill="#e97960" stroke="none"/>
+    <path d="M66 51q8 11 20 1m45-1q10 10 20-1M98 65q6 6 11-2 6 7 12 1M105 59h8l-4 4Z M18 52l39 9M24 72l33-5M159 61l40-9M161 67l35 4" fill="none"/>
+    <path d="M92 23l4 14 2-15m10-1v16l5-16m11 1-2 15 7-14" stroke="#96291f" fill="#96291f"/>
+    <path d="M37 82C37 62 77 63 77 83S37 104 37 82ZM143 83C143 62 183 64 183 82S143 104 143 83Z" fill="#fff6e5"/>
+    <path d="M51 96v-8m12 8v-8m94 8v-8m12 8v-8"/>
+  </svg>
+  <div class="copy">
+    <h2>Сколько стоит визит</h2>
+    <p>Вы платите за время в котокафе. Минимум с 1 января — полчаса.</p>
+    <p>Собираетесь в декабре? Уточните стоимость по телефону.</p>
+    <a href="tel:+79601390309" class="btn">Узнать цену на декабрь</a>
+  </div>
+  <div class="copy">
+    <h3 id="rates">С 1 января 2027 года</h3>
+    <table aria-labelledby="rates"><thead><tr><th scope="col">Время</th><th scope="col">Будни</th><th scope="col">Выходные</th></tr></thead><tbody><tr><th scope="row">30 минут</th><td>210 ₽</td><td>240 ₽</td></tr><tr><th scope="row">Первый час</th><td>7 ₽/мин</td><td>8 ₽/мин</td></tr><tr><th scope="row">Второй час</th><td>4 ₽/мин</td><td>5 ₽/мин</td></tr><tr><th scope="row">Третий час</th><td>3 ₽/мин</td><td>4 ₽/мин</td></tr><tr><th scope="row">Максимум за день</th><td>800 ₽</td><td>1000 ₽</td></tr></tbody></table>
+    <p>На выбор — скидка 30% на первый час детям до 14 лет со взрослым или бесплатный визит для именинника, если с ним придёт хотя бы один гость.</p>
+  </div>
+</section>
+<section id="games" class="pair">
+  <img loading="lazy" src="img/game-1600.webp" srcset="img/game-480.webp 480w, img/game-960.webp 960w, img/game-1600.webp 1600w" sizes="(max-width:760px) 90vw, 43vw" width="1920" height="1440" alt="Кот среди карточек настольной игры на ковре">
+  <div class="copy">
+    <h2>Игротека</h2>
+    <p>По пятницам и субботам с 19:00 до 22:00 в котокафе собираются за настольными играми. Запишитесь заранее.</p>
+    <p>С 1 января 2027 года участие стоит 500 ₽.</p>
+    <a class="btn" href="tel:+79601390309">Записаться на игру</a>
+  </div>
+</section>
+<section id="visit">
+  <h2>Как найти</h2>
+  <div class="visit-grid">
+    <div>
+      <p class="addr">Воронеж,<br>ул. Никитинская, 44</p>
+      <ul class="hours"><li>Пн–Чт 11:00–21:00</li><li>Пт–Вс 11:00–22:00</li></ul>
+      <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.664145%2C%22lon%22%3A39.192111%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001020970904%22%7D" title="Котокафе Mr. Moore на карте" loading="lazy"></iframe>
+      <p><a class="link" href="https://2gis.ru/voronezh/firm/70000001020970904">Адрес в 2ГИС ↗</a></p>
+      <p><a class="tel" href="tel:+79601390309">+7 (960) 139-03-09</a></p>
+      <div class="actions"><a class="btn" href="tel:+79601390309">Позвонить</a><a class="link route" href="https://yandex.ru/maps/?rtext=~51.664145%2C39.192111">Маршрут ↗</a></div>
+      <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/1408287573?comments" title="Отзывы о «Котокафе Mr. Moore» на Яндекс Картах" loading="lazy"></iframe>
+    </div>
+    <div>
+      <img loading="lazy" src="img/exterior-1333.webp" srcset="img/exterior-480.webp 480w, img/exterior-960.webp 960w, img/exterior-1333.webp 1333w" sizes="(max-width:760px) 90vw, 40vw" width="1333" height="1000" alt="Вход в котокафе Mr. Moore и вывеска на фасаде">
+      <h3>Когда нужна запись</h3>
+      <p>В выходные и праздники, на мероприятия и для компаний от пяти человек. Назовите время визита, число гостей и телефон.</p>
+      <p>Дети до 14 лет обычно приходят со взрослым. За дошкольниками нужно присматривать всё время.</p>
+      <ul class="socials"><li><a href="https://vk.ru/mr.moore_catcafe" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/kotocafe_vrn" rel="noopener">Telegram</a></li></ul>
+      <p><a class="link" href="https://yandex.ru/maps/org/1408287573/reviews/">Читать на Яндекс Картах ↗</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>Фото: ВКонтакте, Яндекс Карты</span><span>В демо есть снимки без даты публикации</span></footer>
+<div class="sheet"></div>
+<script>
+document.documentElement.classList.add('moving');
+const track=document.querySelector('.track');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const frames=document.querySelectorAll('.chapter-media-item');
+const chapters=[...document.querySelectorAll('.chapter')];
+const thread=document.querySelector('.thread');
+let pending=false;
+function paint(){
+  pending=false;
+  if(reduced.matches || innerHeight<=520){
+    thread.style.removeProperty('transform');
+    return;
+  }
+  const progress=(innerHeight*.07-track.getBoundingClientRect().top)/innerHeight;
+  const current=innerWidth<=760 ? (progress<.26 ? 0 : progress<.75 ? 1 : 2)
+    : Math.max(0,chapters.findLastIndex(el=>el.getBoundingClientRect().top<=innerHeight*.5));
+  chapters.forEach((c,i)=>c.classList.toggle('active',i===current));
+  frames.forEach((f,i)=>f.classList.toggle('is-active',i===current));
+  thread.style.transform='rotate(-5deg) translateX('+ Math.min(7,scrollY/42)+'%)';
+}
+function schedule(){if(!pending){pending=true;requestAnimationFrame(paint)}}
+addEventListener('scroll',schedule,{passive:true});
+addEventListener('resize',schedule);
+reduced.addEventListener('change',schedule);
+paint();
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{
+  if(!reduced.matches)document.querySelector('.sheet').animate([{opacity:1},{opacity:0}],150);
+}));
+</script>
+</body></html>

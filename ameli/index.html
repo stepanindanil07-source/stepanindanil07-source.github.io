@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Амели — кофейня в Воронеже</title>
+<meta name="description" content="Кофе, картины и винил. Воронеж, Станкевича, 1">
+<meta name="theme-color" content="#c4e0c9">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#30221c;--paper:#fff8e9;--red:#9c2921;--edge:clamp(18px,5vw,100px);--gap:clamp(48px,7vw,128px)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ul,ol,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+ul,ol{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:.24em;display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible{outline:4px solid #0052b8;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+.wrap{width:calc(100% - 2 * var(--edge));max-width:1584px;margin:auto}
+header,nav,.actions{display:flex;align-items:center;gap:clamp(14px,2.6vw,46px)}
+header{justify-content:space-between;font-size:16px;min-height:68px}
+nav a{white-space:nowrap}header a{text-decoration:none}
+.actions{gap:10px;flex-wrap:wrap}
+.btn:focus-visible{background:#06366f;color:white;outline-color:#06366f}
+.btn{gap:8px;padding:12px clamp(16px,2vw,36px);border:2px solid var(--ink);text-decoration:none;font-weight:700;justify-content:center}
+.primary{color:white;background:var(--red);border-color:var(--red)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.review-grid,.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.menu,.reviews,.visit{padding-block:var(--gap)}
+.reviews{background:var(--ink);color:var(--paper)}
+.reviews a:focus-visible,footer a:focus-visible{outline-color:var(--paper);background:var(--paper);color:var(--ink)}
+.reviews-frame{width:100%;height:420px;background:white;border:none}
+.map-frame{display:block;width:100%;height:360px;border:0}
+.hours{margin:22px 0}
+.map-link,.visit-phone{display:flex;width:fit-content}
+.visit-phone{font-size:clamp(23px,2.6vw,40px);margin:18px 0;text-decoration:none}
+h3{margin:24px 0 8px}
+.features li{padding:8px 0;border-bottom:1px solid}
+footer{padding-block:26px;background:var(--ink);color:var(--paper);font-size:15px}
+
+:root{--mint:#c4e0c9}
+header,.hero{background:var(--mint)}
+header{padding-inline:var(--edge)}
+.mark{font:600 19px Lora,Georgia,serif}
+.hero{overflow:clip}
+.face{display:grid;grid-template-columns:42% 55%;align-items:center;justify-content:space-between;min-height:min(810px,calc(100svh - 104px));padding-block:5vw;border-top:1px solid}
+.intro{text-align:center}.intro>div:first-child{font-size:clamp(14px,1.3vw,22px)}
+ .letter{font:500 min(11.9vw,208px)/1.14 Lora,Georgia,serif;letter-spacing:-.065em;margin:12px 0 20px}
+
+.intro p{font:500 clamp(23px,2.4vw,48px)/1.2 Lora,Georgia,serif}
+.actions{justify-content:center;margin-top:30px}
+.btn{border-radius:40px}
+.album{position:relative;isolation:isolate}
+.cover{width:65%;aspect-ratio:1;position:relative;box-shadow:0 12px 24px #291b1538;background:var(--paper);padding:2.2%}
+.cover:after{content:"";position:absolute;inset:1%;border:1px solid #795f45;pointer-events:none}
+.record{position:absolute;width:63%;aspect-ratio:1;top:1.54%;right:-2%;border-radius:50%;background:repeating-radial-gradient(#13110ed9 0 1px,#23201db0 1.5px 2px,transparent 2.5px 3px),conic-gradient(#161514,#9e988e 13%,#22201d 22%,#161514 50%,#9e988e 63%,#161514 72%);box-shadow:0 7px 15px #27151444;display:grid;place-items:center}
+.label{width:42%;aspect-ratio:1;border-radius:50%;background:var(--red);color:var(--paper);display:grid;place-items:center;position:relative}
+.label:before{content:"";width:8%;aspect-ratio:1;background:var(--mint);border-radius:50%}
+.label svg{position:absolute;width:38%;top:6%}
+h2{font:500 clamp(42px,5vw,97px)/1.12 Lora,Georgia,serif;letter-spacing:-.05em;margin-bottom:32px}
+.menu{align-items:center}
+.visit-address,.visit-phone{font:500 clamp(21px,2.05vw,39px)/1.24 Lora,Georgia,serif}
+.tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin-top:36px}
+.chapter-photo{overflow:hidden}
+.chapter-photo img{height:auto;aspect-ratio:1.32;object-position:50% 68%}
+.chapter-num{display:grid;place-items:center;float:left;margin:24px 12px 0 0;width:38px;aspect-ratio:1;border:3px double;border-radius:50%;font-size:16px;color:var(--red)}
+.chapter h3{font:500 clamp(23px,2.1vw,38px)/38px Lora,Georgia,serif;margin:24px 0 16px}
+.row-head{display:flex;align-items:baseline;gap:12px;justify-content:space-between;padding:11px 0;border-top:1px solid #30221c66}
+.chapter:last-child .chapter-photo img{object-position:center 42%}
+.show{background:var(--mint);padding-block:var(--gap)}
+.show .wrap{display:grid;grid-template-columns:44% 49%;justify-content:space-between;align-items:center;row-gap:36px}
+.show p{max-width:34em;line-height:1.6;margin-bottom:14px}
+.show figure{grid-column:2;overflow:hidden}
+.show figure img{aspect-ratio:1.22;object-position:50% 33%;height:auto}
+.show .photos{display:block;margin-top:2vw}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2vw}
+.gallery img{height:auto;aspect-ratio:3/4}
+.gallery a{display:block;cursor:zoom-in;overflow:hidden}
+dialog{background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;max-width:640px}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+@media(min-width:741px) and (max-width:1050px){.tracks{font-size:16px;gap:2vw}.chapter-num{width:30px;font-size:14px;margin-right:6px}.chapter h3{line-height:30px;font-size:21px}.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.gallery img{transition:transform .25s ease-out}.gallery a:hover img{transform:scale(1.05)}}
+.visit .actions{justify-content:start}
+.visit-grid{grid-template-columns:52% 42%;gap:6%}
+@media(min-width:741px) and (max-width:1050px){.visit-grid{grid-template-columns:50% 46%;gap:4%}}
+@media(min-width:741px){
+.visit-grid>div:first-child{display:flex;flex-direction:column;justify-content:space-between}
+}
+.entrance{display:grid;grid-template-columns:62% 1fr;gap:5%;align-items:center}
+.entrance img{height:auto;object-fit:contain}
+.visit-more p{font-size:16px}
+.visit-more .features{display:flex;flex-wrap:wrap;gap:6px 16px;margin:18px 0 8px;padding-block:12px;border-block:1px solid #30221c55;font-size:16px}
+.visit-more .features li{padding:0;border:none}
+.visit-grid .hours{font-size:clamp(18px,1.52vw,25px);line-height:1.6;margin:22px 0 8px}
+.visit-grid .visit-phone{margin-top:26px}
+.visit-grid .actions{margin-top:0}
+.socials,.foot{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.socials{justify-content:start}
+@media(max-width:740px){
+body{font-size:16px}
+header{min-height:56px;font-size:14px}
+.mark{font-size:16px}
+.face,.review-grid,.visit-grid,.show .wrap{grid-template-columns:100%;gap:30px}
+.face{min-height:calc(100svh - 110px);align-content:space-evenly;padding:24px 0 42px}
+.letter{font-size:min(27vw,140px);margin:8px 0 14px}
+.intro p{font-size:clamp(20px,6vw,27px)}
+.actions{margin-top:20px}
+.btn{padding:10px 17px}
+.album{width:min(100%,480px);margin:auto}
+.show figure{grid-column:auto;grid-row:auto}
+.show figure img{aspect-ratio:1}
+.show .photos{margin-top:12px}
+.gallery{grid-template-columns:repeat(2,1fr);gap:12px}
+.visit-grid .actions{margin-top:18px}
+.entrance{grid-template-columns:100%;gap:14px}
+.chapter-photo img{aspect-ratio:1.6}
+.tracks{grid-template-columns:100%;gap:38px}
+
+h2{margin-bottom:22px}
+}
+@media(max-width:365px){header{font-size:13px}.mark{font-size:14px;max-width:72px}nav{gap:10px}.btn{padding-inline:12px}}
+@media(hover:hover){a:hover{color:var(--red);text-decoration:underline}.reviews a:hover,footer a:hover{color:var(--mint)}.btn:hover{background:var(--ink);border-color:var(--ink);color:white;text-decoration:none}.show figure:hover img,.cover:hover img{transform:scale(1.025)}}
+@media(prefers-reduced-motion:no-preference){
+.letter,.cover{animation:arrive .52s cubic-bezier(.2,.7,.2,1) both}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+.btn,.show img,.cover img{transition:transform .22s ease-out}
+.btn:active{transform:scale(.97)}
+.sheet:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.3}}
+}
+</style><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/ameli/"><meta property="og:title" content="Амели — Воронеж"><meta property="og:description" content="Кофе, картины и винил. Воронеж, Станкевича, 1."><meta property="og:image" content="https://stepanindanil07-source.github.io/ameli/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head><body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a href="#main" class="skip-link">К содержанию</a>
+<header class="nav"><a class="mark" href="#home">«Амели»</a><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#art">Внутри</a><a href="#visit">Как найти</a></nav></header>
+<main id="main">
+<section class="hero sheet" id="home"><div class="wrap face">
+<div class="intro">
+
+<div>Кофейня · Воронеж, Станкевича, 1</div>
+<h1 class="letter">Амели</h1>
+<p>Кофе, картины и винил</p>
+<div class="actions"><a class="btn primary" href="#menu">Меню <span aria-hidden="true">↓</span></a><a class="btn route" href="https://yandex.ru/maps/?rtext=~51.658739%2C39.198551">Маршрут <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="album"><div class="record" aria-hidden="true"><div class="label"><svg viewBox="0 0 210 184"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 101C9 55 38 0 54 12C73 26 44 79 16 80C4 81 4 60 8 53M58 14C71 45 45 189 80 171C88 167 88 159 88 154"/>
+<path d="M56 77Q76 74 77 63C75 87 85 81 87 48Q90 99 100 59C99 78 113 71 117 50C124 10 101 34 106 76Q111 119 125 97M116 57C126 133 146 40 148 15C151 -9 126 22 148 59C158 76 167 52 169 39Q164 76 183 32Q180 68 202 63"/>
+</g></svg></div></div><figure class="cover"><img src="img/hero17-1600.webp" srcset="img/hero17-480.webp 480w, img/hero17-960.webp 960w, img/hero17-1600.webp 1600w" sizes="(max-width:740px) 94vw, 36vw" width="2560" height="1920" alt="Картины на деревянной стене над полкой с книгами" fetchpriority="high"></figure></div>
+</div></section>
+<section class="wrap menu sheet" id="menu">
+<h2>Меню</h2>
+<div class="tracks"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/cup-600.webp" srcset="img/cup-480.webp 480w, img/cup-600.webp 600w" sizes="100vw" alt="Чашка кофе на фоне картины с совами" width="600" height="800" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Кофе</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Эспрессо</span></div></li><li><div class="row-head"><span class="row-name">Американо</span></div></li><li><div class="row-head"><span class="row-name">Капучино</span></div></li><li><div class="row-head"><span class="row-name">Латте</span></div></li><li><div class="row-head"><span class="row-name">Раф</span></div></li><li><div class="row-head"><span class="row-name">Кофе с корицей</span></div></li><li><div class="row-head"><span class="row-name">Сырный раф</span></div></li><li><div class="row-head"><span class="row-name">Смородиновый мокко</span></div></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/side15-1600.webp" srcset="img/side15-480.webp 480w, img/side15-960.webp 960w, img/side15-1600.webp 1600w" sizes="100vw" alt="Клюква и мята в красной чашке" width="1920" height="2560" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Напитки</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Американо-орандж</span></div></li><li><div class="row-head"><span class="row-name">Клюквенный чай с мятой</span></div></li><li><div class="row-head"><span class="row-name">Айс-латте</span></div></li><li><div class="row-head"><span class="row-name">Фраппе</span></div></li><li><div class="row-head"><span class="row-name">Эспрессо-тоник</span></div></li><li><div class="row-head"><span class="row-name">Солёный раф с кленовым сиропом</span></div></li><li><div class="row-head"><span class="row-name">Какао</span></div></li><li><div class="row-head"><span class="row-name">Горячий шоколад</span></div></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/wide16-1600.webp" srcset="img/wide16-480.webp 480w, img/wide16-960.webp 960w, img/wide16-1600.webp 1600w" sizes="100vw" alt="Кофе, сэндвич и салат на обед" width="1920" height="2560" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Еда и выпечка</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Сэндвичи</span></div></li><li><div class="row-head"><span class="row-name">Салаты</span></div></li><li><div class="row-head"><span class="row-name">Круассаны</span></div></li><li><div class="row-head"><span class="row-name">Маффины</span></div></li></ul></article></div>
+</section>
+<section class="show sheet" id="art"><div class="wrap"><div><h2>Внутри «Амели»</h2><p>У стойки собрали целую коллекцию котов. У окна стоят пластинки и печатная машинка. А картины на стенах меняются. В ноябре здесь показывали «На красном» Светланы Зибровой, в декабре открыли новогоднюю выставку.</p><a href="https://t.me/coffeebarAmelivrn">Новости и выставки в Telegram ↗</a></div>
+<figure><img src="img/about8-960.webp" srcset="img/about8-480.webp 480w, img/about8-960.webp 960w" sizes="(max-width:740px) 94vw, 48vw" width="960" height="1280" alt="Выставка портретов сов у столика в «Амели»" loading="lazy"></figure></div><div class="wrap photos"><div class="gallery"><img src="img/gallery9-1600.webp" srcset="img/gallery9-480.webp 480w, img/gallery9-960.webp 960w, img/gallery9-1600.webp 1600w" sizes="(min-width: 900px) 760px, 100vw" alt="Пластинки и печатная машинка у окна" width="1919" height="2560" loading="lazy" decoding="async"><img src="img/gallery13-1600.webp" srcset="img/gallery13-480.webp 480w, img/gallery13-960.webp 960w, img/gallery13-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Зимняя выставка с картиной новогодней ёлки" width="1920" height="2560" loading="lazy" decoding="async"><img src="img/tables-1600.webp" srcset="img/tables-480.webp 480w, img/tables-960.webp 960w, img/tables-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Круглые столики у окна и картины над книжной полкой" width="3072" height="4080" loading="lazy" decoding="async"><img src="img/cats-800.webp" srcset="img/cats-480.webp 480w, img/cats-800.webp 800w" sizes="(min-width: 900px) 380px, 50vw" alt="Коллекция котов на стойке перед меловой доской" width="800" height="800" loading="lazy" decoding="async"><img src="img/books-1600.webp" srcset="img/books-480.webp 480w, img/books-960.webp 960w, img/books-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Миниатюрный домик и книги под картинами" width="3000" height="4000" loading="lazy" decoding="async"><img src="img/evening-1600.webp" srcset="img/evening-480.webp 480w, img/evening-960.webp 960w, img/evening-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Вечерний зал с гирляндой над дверью и красными стульями" width="1919" height="2560" loading="lazy" decoding="async"></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/1777899548/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/1777899548?comments" title="Отзывы о «Амели» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, ул. Станкевича, 1</p>
+        <ul class="hours"><li>Пн–Пт 08:00–20:00</li><li>Сб 10:00–18:00</li></ul>
+        
+        <a class="map-link" href="https://2gis.ru/voronezh/search/Станкевича%2C%201%20Амели">Найти в 2ГИС ↗</a>
+        <a class="visit-phone" href="tel:+79155892629">+7 (915) 589-26-29</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://yandex.ru/maps/?rtext=~51.658739%2C39.198551">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79155892629">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/entrance-1600.webp" srcset="img/entrance-480.webp 480w, img/entrance-960.webp 960w, img/entrance-1600.webp 1600w" sizes="(max-width:740px) 94vw, 39vw" width="4032" height="3024" alt="Лестница с коваными перилами ведёт к двери под вывеской «Кофе с настроением»" loading="lazy">        <p>Вход по лестнице с коваными перилами. Справа от двери круглая вывеска «Кофе».</p></div>
+        <ul class="features"><li>Кофе без кофеина</li><li>Кофе с собой</li><li>Можно с собакой</li></ul>
+        <ul class="socials"><li><a href="https://t.me/coffeebarAmelivrn" rel="noopener">Telegram</a></li><li><a href="https://vk.com/ameli_coffeebar" rel="noopener">ВКонтакте</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото из <a href="https://vk.com/ameli_coffeebar">ВКонтакте</a>, из <a href="https://t.me/coffeebarAmelivrn">Telegram</a> и с <a href="https://yandex.ru/maps/org/ameli/1777899548/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото кофейни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+
+const disc=document.querySelector('.record'),album=disc.parentElement;
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+function play(){
+  if(motion.matches){disc.style.transform='';return}
+  const box=album.getBoundingClientRect();
+  const t=Math.max(0,Math.min(1,(innerHeight*.72-box.bottom)/(box.height*.85)+.43));
+  disc.style.transform='translateX('+(-8+12*t)+'%) rotate('+(t*184+38)+'deg)';
+}
+addEventListener('scroll',play,{passive:true});
+addEventListener('resize',play);
+motion.addEventListener('change',play);
+play();
+</script></body></html>

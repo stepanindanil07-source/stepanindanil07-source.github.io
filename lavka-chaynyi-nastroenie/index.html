@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лавка чайного настроения — Липецк</title>
+<meta name="description" content="Магазин чая и кофе. Чай, кофе с собой и новогодние подарки на −1 этаже ТРЦ «Малибу»">
+<meta name="theme-color" content="#480b63">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/vk7-1600.webp" imagesrcset="img/vk7-480.webp 480w, img/vk7-960.webp 960w, img/vk7-1600.webp 1600w" imagesizes="(max-width:850px) 100vw, 45vw">
+<style>
+@font-face{font-family:"Lora";src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Lora";src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--ink:#43095c;--paper:#fffaf0;--leaf:#ceef72;--pad:max(5vw,(100vw - 1380px)/2)}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,sans-serif}
+a{color:inherit;text-underline-offset:.2em;transition:opacity .16s,transform .16s}
+a:active{transform:scale(.97)}
+img{display:block;width:100%;height:auto;object-fit:cover}
+.hero,.reviews,footer,.dock{color:var(--paper);background:var(--ink)}
+.hero{display:grid;grid-template-columns:55% 45%;position:relative}
+.copy{min-width:0;container-type:inline-size;display:flex;flex-direction:column;justify-content:space-between;padding:34px 3vw 48px var(--pad);gap:44px}
+nav,.actions,.dock{display:flex;align-items:center;gap:14px}
+nav{justify-content:space-between;font-size:16px}
+nav a{padding:14px 0}
+h1,h2{line-height:.96;letter-spacing:-.048em}
+h1{max-width:7em;font-size:min(13.4cqw,119px);text-transform:uppercase;font-weight:840;position:relative}
+.leaves{width:1.55em;height:1.12em;position:absolute;left:3.58em;top:-.19em;overflow:visible}
+.leaves use{transform-origin:50% 96%}
+.intro p{font:500 clamp(20px,2.1vw,36px)/1.22 Lora,serif;margin-top:30px;max-width:23em;text-wrap:balance}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:54px;padding:12px 26px;border:1px solid currentColor;text-decoration:none;font-weight:650;border-radius:4px}
+.main{color:var(--ink);background:var(--leaf);border-color:var(--leaf)}
+figure{position:relative;overflow:hidden;min-height:calc(100svh - 36px)}
+figure img{height:100%;position:absolute;transition:transform .55s}
+
+
+h2{font-size:clamp(46px,5.6vw,94px);font-weight:760;text-wrap:balance}
+.gifts{text-align:center;overflow:clip}
+.show{padding:clamp(48px,6vw,96px) var(--pad)}
+.show h2:after{content:"";display:inline-block;width:.58em;height:.42em;border-radius:100% 0;background:#83b443;transform:translate(.1em,-.46em) rotate(-12deg)}
+.show p{margin:18px auto 36px;font:500 clamp(20px,1.8vw,32px)/1.3 Lora,serif}
+.g-cell{display:contents}
+.gallery{display:flex;justify-content:center;gap:3vw;margin:4vw auto;max-width:1220px}
+.gallery img{width:30%;aspect-ratio:3/4;border:8px solid white;box-shadow:0 6px 21px #3806371a}
+.gifts .btn,.visit .main{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.reviews,.visit{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:6vw var(--pad);align-items:center}
+.reviews h2{margin-bottom:36px}
+iframe{border:0;width:100%;display:block;background:white}
+.reviews-frame{height:590px}
+.visit{display:block;background:#eee3f6}
+.visit-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:clamp(28px,4vw,56px)}
+.visit-info{grid-column:1/7}
+.visit-more{grid-column:8/13;align-self:start}
+.visit-more .visit-label{margin:0}
+.visit-more .visit-block{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.visit-more .visit-block a{display:inline-flex;align-items:center;min-height:44px}
+.visit-block{margin-top:24px;padding-top:20px;border-top:1px solid #43095c44}
+.visit-label{margin-bottom:8px;font-size:14px;font-weight:650}
+.visit-info .actions{margin-top:12px}
+.visit-info ul,.visit-more ul{list-style:none;padding:0;margin:0}
+.visit-more img{margin:12px 0 0;aspect-ratio:1.55;object-position:top}
+@media(max-width:850px){.visit-grid{display:block}.visit-more{margin-top:28px;padding-top:20px;border-top:1px solid #43095c44}}
+.visit .place{font:600 clamp(22px,2vw,34px)/1.24 Lora,serif}
+.map iframe{height:390px}.map{margin:24px 0}
+.tel,.socials a,.reviews a{display:inline-flex;align-items:center;min-height:46px}.tel{font-size:clamp(22px,2vw,36px);display:inline-block;margin-bottom:20px}
+.store{position:relative}
+.store img{aspect-ratio:1.55;object-position:top}.socials{list-style:none;padding:0;margin:20px 0 0}
+
+footer{padding:36px var(--pad);font-size:15px}
+.dock{display:none}
+@media(hover:hover){a:hover{opacity:.79}figure:hover img{transform:scale(1.025)}}
+@media(max-width:850px){
+:root{--pad:5vw}
+body{font-size:16px}
+.hero,.reviews,.visit{display:block}.hero{display:flex;flex-direction:column;min-height:calc(100svh - 36px)}figure{flex:1 0 auto}
+.copy{gap:34px;padding:12px var(--pad) 28px}
+nav{font-size:clamp(12px,3.55vw,15px);gap:8px}nav a{white-space:nowrap}
+h1{font-size:13.4cqw;max-width:7em}
+.intro p{margin-top:16px;font-size:clamp(18px,4.9vw,26px)}
+.copy .actions{display:none}
+figure{min-height:0;height:min(109vw,72svh)}
+figure img{object-position:center 55%}
+
+.dock{display:flex;position:fixed;bottom:0;left:0;right:0;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));z-index:3;gap:10px}
+.btn{min-height:46px;padding:10px 15px}
+.dock a{flex:1}
+.reviews,.visit{padding-block:52px}
+.reviews h2{margin-bottom:20px}
+.reviews-frame{margin-top:28px;height:540px}
+.store{margin:0 0 30px}
+.visit .actions{display:none}
+footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+.show p{margin:15px auto 24px}
+.gallery{flex-direction:column;align-items:center;gap:22px;margin:24px auto}
+.gallery img{width:min(78vw,360px)}
+}
+@media(prefers-reduced-motion:no-preference){
+.intro{animation:enter .55s ease-out both}
+.leaves use{animation:unfold .65s .22s ease-out both}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+@keyframes unfold{from{transform:rotate(-28deg) scale(.5);opacity:0}}
+.sheet{animation:turn .15s ease-out;position:fixed;inset:0;background:var(--paper);z-index:5;pointer-events:none}
+@keyframes turn{to{opacity:0}}
+@media(max-width:850px) and (min-height:580px){
+.running .gifts{height:235svh}
+.running .show{position:sticky;top:0;height:calc(100svh - 66px);display:flex;flex-direction:column;justify-content:center;padding-block:12px}
+.running .show h2{font-size:min(11vw,6svh)}
+.running .show p{margin:12px auto;font-size:min(5vw,3svh)}
+.running .gallery{flex-direction:row;gap:9vw;margin:8px 0 24px}
+.running .gallery img{flex:none;width:min(75vw,39svh);height:min(100vw,52svh)}
+.running .show a{align-self:center}
+}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.skip{position:fixed;left:16px;top:-100px;z-index:6;background:var(--ink);color:white;padding:12px}
+.skip:focus{top:12px;box-shadow:0 0 0 8px white}
+:focus-visible,iframe:focus{outline:3px solid var(--ink);outline-offset:4px}
+.hero :focus-visible,.reviews :focus-visible,.reviews iframe:focus,footer :focus-visible,.dock :focus-visible{outline-color:var(--leaf)}
+.show p{width:fit-content}
+.catalog>h2,.catalog>p{margin:0 var(--pad) 24px}.catalog>p{margin-bottom:40px}.stock{align-items:start;display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:0 var(--pad) clamp(56px,6vw,96px)}
+.chapter-num{display:none}
+.chapter h3{display:flex;align-items:center;gap:16px;font:600 clamp(28px,3vw,54px)/1.2 Lora,serif;margin:0 0 12px}
+.chapter h3:after{content:"";flex:1;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='62' height='18'%3E%3Cpath d='M0 9H62M24 1L32 9 24 17M34 1L42 9 34 17M44 1L52 9 44 17' fill='none' stroke='%2343095c' stroke-width='2'/%3E%3C/svg%3E") right center no-repeat,linear-gradient(currentColor,currentColor) left center/calc(100% - 60px) 2px no-repeat}
+.rows{list-style:none;padding:0;margin:0;font-size:clamp(19px,1.8vw,30px)}
+.rows li{border-bottom:1px solid #43095c55;padding:12px 0}
+@media(max-width:650px){.stock{grid-template-columns:1fr;gap:32px}}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/lavka-chaynyi-nastroenie/"><meta property="og:title" content="Лавка чайного настроения — Липецк"><meta property="og:description" content="Магазин чая и кофе. Чай, кофе с собой и новогодние подарки на −1 этаже ТРЦ «Малибу»."><meta property="og:image" content="https://stepanindanil07-source.github.io/lavka-chaynyi-nastroenie/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="pair" stroke="#43095c" stroke-width="3" stroke-linejoin="round">
+<path fill="#79bd5c" d="M75 105C6 105 27 48 3 6Q93 30 75 105Z"/>
+<path fill="#ceef72" d="M76 105Q42 47 142 17C122 50 150 102 76 105Z"/>
+<path fill="none" d="M28 34Q57 61 74 105Q108 77 122 44"/>
+</g></defs></svg>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+<section class="hero">
+<div class="copy">
+<nav aria-label="По странице"><span>Липецк</span><a href="#catalog">Ассортимент</a><a href="#gifts">Подарки</a><a href="#visit">Как найти</a></nav>
+<div class="intro"><h1>Лавка чайного настроения<svg class="leaves" viewBox="0 0 150 110" aria-hidden="true"><use href="#pair"/></svg></h1>
+<p>Чай, кофе с собой и новогодние подарки на −1 этаже ТРЦ «Малибу»</p></div>
+<div class="actions"><a class="btn main" href="tel:+79205420063">Позвонить</a><a class="btn" href="https://2gis.ru/lipetsk/firm/7881827628887733">Маршрут</a></div>
+</div>
+<figure><img src="img/vk7-1600.webp" srcset="img/vk7-480.webp 480w, img/vk7-960.webp 960w, img/vk7-1600.webp 1600w" sizes="(max-width:850px) 100vw, 45vw" width="1792" height="2400" alt="Чай «Зимний лес» и «С лёгким паром» рядом с чайником" fetchpriority="high"></figure>
+</section>
+<section class="gifts" id="gifts"><div class="show">
+<h2>Чай и кофе в подарок</h2>
+<p>В саночках, в сумочке или в домике?</p>
+<div class="gallery"><div class="g-cell"><img src="img/vk6-1600.webp" srcset="img/vk6-480.webp 480w, img/vk6-960.webp 960w, img/vk6-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чай в саночках с золотистыми лентами" width="1792" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/vk12-1600.webp" srcset="img/vk12-480.webp 480w, img/vk12-960.webp 960w, img/vk12-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Красная сумочка с еловыми ветками и зелёным бантом" width="1792" height="2400" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/vk8-1600.webp" srcset="img/vk8-480.webp 480w, img/vk8-960.webp 960w, img/vk8-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Подарочный домик с новогодней открыткой в руках" width="1792" height="2400" loading="lazy" decoding="async"></div></div>
+<a class="btn" href="tel:+79205420063">Позвонить о подарках</a>
+</div></section>
+<section class="catalog" id="catalog"><h2>Чай и кофе в лавке</h2><p>Позиции из каталога лавки. Наличие можно уточнить по телефону.</p><div class="stock"><article class="chapter" data-chapter="0"><span class="chapter-num">01</span><h3>Чай с добавками</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Зимний лес</span></div></li><li><div class="row-head"><span class="row-name">С лёгким паром</span></div></li><li><div class="row-head"><span class="row-name">Манговый чизкейк</span></div></li><li><div class="row-head"><span class="row-name">Алтай</span></div></li><li><div class="row-head"><span class="row-name">Фруктовый микс</span></div></li><li><div class="row-head"><span class="row-name">Четыре ягоды</span></div></li><li><div class="row-head"><span class="row-name">Таёжный сбор</span></div></li><li><div class="row-head"><span class="row-name">Улун дыня</span></div></li><li><div class="row-head"><span class="row-name">Улун манго</span></div></li><li><div class="row-head"><span class="row-name">Тропический десерт</span></div></li><li><div class="row-head"><span class="row-name">Манго-маракуйя</span></div></li><li><div class="row-head"><span class="row-name">Леди</span></div></li><li><div class="row-head"><span class="row-name">Годжи барбарис</span></div></li><li><div class="row-head"><span class="row-name">Смородливый смузи</span></div></li><li><div class="row-head"><span class="row-name">Русские ягоды</span></div></li><li><div class="row-head"><span class="row-name">Хвойный лес</span></div></li><li><div class="row-head"><span class="row-name">Арабская ночь</span></div></li></ul></article><article class="chapter" data-chapter="1"><span class="chapter-num">02</span><h3>Листовой чай и улуны</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Юньнань FOP</span></div></li><li><div class="row-head"><span class="row-name">Большой белый ворс (Моли Да Бай Хоу)</span></div></li><li><div class="row-head"><span class="row-name">Чжень Ло</span></div></li><li><div class="row-head"><span class="row-name">Ассам (стандарт OP)</span></div></li><li><div class="row-head"><span class="row-name">Цейлон</span></div></li><li><div class="row-head"><span class="row-name">Кения</span></div></li><li><div class="row-head"><span class="row-name">Да Хун Пао</span></div></li><li><div class="row-head"><span class="row-name">Молочный улун (I категории)</span></div></li><li><div class="row-head"><span class="row-name">Те Гуань Инь (Высшей категории)</span></div></li></ul></article><article class="chapter" data-chapter="2"><span class="chapter-num">03</span><h3>Кофе в зёрнах</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Доминикана</span></div></li><li><div class="row-head"><span class="row-name">Бразилия Сантос</span></div></li><li><div class="row-head"><span class="row-name">Гондурас SHG</span></div></li><li><div class="row-head"><span class="row-name">Мексика Марагоджип</span></div></li><li><div class="row-head"><span class="row-name">Эфиопия Иргашеф</span></div></li><li><div class="row-head"><span class="row-name">Гватемала Антигуа</span></div></li></ul></article><article class="chapter" data-chapter="3"><span class="chapter-num">04</span><h3>Шу пуэр</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Шу Пуэр прессованный Сяо То (мини-точа)</span></div></li><li><div class="row-head"><span class="row-name">Дворцовый Пуэр</span></div></li><li><div class="row-head"><span class="row-name">Гун Тин Пуэр (Императорский)</span></div></li><li><div class="row-head"><span class="row-name">Молочный Пуэр</span></div></li></ul></article></div></section>
+<section class="reviews" id="reviews"><div><h2>Отзывы покупателей</h2><a href="https://yandex.ru/maps/org/32183216785/reviews/">Читать на Яндекс Картах</a></div><iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/32183216785?comments" title="Отзывы о «Лавка чайного настроения» на Яндекс Картах" loading="lazy"></iframe></section>
+<section class="visit" id="visit">
+<h2>Как найти лавку</h2>
+<div class="visit-grid">
+  <div class="visit-info">
+    <p class="place">Липецк, ул. Валентины Терешковой, 35Б</p>
+    <p>ТРЦ «Малибу» · этаж −1</p>
+    <div class="visit-block"><p class="visit-label">Часы работы</p><ul class="hours"><li>Ежедневно 09:00–21:00</li></ul></div>
+    <div class="map"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A52.611267%2C%22lon%22%3A39.574344%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22lipetsk%22%7D%2C%22org%22%3A%227881827628887733%22%7D" title="Лавка чайного настроения на карте" loading="lazy"></iframe></div>
+    <div class="visit-block">
+      <p class="visit-label">Телефон</p>
+      <a class="tel" href="tel:+79205420063">+7 (920) 542-00-63</a>
+      <div class="actions"><a class="btn main" href="tel:+79205420063">Позвонить</a><a class="btn" href="https://2gis.ru/lipetsk/firm/7881827628887733">Маршрут</a></div>
+    </div>
+  </div>
+  <div class="visit-more">
+    <p class="place">Стойка лавки</p><img src="img/y17-1280.webp" srcset="img/y17-480.webp 480w, img/y17-960.webp 960w, img/y17-1280.webp 1280w" sizes="(max-width:850px) 90vw, 36vw" width="1280" height="960" alt="Стойка лавки с рядами банок и надписью «Кофе с собой»" loading="lazy">
+    <div class="visit-block">
+      <ul class="socials"><li><a href="https://vk.ru/teacoffee48" rel="noopener">ВКонтакте</a></li></ul>
+      <a href="https://2gis.ru/lipetsk/firm/7881827628887733">Открыть в 2ГИС</a>
+    </div>
+  </div>
+</div>
+</section>
+</main>
+<footer>Лавка чайного настроения · Липецк<p>Фото из <a href="https://vk.ru/teacoffee48">сообщества ВКонтакте</a> и <a href="https://yandex.ru/profile/32183216785">Яндекс Карт</a></p></footer>
+<div class="dock"><a class="btn main" href="tel:+79205420063">Позвонить</a><a class="btn" href="https://2gis.ru/lipetsk/firm/7881827628887733">Маршрут</a></div>
+<script>
+const motion=matchMedia('(prefers-reduced-motion:no-preference)')
+const gifts=document.querySelector('.gifts'), photos=[...gifts.querySelectorAll('img')]
+const clamp=x=>Math.max(0,Math.min(1,x))
+function draw(){
+ const rect=gifts.getBoundingClientRect()
+ const sticky=getComputedStyle(gifts.firstChild).position==='sticky'
+ const progress=clamp((-rect.top-32)/(rect.height-gifts.firstChild.offsetHeight-130))
+ const fan=clamp((innerHeight-rect.top)/(innerHeight*.82))
+ const step=photos[1].offsetLeft-photos[0].offsetLeft
+ photos.forEach((photo,i)=>{
+  const side=i-1
+  const x=sticky?step*(1-progress*2):-side*step*.74*(1-fan)
+  const angle=sticky?(i-progress*2)*6:side*(12-8*fan)
+  photo.style.transform=motion.matches?'translateX('+x+'px) rotate('+angle+'deg)':''
+ })
+}
+let frame
+function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+document.documentElement.classList.add('running')
+addEventListener('scroll',schedule,{passive:true})
+addEventListener('resize',schedule)
+motion.addEventListener('change',schedule)
+draw()
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{
+ if(!motion.matches)return
+ const sheet=document.createElement('div')
+ sheet.className='sheet'
+ sheet.onanimationend=()=>sheet.remove()
+ document.body.append(sheet)
+}))
+</script>
+</body></html>
