@@ -78,6 +78,8 @@ body:has(dialog[open]){overflow:hidden}
 .reviews a{margin-top:20px}
 iframe{width:100%;border:0;height:380px;background:white;border-radius:20px}
 .visit{background:var(--cream)}
+.map-frame{width:100%;height:350px;display:block;border:0}
+.map-link{display:inline-flex;align-items:center;min-height:44px}
 .visit-address,.visit-phone{font-size:clamp(24px,2.4vw,48px);font-weight:750;letter-spacing:-.04em}
 .hours{margin:10px 0 22px}
 .visit-phone{display:flex;width:fit-content;margin-top:16px}
@@ -139,7 +141,7 @@ a:active{transform:scale(.97)}
 <p class="lead">Завтраки весь день</p>
 <p class="location">Воронеж, ул. Мира, 8</p>
 <ul class="hours"><li>Ежедневно 08:30–21:00</li></ul>
-<div class="actions"><a class="btn primary" href="#menu">Меню ↓</a><a class="btn" href="https://2gis.ru/search/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB.%20%D0%9C%D0%B8%D1%80%D0%B0%2C%208">На карте ↗</a></div>
+<div class="actions"><a class="btn primary" href="#menu">Меню ↓</a><a class="btn" href="https://2gis.ru/voronezh/firm/70000001084444202">На карте ↗</a></div>
 </div>
 <figure class="cup"><img src="img/table-1600.webp" srcset="img/table-480.webp 480w, img/table-960.webp 960w, img/table-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1919" height="2560" alt="Блины на тарелках с цветной каймой и чайник на столе Мирры" fetchpriority="high"></figure>
 </section>
@@ -167,11 +169,11 @@ a:active{transform:scale(.97)}
       <div>
         <p class="visit-address">Воронеж, ул. Мира, 8</p>
         <ul class="hours"><li>Ежедневно 08:30–21:00</li></ul>
-        
-        <div><a class="map-link" href="https://2gis.ru/voronezh/search/%D0%9C%D0%B8%D1%80%D1%80%D0%B0%20%D0%9C%D0%B8%D1%80%D0%B0%208">Открыть в 2ГИС <span aria-hidden="true">↗</span></a></div>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.676412%2C%22lon%22%3A39.207986%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001084444202%2C70000001084444202%22%7D" title="Мирра на карте" loading="lazy"></iframe>
+        <div><a class="map-link" href="https://2gis.ru/voronezh/firm/70000001084444202">Открыть в 2ГИС <span aria-hidden="true">↗</span></a></div>
         <a class="visit-phone" href="tel:+79192488848">+7 (919) 248-88-48</a>
         <div class="actions">
-          <a class="btn primary route" href="https://2gis.ru/search/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%2C%20%D1%83%D0%BB.%20%D0%9C%D0%B8%D1%80%D0%B0%2C%208">На карте <span aria-hidden="true">↗</span></a>
+          <a class="btn primary route" href="https://2gis.ru/directions/points/%7C39.207986,51.676412;70000001084444202">Маршрут <span aria-hidden="true">↗</span></a>
           <a class="btn" href="tel:+79192488848">Позвонить</a>
         </div>
       </div>
