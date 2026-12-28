@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Улетай (Ule Thai) — тайское гриль-кафе в Воронеже</title>
+<meta name="description" content="Тайское гриль-кафе в Воронеже. Меню, фотографии зала и контакты. ул. Карла Маркса, 76.">
+<meta name="page-type" content="place">
+<meta name="theme-color" content="#153a32">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#153a32;--paper:#fff7e8;--peach:#ffcf9c;--rule:#153a3233;--font:Onest,Arial,sans-serif;--edge:clamp(20px,5vw,88px);--gap:clamp(32px,6vw,112px);--space:clamp(56px,7vw,128px);--bar:118px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 clamp(16px,1.3vw,20px)/1.5 var(--font)}
+ul,ol{list-style:none}img,svg{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(calc(100% - var(--edge)*2),1380px);margin:auto}
+header,.hero,.reviews,footer,.lanes{background:var(--ink);color:var(--paper)}
+.top,.links,.actions,.foot,.socials{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.skip{position:fixed;top:8px;left:8px;z-index:6;background:var(--ink);color:var(--paper);padding:12px;transform:translateY(-150%)}.skip:focus{transform:none;outline-color:var(--ink);box-shadow:0 0 0 4px var(--paper)}.sign .primary:focus-visible{outline-color:var(--paper)}#visit .primary:focus-visible{outline-color:var(--ink)}
+.top{display:grid;grid-template-columns:1fr auto 1fr;height:72px;font-size:16px}.top a,.btn,.socials a,.foot a,.reviews a,.phone{display:inline-flex;align-items:center;min-height:44px}
+.top a,.btn,.c-index a{text-decoration:none}.tel{justify-self:end}.top a:first-child{color:var(--peach)}.links{gap:clamp(20px,3vw,56px)}.top .links a{color:inherit}
+header{border-bottom:1px solid #ffcf9c55}.hero{display:grid;grid-template-columns:48% 52%;min-height:clamp(576px,calc(100svh - 108px),950px)}
+.cover{position:relative;overflow:hidden}.cover img{position:absolute;height:100%;object-fit:cover;object-position:37% 50%;animation:focus-in .9s ease-out}
+.sign{position:relative;display:grid;align-content:center;justify-items:center;text-align:center;padding:clamp(120px,11vw,200px) 20px clamp(64px,7vw,144px)}
+.strand{position:absolute;inset:0 0 auto;color:var(--peach)}
+.strand use{transform-box:fill-box;transform-origin:top;animation:swing 1s ease-out}
+.strand use:nth-of-type(even){animation-delay:.1s}
+.emblem{width:clamp(88px,9vw,162px);color:var(--peach);animation:arrive .5s ease-out}
+h1{width:92%;margin:12px auto 16px;animation:arrive .5s .07s ease-out backwards}
+.tag{color:var(--peach);font-size:clamp(18px,1.7vw,32px);text-wrap:balance}
+.actions{justify-content:flex-start;gap:16px;flex-wrap:wrap}
+.sign .actions{margin-top:36px;justify-content:center;animation:arrive .5s .14s ease-out backwards}
+.btn{justify-content:center;gap:14px;padding:14px 24px;border-radius:40px;font-size:17px;font-weight:550;box-shadow:inset 0 0 0 1px;transition:transform .18s ease-out}
+.primary{background:var(--peach);color:var(--ink);box-shadow:none}.btn span{font-size:1.2em;line-height:1}.btn:active{transform:scale(.97)}
+h2,h3{font-weight:550;letter-spacing:-.05em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(46px,6vw,108px);margin-bottom:40px}
+.menu-bar{background:var(--ink);color:var(--peach);position:sticky;top:0;z-index:3;box-shadow:inset 0 1px #ffcf9c55}
+.menu-inner{display:flex;align-items:center;max-width:1536px;margin:auto}
+.menu-bar h2{margin:0;padding:16px clamp(16px,3vw,60px);font-size:clamp(32px,3.3vw,56px)}
+.lanes{flex:1;min-width:0;box-shadow:inset 0 1px #ffcf9c55}
+.lanes{display:none;position:relative}
+.ready .lanes{display:block}.c-index{position:relative;display:flex;justify-content:space-between;margin:auto;max-width:1440px;padding-inline:24px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+.c-index li{flex:1 0 auto}.c-index a{height:var(--bar);display:flex;align-items:center;justify-content:flex-end;flex-direction:column;padding:0 12px 14px;gap:6px;font-size:16px;position:relative}
+.c-index a:focus-visible{outline-offset:-4px}.c-index .c-n{display:none}
+.c-index svg{width:48px;color:var(--bulb,#ffad57);opacity:.48;transform:translateY(-7px) scale(.86);transition:transform .28s ease-out,opacity .2s ease-out}
+.c-index a:before{content:"";position:absolute;top:0;height:22px;width:1px;background:var(--peach)}
+.c-index li:nth-child(3n+1),.strand .rose{--bulb:#ff807d}
+.c-index li:nth-child(3n+2),.strand .blue{--bulb:#7abede}
+.c-index a[aria-current]{color:var(--peach);text-decoration:underline;text-underline-offset:5px}
+.c-index a[aria-current] svg{opacity:1;transform:none}
+.ready .chapter,.review-grid{--gap:clamp(32px,3.7vw,68px)}.chapter{scroll-margin-top:var(--bar);padding-block:clamp(40px,5vw,88px);border-bottom:1px solid var(--rule)}
+.ready .chapter,.visit-grid,.review-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:var(--gap);align-items:start}
+.ready .chapter{grid-template-columns:min(35%,333px) minmax(0,1fr);column-gap:clamp(34px,6vw,96px);row-gap:24px}
+.leaf{grid-column:1;grid-row:1/3}
+@media(min-width:801px){.ready .chapter{grid-template-rows:auto 1fr}.ready .chapter:has(.chapter-text){grid-template-rows:auto auto 1fr}.chapter:has(.chapter-text) .leaf{grid-row:1/4}}
+.chapter h3,.chapter-text,.rows{grid-column:2}
+.chapter-text{max-width:60ch}
+.chapter .rows li:first-child{border-top:1px solid var(--rule);padding-top:18px}
+.chapter-num{font-size:16px;color:#995129;font-variant-numeric:tabular-nums;letter-spacing:0;margin-right:16px;vertical-align:middle}
+.chapter-photo{width:100%;max-width:333px;aspect-ratio:6/5}
+.thumbnail img{object-position:center 18%}
+h3{font-size:clamp(34px,3.8vw,64px)}.chapter-text{text-wrap:pretty}
+.chapter-photo{overflow:hidden}.chapter-photo img{width:100%;height:100%;object-fit:cover}
+.chapter:first-child img{object-position:50% 32%}
+.rows li{padding-block:16px;border-top:1px solid var(--rule)}
+.rows li:first-child{padding-top:0;border:none}.rows li:last-child{padding-bottom:0}
+.row-head{display:flex;gap:16px;justify-content:space-between;align-items:baseline;font-weight:550;font-size:clamp(18px,1.55vw,26px);line-height:1.25}
+.row-name{text-wrap:pretty}.row-price{white-space:nowrap;font-variant-numeric:tabular-nums}
+.row-desc{font-size:clamp(15px,1.1vw,18px);color:#374f45;margin-top:6px;text-wrap:pretty}
+@media(min-width:901px) and (min-height:680px){.leaf{position:sticky;top:calc(var(--bar) + 32px)}}
+.band{padding-block:var(--space)}#room{background:var(--peach)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:min(28vw,408px);gap:12px}
+.g-cell{overflow:hidden}.g-cell a,.entrance a,.chapter-photo a{display:block;height:100%;cursor:zoom-in}
+.g-cell img{height:100%;object-fit:cover}.g-cell img,.chapter-photo img{transition:transform .32s ease-out}
+.g-cell a:focus-visible,.chapter-photo a:focus-visible{outline-offset:-5px;outline-color:white}
+.reviews h2{color:var(--peach)}.reviews-frame,.map-frame{display:block;border:none;width:100%;height:500px;background:white}
+.visit-grid{grid-template-columns:1.15fr 1fr;align-items:stretch}.visit-grid>div{min-width:0}.address,.phone{font-weight:550;font-size:clamp(22px,2vw,36px);line-height:1.2;letter-spacing:-.03em}
+.hours{margin:16px 0 24px}.map-box{height:350px;overflow:hidden}.map-frame{height:100%;transform-origin:top left}
+.map-link{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+.phone{display:flex;width:fit-content}.phone{margin:8px 0 12px}
+#visit .primary{background:var(--ink);color:var(--paper)}
+.entrance{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.entrance img{height:auto;transition:opacity .2s ease-out}
+.socials{justify-content:flex-start;margin:20px 0 12px}.features{border-top:1px solid var(--rule);padding-top:16px;display:grid;gap:4px}
+.foot{padding-block:24px;font-size:16px;flex-wrap:wrap}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#071d19ed}
+dialog img{width:auto;max-height:74svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;gap:12px;font-size:16px}
+dialog button{background:none;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px}
+body:has(dialog[open]){overflow:hidden}
+@media(hover:hover) and (pointer:fine){
+ .entrance a:hover img{opacity:.86}a:not(.btn):hover{text-decoration:underline}.btn:hover{transform:translateY(-2px)}
+ .c-index a:hover svg{opacity:1}.g-cell a:hover img,.chapter-photo a:hover img{transform:scale(1.035)}
+}
+@media(max-width:1000px){.top{font-size:14px}.top .city{display:none}.links{gap:24px}.sign .btn{font-size:16px;padding:12px 18px}.c-index{padding-inline:0}.c-index a{font-size:14px;padding-inline:4px}.entrance{grid-template-columns:1fr}.entrance img{width:min(100%,290px)}}
+@media(max-width:800px){
+ :root{--bar:96px}.hero{grid-template-columns:1fr;grid-template-rows:auto 1fr;min-height:calc(100svh - 92px)}
+ .top{display:flex;height:56px;gap:12px;white-space:nowrap}.links{gap:clamp(12px,4vw,36px)}.top .tel{display:none}
+ .sign{padding:clamp(56px,17vw,136px) 16px 36px}
+ .emblem{width:clamp(64px,18vw,104px)}h1{width:min(88%,440px);margin:8px auto 12px}
+ .tag{font-size:clamp(16px,4.4vw,22px)}.sign .actions{margin-top:24px}
+ .actions{gap:12px}.btn,.sign .btn{padding:12px 16px;font-size:16px;gap:8px}
+ .cover{min-height:clamp(276px,80vw,480px)}
+ .ready .chapter,.review-grid,.visit-grid{grid-template-columns:1fr;gap:28px}
+ .c-index{padding:0;scroll-snap-type:x mandatory}.c-index li{flex:0 0 25%;scroll-snap-align:start}.c-index svg{width:36px}.c-index a{font-size:14px;padding:0 2px 12px}
+ .menu-bar h2{font-size:24px;padding:8px 12px}.chapter-num{margin-right:12px}
+ .ready .chapter{gap:20px}
+ .leaf,.chapter h3,.chapter-text,.rows{grid-column:1;grid-row:auto}
+ .leaf{width:min(100%,333px);justify-self:center}
+ .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:58vw;gap:8px}
+ .gallery .g-cell:nth-child(3),.gallery .g-cell:last-child{grid-column:span 2}
+ .entrance{grid-template-columns:1fr 1fr;gap:16px}.reviews h2{margin-bottom:8px}
+ h2{margin-bottom:24px}.map-box{height:320px}.foot{gap:8px;font-size:14px}
+}
+@media(max-width:510px){.map-box{margin-inline:calc(-1 * var(--edge))}}
+@media(max-width:389px){.top>a:first-child{display:none}.top{justify-content:center}.links{gap:32px}}
+@media(max-width:435px){.c-index li{flex-basis:33.333%}}
+@media(max-width:360px){.btn,.sign .btn{font-size:15px;padding-inline:14px}.actions{gap:8px}.row-head{font-size:17px}.tag{font-size:16px}.menu-bar h2{font-size:20px;padding:8px}}
+@keyframes focus-in{from{transform:scale(1.04)}}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+@keyframes swing{from{transform:rotate(-8deg)}60%{transform:rotate(3deg)}}
+:target:not(.chapter),.chapter:target .rows{animation:sheet .15s ease-out}
+@keyframes sheet{from{opacity:.3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(min-width:1001px) and (max-height:740px){.sign{padding-block:108px 48px}.emblem{width:96px}.hero{min-height:max(510px,calc(100svh - 109px))}}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/uletay/"><meta property="og:title" content="Улетай — Воронеж"><meta property="og:description" content="Улетай (Ule Thai) — тайское гриль-кафе в Воронеже. Тайское гриль-кафе в Воронеже."><meta property="og:image" content="https://stepanindanil07-source.github.io/uletay/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body id="top"><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#menu">К меню</a>
+<header><div class="top wrap">
+<a href="#visit"><span class="city">Воронеж ·&nbsp;</span>ул. Карла Маркса, 76</a>
+<nav class="links" aria-label="Разделы"><a href="#menu">Меню</a><a href="#room">В кафе</a><a href="#visit">Как найти</a></nav>
+<a class="tel" href="tel:+79192302036">+7 (919) 230-20-36</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="sign">
+<svg class="strand" viewBox="0 0 640 202" aria-hidden="true">
+<defs>
+<symbol id="lamp" viewBox="0 0 70 100">
+<g fill="var(--bulb,#ffb953)" stroke="currentColor" stroke-width="1.25">
+<path d="M29 7Q35 -1 41 7L42 11H28Z"/>
+<path d="M28 11C24 23 3 36 4 52Q5 69 29 74H41Q65 69 66 52C67 36 46 23 42 11Z"/>
+<g fill="none" stroke="#542f21" opacity=".66"><path d="M31 11C25 37 0 51 31 74M34 11Q28 40 34 74M39 11C45 37 70 51 39 74M36 11Q42 40 36 74M9 37Q35 44 61 37M5 56Q35 63 65 56M23 18Q35 22 47 18M16 68Q35 71 54 68"/>
+<path d="M35 42L41 49L35 56L29 49ZM20 41L24 48L19 54L16 48ZM50 41L46 48L51 54L54 48Z" fill="#fff3cd"/></g>
+<path d="M28 74H42L40 78H30Z M35 78L32 96H38Z"/>
+</g></symbol>
+</defs>
+<g stroke="currentColor" fill="none" opacity=".75"><path d="M-5 18Q320 130 645 18M66 41V68M162 62V79M478 62V73M574 41V64"/></g>
+<use class="rose" href="#lamp" x="26" y="65" width="80" height="114"/><use href="#lamp" x="135" y="76" width="54" height="77"/>
+<use class="blue" href="#lamp" x="450" y="71" width="56" height="80"/><use href="#lamp" x="534" y="61" width="80" height="114"/>
+</svg>
+<svg class="emblem" viewBox="0 0 190 250" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path d="M92 59C70 43 70 15 92 3C114 18 115 42 92 59ZM75 28Q63 20 47 23Q44 66 92 69Q141 66 138 23Q122 20 110 28"/>
+<path d="M92 53Q82 42 92 34Q102 42 92 53" fill="currentColor" stroke="none"/>
+<path d="M39 99Q90 35 144 99Q91 157 39 99Z"/><circle cx="92" cy="99" r="18"/>
+<path d="M137 43C193 65 193 128 147 161C114 179 82 160 78 128M146 162Q127 202 108 230H91C111 165 51 176 32 230H8Q4 195 20 166M31 150Q47 130 67 123M115 76Q147 73 160 91M25 86L22 83M36 80L34 74M24 111L21 114M34 118L32 124"/>
+</svg>
+<h1 aria-label="Ule Thai — Улетай">
+<svg viewBox="0 0 558 116" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="15">
+<path d="M15 7V62A37 37 0 0 0 89 62V7M118 5V106"/>
+<g transform="rotate(-32 179 69)"><path d="M208 86A32 32 0 1 1 210 65H148"/></g>
+<path d="M257 15H349M303 15V106M371 5V106M371 70Q371 36 402 36Q428 36 428 65V106M514 30V106"/>
+<circle cx="482" cy="68" r="31"/><path d="M544 31V106"/><circle cx="544" cy="11" r="9" stroke="none" fill="currentColor"/>
+</svg>
+</h1>
+<p class="tag">Тайское гриль-кафе в Воронеже</p>
+<div class="actions"><a class="btn primary" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a><a class="btn" href="tel:+79192302036">Позвонить</a></div>
+</div>
+<div class="cover"><img src="img/vk-1600.webp" srcset="img/vk-480.webp 480w, img/vk-960.webp 960w, img/vk-1600.webp 1600w" sizes="(max-width:800px) 110vw, max(52vw,105vh)" width="2549" height="1912" alt="Суп с креветками и листьями лайма в Ule Thai" fetchpriority="high"></div>
+</section>
+<section id="menu">
+<div class="menu-bar"><div class="menu-inner"><h2>Меню</h2>
+<nav class="lanes" aria-label="Разделы меню"><ol class="c-index"><li><a href="#ch-1" data-to="0"><span class="c-n">01</span>Гриль</a></li><li><a href="#ch-2" data-to="1"><span class="c-n">02</span>На троих</a></li><li><a href="#ch-3" data-to="2"><span class="c-n">03</span>Горячее</a></li><li><a href="#ch-4" data-to="3"><span class="c-n">04</span>Салаты</a></li><li><a href="#ch-5" data-to="4"><span class="c-n">05</span>Закуски</a></li><li><a href="#ch-6" data-to="5"><span class="c-n">06</span>Супы</a></li><li><a href="#ch-7" data-to="6"><span class="c-n">07</span>Десерты</a></li><li><a href="#ch-8" data-to="7"><span class="c-n">08</span>Напитки</a></li><li><a href="#ch-9" data-to="8"><span class="c-n">09</span>Кофе</a></li></ol></nav></div></div>
+<div class="book wrap"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/y1-1600.webp" srcset="img/y1-480.webp 480w, img/y1-960.webp 960w, img/y1-1600.webp 1600w" sizes="100vw" alt="Бульон в центре гриля, вокруг морепродукты и овощи" width="2976" height="3968" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Супы на гриле</h3><p class="chapter-text">Только в кафе, на 2–4 человек. Бульон в центре гриля. К нему на выбор морепродукты или мясо. Дополнительные ингредиенты оплачиваются отдельно.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Том ям на гриле</span><span class="row-price">1 950 ₽</span></div></li><li><div class="row-head"><span class="row-name">Том кха на гриле</span><span class="row-price">1 950 ₽</span></div></li><li><div class="row-head"><span class="row-name">Карри на гриле</span><span class="row-price">1 950 ₽</span></div><p class="row-desc">На бульоне ред карри</p></li><li><div class="row-head"><span class="row-name">Мисо на гриле</span><span class="row-price">1 950 ₽</span></div></li><li><div class="row-head"><span class="row-name">Чили-вили на гриле</span><span class="row-price">1 950 ₽</span></div><p class="row-desc">Острый бульон со вкусом говядины</p></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/y21-1600.webp" srcset="img/y21-480.webp 480w, img/y21-960.webp 960w, img/y21-1600.webp 1600w" sizes="100vw" alt="Суп с креветками и две порции риса" width="6022" height="4015" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Супы на троих</h3><p class="chapter-text">Литр супа на 2–3 человек. Подают только в кафе.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Том ям пан с морепродуктами</span><span class="row-price">1 650 ₽</span></div><p class="row-desc">Креветки, мидии и кальмары</p></li><li><div class="row-head"><span class="row-name">Том ям пан с креветками</span><span class="row-price">1 650 ₽</span></div></li><li><div class="row-head"><span class="row-name">Том кха пан с креветками</span><span class="row-price">1 650 ₽</span></div></li><li><div class="row-head"><span class="row-name">Том кха пан с морепродуктами</span><span class="row-price">1 650 ₽</span></div><p class="row-desc">Креветки, мидии и кальмары</p></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/y75-1600.webp" srcset="img/y75-480.webp 480w, img/y75-960.webp 960w, img/y75-1600.webp 1600w" sizes="100vw" alt="Рис с креветками в половинке ананаса" width="5925" height="3950" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Горячее</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Пад тай с креветками</span><span class="row-price">750 ₽</span></div><p class="row-desc">Рисовая лапша, тофу, яйцо, арахис и лайм · 300 г</p></li><li><div class="row-head"><span class="row-name">Пад тай с морепродуктами</span><span class="row-price">750 ₽</span></div><p class="row-desc">Креветки, мидии, кальмары и рисовая лапша · 300 г</p></li><li><div class="row-head"><span class="row-name">Пад тай веган</span><span class="row-price">650 ₽</span></div><p class="row-desc">Рисовая лапша с тофу и грибами · 300 г</p></li><li><div class="row-head"><span class="row-name">Пад као</span><span class="row-price">450 ₽</span></div><p class="row-desc">Курица с рисом и устричным соусом · 300 г</p></li><li><div class="row-head"><span class="row-name">Свинина в кисло-сладком соусе</span><span class="row-price">499 ₽</span></div><p class="row-desc">С ананасом, овощами и рисом · 350 г</p></li><li><div class="row-head"><span class="row-name">Карри с креветками</span><span class="row-price">950 ₽</span></div><p class="row-desc">С кокосовым молоком и рисом · 300 г</p></li><li><div class="row-head"><span class="row-name">Карри с курицей и рисом</span><span class="row-price">550 ₽</span></div><p class="row-desc">300 г</p></li><li><div class="row-head"><span class="row-name">Рис вок в ананасе с морепродуктами</span><span class="row-price">950 ₽</span></div><p class="row-desc">Креветки, мидии и кальмары · 350 г</p></li><li><div class="row-head"><span class="row-name">Рис вок в ананасе с креветками</span><span class="row-price">950 ₽</span></div><p class="row-desc">350 г</p></li><li><div class="row-head"><span class="row-name">Рис вок в ананасе веган</span><span class="row-price">750 ₽</span></div><p class="row-desc">С грибами и орехами · 350 г</p></li><li><div class="row-head"><span class="row-name">Курица с кешью в кисло-сладком соусе</span><span class="row-price">599 ₽</span></div><p class="row-desc">300 г</p></li><li><div class="row-head"><span class="row-name">Овощи с кешью веган</span><span class="row-price">499 ₽</span></div><p class="row-desc">320 г</p></li><li><div class="row-head"><span class="row-name">Као сой</span><span class="row-price">750 ₽</span></div><p class="row-desc">Хрустящая лапша с курицей в кокосовом молоке · 300 г</p></li><li><div class="row-head"><span class="row-name">Ситуация пан</span><span class="row-price">2 500 ₽</span></div><p class="row-desc">Креветки, кальмары и мидии в соусе карри. С рисом на двоих · 1 кг</p></li></ul></article><article class="chapter" data-chapter="3"><div class="chapter-photo thumbnail"><img src="img/vk-6991171-333.webp" srcset="img/vk-6991171-333.webp 333w" sizes="100vw" alt="Салаты с креветками и овощами на столе" width="333" height="400" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>Салаты</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Ям вунсен</span><span class="row-price">750 ₽</span></div><p class="row-desc">Фунчоза, креветки, кальмары, мидии и лайм · 240 г</p></li><li><div class="row-head"><span class="row-name">Сом там</span><span class="row-price">550 ₽</span></div><p class="row-desc">Манго, морковь, огурец, черри и лайм · 240 г</p></li><li><div class="row-head"><span class="row-name">Лааб му</span><span class="row-price">499 ₽</span></div><p class="row-desc">Свинина с клейким рисом, чили и лаймом · 160 г</p></li></ul></article><article class="chapter" data-chapter="4"><div class="chapter-photo thumbnail"><img src="img/vk-7294819-333.webp" srcset="img/vk-7294819-333.webp 333w" sizes="100vw" alt="Закуски на шпажках с соусом" width="333" height="400" loading="lazy" decoding="async"></div><span class="chapter-num">05</span><h3>Закуски</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Спринг-роллы с креветкой</span><span class="row-price">699 ₽</span></div><p class="row-desc">3 шт. с соусом · 240 г</p></li><li><div class="row-head"><span class="row-name">Спринг-роллы с курицей</span><span class="row-price">499 ₽</span></div><p class="row-desc">3 шт. с соусом · 240 г</p></li><li><div class="row-head"><span class="row-name">Кольца кальмаров</span><span class="row-price">450 ₽</span></div><p class="row-desc">100 г</p></li><li><div class="row-head"><span class="row-name">Картофель фри</span><span class="row-price">350 ₽</span></div><p class="row-desc">150 г</p></li><li><div class="row-head"><span class="row-name">Тофу фри</span><span class="row-price">350 ₽</span></div><p class="row-desc">150 г</p></li></ul></article><article class="chapter" data-chapter="5"><div class="chapter-photo"><img src="img/y39-1600.webp" srcset="img/y39-480.webp 480w, img/y39-960.webp 960w, img/y39-1600.webp 1600w" sizes="100vw" alt="Два супа с морепродуктами" width="3456" height="3456" loading="lazy" decoding="async"></div><span class="chapter-num">06</span><h3>Супы</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Том ям с креветками</span><span class="row-price">950 ₽</span></div><p class="row-desc">С рисом · 500 мл</p></li><li><div class="row-head"><span class="row-name">Том ям с морепродуктами</span><span class="row-price">950 ₽</span></div><p class="row-desc">С рисом · 500 мл</p></li><li><div class="row-head"><span class="row-name">Том кха с креветками</span><span class="row-price">850 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Том кха с морепродуктами</span><span class="row-price">850 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Том кха с курицей</span><span class="row-price">650 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Том кха веган</span><span class="row-price">650 ₽</span></div><p class="row-desc">С тофу, грибами и имбирём · 500 мл</p></li><li><div class="row-head"><span class="row-name">Грин карри с курицей</span><span class="row-price">650 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Грин карри с морепродуктами</span><span class="row-price">850 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Грин карри веган</span><span class="row-price">650 ₽</span></div><p class="row-desc">С тайскими баклажанами и тофу · 500 мл</p></li><li><div class="row-head"><span class="row-name">Ред карри с ананасом и гребешками</span><span class="row-price">850 ₽</span></div><p class="row-desc">С мидиями и кокосовым молоком · 400 мл</p></li></ul></article><article class="chapter" data-chapter="6"><div class="chapter-photo"><img src="img/y102-1600.webp" srcset="img/y102-480.webp 480w, img/y102-960.webp 960w, img/y102-1600.webp 1600w" sizes="100vw" alt="Мороженое в трёх кокосовых чашах" width="6192" height="4128" loading="lazy" decoding="async"></div><span class="chapter-num">07</span><h3>Десерты</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Манго стики райс</span><span class="row-price">450 ₽</span></div><p class="row-desc">Манго и рис с кокосовым молоком · 260 г</p></li><li><div class="row-head"><span class="row-name">Жареное мороженое</span><span class="row-price">400 ₽</span></div><p class="row-desc">Манго, маракуйя, клубника или чёрная смородина · 150 г</p></li><li><div class="row-head"><span class="row-name">Чизкейк с манго и маракуйей</span><span class="row-price">450 ₽</span></div></li><li><div class="row-head"><span class="row-name">Моти</span></div><p class="row-desc">Мята с шоколадом, смородина, манго с маракуйей или клубника со сливками · 40 г</p></li></ul></article><article class="chapter" data-chapter="7"><div class="chapter-photo thumbnail"><img src="img/vk-6927331-333.webp" srcset="img/vk-6927331-333.webp 333w" sizes="100vw" alt="Фруктовый напиток в стакане на плетёной подставке" width="333" height="400" loading="lazy" decoding="async"></div><span class="chapter-num">08</span><h3>Напитки</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Мангошейк</span><span class="row-price">320 ₽</span></div><p class="row-desc">Манго отдельно или с маракуйей, ананасом или клубникой</p></li><li><div class="row-head"><span class="row-name">Пина колада безалкогольная</span><span class="row-price">300 ₽</span></div><p class="row-desc">Ананасовый сок, кокосовое молоко, лёд и кокосовый сироп</p></li></ul></article><article class="chapter" data-chapter="8"><div class="chapter-photo thumbnail"><img src="img/vk-6990994-333.webp" srcset="img/vk-6990994-333.webp 333w" sizes="100vw" alt="Кофе с молоком и льдом" width="333" height="400" loading="lazy" decoding="async"></div><span class="chapter-num">09</span><h3>Кофе</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Айс-кофе</span><span class="row-price">200 ₽</span></div><p class="row-desc">С молоком и ореховым сиропом · 350 мл</p></li><li><div class="row-head"><span class="row-name">Американо</span><span class="row-price">90 ₽</span></div><p class="row-desc">250 мл</p></li><li><div class="row-head"><span class="row-name">Капучино</span><span class="row-price">160 ₽</span></div><p class="row-desc">350 мл</p></li></ul></article></div>
+</section>
+<section id="room" class="band"><div class="wrap"><h2>В кафе</h2><div class="gallery"><div class="g-cell"><img src="img/y31-1600.webp" srcset="img/y31-480.webp 480w, img/y31-960.webp 960w, img/y31-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал с барельефом слона и стойкой у окна" width="3000" height="4000" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y94-1600.webp" srcset="img/y94-480.webp 480w, img/y94-960.webp 960w, img/y94-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Длинный стол и роспись на кирпичной стене" width="3472" height="4624" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y9-1600.webp" srcset="img/y9-480.webp 480w, img/y9-960.webp 960w, img/y9-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Барельеф слона между розовыми надписями" width="4160" height="3120" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y49-1600.webp" srcset="img/y49-480.webp 480w, img/y49-960.webp 960w, img/y49-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Место у окна за зелёными листьями" width="3072" height="4096" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y90-1600.webp" srcset="img/y90-480.webp 480w, img/y90-960.webp 960w, img/y90-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стол у светлой кирпичной стены" width="3072" height="4096" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y125-1600.webp" srcset="img/y125-480.webp 480w, img/y125-960.webp 960w, img/y125-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Подвесной светильник над столиком в зелени" width="2304" height="4096" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y19-1600.webp" srcset="img/y19-480.webp 480w, img/y19-960.webp 960w, img/y19-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Гриль и тарелки с добавками к супу" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y8-1600.webp" srcset="img/y8-480.webp 480w, img/y8-960.webp 960w, img/y8-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Чайник и чашки на деревянной подставке" width="4032" height="3024" loading="lazy" decoding="async"></div></div></div></section>
+<section class="band reviews" id="reviews"><div class="wrap review-grid">
+<div><h2>Отзывы гостей</h2><a href="https://yandex.ru/maps/org/5727814291/reviews/">Читать на Яндекс Картах ↗</a></div>
+<iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/5727814291?comments" title="Отзывы о «Улетай» на Яндекс Картах" loading="lazy"></iframe>
+</div></section>
+<section id="visit" class="band"><div class="wrap">
+<h2>Как найти</h2>
+<div class="visit-grid">
+<div><p class="address">Воронеж, ул. Карла Маркса, 76</p>
+<ul class="hours"><li>Вс–чт 11:00–23:00</li><li>Пт–сб 11:00–00:00</li></ul>
+<div class="map-box"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.665998%2C%22lon%22%3A39.203146%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001057190179%2C70000001057190179%22%7D" title="Улетай на карте" loading="lazy"></iframe></div>
+<a class="map-link" href="https://2gis.ru/voronezh/firm/70000001057190179">Открыть в 2ГИС ↗</a>
+<a class="phone" href="tel:+79192302036">+7 (919) 230-20-36</a>
+<div class="actions"><a class="btn primary" href="https://2gis.ru/directions/points/%7C39.203146,51.665998;70000001057190179">Маршрут <span aria-hidden="true">↗</span></a><a class="btn" href="tel:+79192302036">Позвонить</a></div>
+</div>
+<div>
+<div class="entrance"><img src="img/y2-1600.webp" srcset="img/y2-480.webp 480w, img/y2-960.webp 960w, img/y2-1600.webp 1600w" sizes="(max-width:800px) 45vw, 320px" width="3000" height="4000" alt="Вход под вывеской Ule Thai и цветными фонарями" loading="lazy"><p>Вход напротив гимназии им. Н. Г. Басова, под цветными фонарями.</p></div>
+<ul class="socials"><li><a href="https://vk.ru/ulethaicafe" rel="noopener">ВКонтакте</a></li><li><a href="https://wa.me/79192302036" rel="noopener">WhatsApp</a></li></ul><ul class="features"><li>Заказ навынос</li><li>Можно с собакой</li><li>Детское меню</li></ul>
+</div></div></div></section>
+</main>
+<footer><div class="wrap foot"><p>Фото из <a href="https://vk.ru/ulethaicafe">ВКонтакте</a> и с <a href="https://yandex.ru/maps/org/uletay/5727814291/">Яндекс Карт</a></p><a href="#top">Наверх ↑</a></div></footer>
+<dialog aria-label="Фотография кафе"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+const strip=document.querySelector('.c-index'),links=[...strip.querySelectorAll('a')];
+chapters.forEach((section,i)=>{
+  const link=links[i];
+  section.id=link.hash.slice(1);
+  link.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 70 100" aria-hidden="true"><use href="#lamp" width="70" height="100"/></svg>');
+  const leaf=document.createElement('div');
+  leaf.className='leaf';
+  const title=section.querySelector('h3');
+  title.prepend(section.querySelector('.chapter-num'));
+  leaf.append(section.querySelector('.chapter-photo'));
+  section.prepend(title,leaf);
+});
+document.body.classList.add('ready');
+let offsets=[],current=-1,queued=false;
+function select(){
+  queued=false;
+  const i=Math.max(0,offsets.findLastIndex(y=>y<=scrollY));
+  if(i===current)return;
+  links[current]?.removeAttribute('aria-current');
+  current=i;
+  const link=links[i];
+  link.setAttribute('aria-current','location');
+  if(strip.scrollWidth>strip.clientWidth)strip.scrollLeft=link.offsetLeft-link.offsetWidth;
+}
+function measure(){
+  const line=strip.offsetHeight+Math.min(innerHeight*.1,80);
+  offsets=chapters.map(c=>c.getBoundingClientRect().top+scrollY-line);
+  current=-1;
+  for(const link of links)link.removeAttribute('aria-current');
+  select();
+}
+new ResizeObserver(measure).observe(document.querySelector('.book'));
+addEventListener('resize',measure);
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(select)}},{passive:true});
+measure();
+// Карточке 2ГИС вместе с полями и кнопкой закрытия требуется 466 px.
+const map=document.querySelector('.map-frame');
+if(map)new ResizeObserver(([entry])=>{
+  const {width,height}=entry.contentRect;
+  if(!width)return;
+  const scale=Math.min(1,width/466);
+  map.style.width=width/scale+'px';
+  map.style.height=height/scale+'px';
+  map.style.transform='scale('+scale+')';
+}).observe(map.parentElement);
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img,.chapter-photo:not(.thumbnail) img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+</script></body></html>

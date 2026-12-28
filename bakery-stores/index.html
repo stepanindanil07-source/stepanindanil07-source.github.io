@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bakery Stores — пекарня-кондитерская в Воронеже</title>
+<meta name="description" content="Bakery Stores — пекарня-кондитерская в Воронеже. Круассаны, завтраки и хлеб на закваске">
+<meta name="theme-color" content="#efe4d2">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;width:100%}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+.reviews,.closing{color:var(--paper);background:var(--ink);padding:56px 0}
+.reviews-frame{border:0;width:100%;height:480px;background:white}
+.visit-grid{align-items:start}
+.visit-address,.visit-phone{font-size:clamp(22px,2.1vw,34px);font-weight:650;letter-spacing:-.04em}
+.hours{margin:8px 0 20px}
+.map-frame{display:block;border:0;width:100%;height:350px}
+.map-links{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;font-size:16px}#branches{scroll-margin:20px}.map-links a,.visit-phone,.visit-block a,.foot a,.reviews a{display:inline-flex;align-items:center;min-height:44px}.visit-phone{display:flex;width:fit-content}
+.visit-phone{margin:18px 0}
+.actions,.features,.socials{display:flex;justify-content:start;flex-wrap:wrap;gap:10px 18px}
+.actions .btn+.btn{color:var(--red);background:transparent;box-shadow:inset 0 0 0 1px}
+.entrance img{height:auto;object-fit:contain}
+.entrance p,.features{margin:15px 0}
+.features{border-block:1px solid #cdb598;padding-block:14px}
+.closing{padding:24px 0;font-size:16px}
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf);font-weight:200 700;font-display:swap}
+:root{--ink:#281a14;--paper:#f3e8d6;--red:#863412;--gap:clamp(20px,5vw,88px);--display:Oswald,sans-serif;--line:1px solid #281a1455}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 clamp(16px,1.3vw,20px)/1.5 Onest,sans-serif}
+img{display:block;width:100%;height:auto}ul{list-style:none}a{color:inherit;text-underline-offset:4px}
+.wrap{width:min(calc(100% - var(--gap)*2),1440px);margin:auto}
+.topline,nav,.actions,.foot{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.topline{height:68px;font-weight:550}.topline a,.btn,.mk,.visit-phone{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.skip-link{position:absolute;top:-100px;background:white;padding:12px;z-index:5}.skip-link:focus{top:0}
+.scene{height:170svh;border-top:1px solid}
+.stage{position:sticky;top:0;display:grid;grid-template-columns:48% 52%;height:max(640px,calc(100svh - 104px));border-bottom:1px solid}
+.copy,.photo{display:grid;grid-template:100% / 100%;align-items:center;justify-items:center;position:relative}
+.copy>*,.photo>*{grid-area:1/1}
+.photo{overflow:hidden}.photo img{height:100%;object-fit:cover;object-position:50% 62%}
+.title,.choice{width:75%}
+h1,h2,h3,.choice strong{font:600 clamp(48px,6.4vw,108px)/1.06 var(--display);text-transform:uppercase}
+h1{font-size:min(11.7vw,20svh);line-height:1.04;letter-spacing:-.04em;border-block:.063em solid;padding:0 0 .11em;width:fit-content;margin:0 auto}
+.title{text-align:center}.title p,.choice p{margin:24px 0;font-size:clamp(18px,1.6vw,26px)}
+.btn{padding:14px 24px;background:var(--ink);color:var(--paper);gap:24px;justify-content:center;transition:transform .18s,background .18s}
+.btn:active{transform:scale(.97)}
+.seal{position:absolute;left:48%;top:20%;width:clamp(104px,11vw,200px);border:5px solid var(--paper);border-radius:50%;background:var(--paper);transform:translate(-50%,-50%) rotate(-14deg);pointer-events:none}
+.choice{opacity:0}.filled{transform:translateY(101%)}
+.kg-pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.kg-pic img{aspect-ratio:1.55;object-fit:cover}
+.visit-address{text-wrap:balance}.ln-n{text-wrap:pretty}.choice strong{display:block;font-size:clamp(48px,6vw,96px)}
+.choice a{display:flex;justify-content:space-between;padding:16px 0;border-top:1px solid;text-decoration:none;font-size:1.2em}
+.sheet{padding-block:clamp(52px,7vw,120px)}h2{margin-bottom:24px}
+#menu{background:#fffbf3}.catalog,.review-grid,.visit-grid{display:grid;grid-template-columns:2fr 3fr;gap:var(--gap);align-items:start}
+.catalog{grid-template-columns:42.5% 1fr;gap:0}.index{padding-right:var(--gap);position:sticky;top:20px}.index p{max-width:31ch;margin-bottom:24px}
+.index ul{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+.mk{width:100%;border-top:var(--line);font-size:16px}.mk.current{color:var(--red);font-weight:700}
+select{display:none;font:inherit;width:100%;padding:12px;color:inherit;background:var(--paper);border:1px solid}
+h3{font-size:clamp(32px,3.4vw,60px);padding-bottom:20px;border-bottom:3px solid;text-wrap:balance}
+.kg+.kg{margin-top:64px}.kg{scroll-margin:24px}
+.ln{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:var(--line)}.ln-v{white-space:nowrap;font-variant-numeric:tabular-nums}.sz i{font-style:normal;font-size:.9em;margin-right:8px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:23vw;gap:12px}
+.gallery a,.entrance a{display:block;overflow:hidden}.gallery a:first-child{grid-area:span 2/span 2}
+.gallery img{object-fit:cover;height:100%;transition:transform .4s ease-out}
+.actions{justify-content:start;flex-wrap:wrap;gap:12px}.visit-block{margin-top:24px}.visit-label{font-weight:650;margin-bottom:8px}
+.locations li{padding:6px 0;border-bottom:var(--line)}
+.review-grid{grid-template-columns:1fr 1fr}.foot{flex-wrap:wrap}
+@media(hover:hover){.btn:hover{background:var(--red)}.gallery a:hover img{transform:scale(1.035)}a:not(.btn):hover{text-decoration:underline}}
+@media(max-width:950px),(max-height:680px){.catalog{display:block}.index{position:static;padding:0}.enhanced .index ul{display:none}.enhanced select{display:block;position:sticky;top:0;z-index:2}.kg{scroll-margin:72px}.lists{margin-top:32px}}
+@media(max-width:760px){
+.topline{height:52px;font-size:14px;gap:8px}nav{gap:16px}.topline .phone{display:none}
+.stage{height:max(562px,calc(100svh - 108px));grid-template-columns:100%;grid-template-rows:53% 47%}
+.title,.choice{width:90%}h1{font-size:min(21vw,10.6svh)}
+.title p,.choice p{font-size:16px;margin:12px 0}.btn{padding:11px 18px;font-size:16px}
+.seal{left:83%;top:54%;width:min(24vw,110px);border-width:3px}
+.choice strong{font-size:min(12vw,7.2svh)}.choice a{font-size:16px;padding:10px 0}
+.visit-grid,.review-grid{grid-template-columns:1fr;gap:32px}
+.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:46vw;gap:8px}.gallery a:first-child{grid-row:span 1;grid-column:span 2}
+.ln{gap:8px}.sz i{display:block;text-align:right;margin:0}
+}
+@media(prefers-reduced-motion:no-preference) and (min-height:620px){.title{animation:print .5s ease-out}@keyframes print{from{transform:translateY(12px);opacity:0}}}
+@media(prefers-reduced-motion:reduce),(max-height:619px){.scene{height:auto}.stage{position:relative}.choice,.filled{display:none}*{transition:none!important}}
+:target:not(.kg){animation:sheet .15s ease-out}.kg:target{animation:sheet .15s ease-out}
+@keyframes sheet{from{opacity:.3}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<noscript><style>
+.scene{height:auto}.stage{position:relative}.choice,.filled{display:none}
+.gallery>img:first-child{grid-column:span 2}
+</style></noscript><meta name="robots" content="noindex,nofollow"></head><body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="nav"><div class="topline wrap"><span>Воронеж</span><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#room">В пекарне</a><a href="#visit">Как найти</a></nav><a class="phone" href="tel:+79204569300">+7 (920) 456-93-00</a></div></header>
+<main>
+<section class="scene">
+<div class="stage">
+<div class="copy">
+<div class="title">
+<h1>Bakery<br>Stores</h1>
+<p>Пекарня на Чайковского, 3</p>
+<a class="btn" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a>
+</div>
+<div class="choice" inert>
+<strong>Какой<br>круассан?</strong>
+<p>С миндальным кремом или с форелью?</p>
+<a href="#m-1">Сладкие <span aria-hidden="true">↓</span></a>
+<a href="#m-2">Сытные <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<div class="photo">
+<img src="img/19-1600.webp" srcset="img/19-480.webp 480w, img/19-960.webp 960w, img/19-1600.webp 1600w" sizes="(max-width:760px) 100vw,52vw" alt="Румяные круассаны крупным планом" fetchpriority="high">
+<img class="filled" src="img/8-1024.webp" alt="Круассан с начинкой и зеленью">
+</div>
+<img class="seal" src="img/10-480.webp" alt="Bakery Stores, Always fresh">
+</div>
+</section>
+<section class="sheet" id="menu"><div class="wrap catalog">
+<div class="index"><h2>Меню</h2><p>Цены и наличие уточняйте по телефону.</p><ul><li><a class="mk is-on" href="#m-1" data-to="0" style="--c:#c89665"><span>Сладкие слойки и круассаны</span></a></li><li><a class="mk" href="#m-2" data-to="1" style="--c:#c89665"><span>Сытные круассаны</span></a></li><li><a class="mk" href="#m-3" data-to="2" style="--c:#c89665"><span>Завтраки</span></a></li><li><a class="mk" href="#m-4" data-to="3" style="--c:#c89665"><span>Напитки</span></a></li><li><a class="mk" href="#m-5" data-to="4" style="--c:#c89665"><span>Хлеб</span></a></li><li><a class="mk" href="#m-6" data-to="5" style="--c:#c89665"><span>Гриль-чизы</span></a></li><li><a class="mk" href="#m-7" data-to="6" style="--c:#c89665"><span>Киши и пироги</span></a></li><li><a class="mk" href="#m-8" data-to="7" style="--c:#c89665"><span>Салаты и супы</span></a></li><li><a class="mk" href="#m-9" data-to="8" style="--c:#c89665"><span>Горячие блюда</span></a></li><li><a class="mk" href="#m-10" data-to="9" style="--c:#f2c14e"><span>Десерты</span></a></li><li><a class="mk" href="#m-11" data-to="10" style="--c:#c89665"><span>Эклеры и шу</span></a></li><li><a class="mk" href="#m-12" data-to="11" style="--c:#c89665"><span>К чаю</span></a></li><li><a class="mk" href="#m-13" data-to="12" style="--c:#c89665"><span>Торты на заказ</span></a></li><li><a class="mk" href="#m-14" data-to="13" style="--c:#c89665"><span>К празднику</span></a></li></ul></div>
+<select aria-label="Раздел меню"></select>
+<div class="lists"><section class="kg" id="m-1" data-k="0"><h3>Сладкие слойки и круассаны</h3><div class="kg-pics" data-n="2"><div class="kg-pic"><img src="img/28-640.webp" srcset="img/28-480.webp 480w, img/28-640.webp 640w" sizes="(min-width: 900px) 28vw, 50vw" alt="Слойка с малиной" width="640" height="574" loading="lazy" decoding="async"></div><div class="kg-pic"><img src="img/17-1024.webp" srcset="img/17-480.webp 480w, img/17-960.webp 960w, img/17-1024.webp 1024w" sizes="(min-width: 900px) 28vw, 50vw" alt="Классический круассан на тарелке" width="1024" height="1024" loading="lazy" decoding="async"></div></div><ul class="lines"><li class="ln"><span class="ln-n">Вензель с малиной 180 г</span><span class="ln-v"><span class="sz"><b>290 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан цельнозерновой 75 г</span><span class="ln-v"><span class="sz"><b>190 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан классический 75 г</span><span class="ln-v"><span class="sz"><b>180 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с миндальным кремом 135 г</span><span class="ln-v"><span class="sz"><b>310 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с шоколадной начинкой 120 г</span><span class="ln-v"><span class="sz"><b>290 ₽</b></span></span></li><li class="ln"><span class="ln-n">Слойка с персиком 140 г</span><span class="ln-v"><span class="sz"><b>250 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан цельнозерновой миндальный с вишней 80 г</span><span class="ln-v"><span class="sz"><b>245 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан Пломбир 130 г</span><span class="ln-v"><span class="sz"><b>280 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан вишнёвый 130 г</span><span class="ln-v"><span class="sz"><b>290 ₽</b></span></span></li></ul></section><section class="kg" id="m-2" data-k="1"><h3>Сытные круассаны</h3><ul class="lines"><li class="ln"><span class="ln-n">Круассан с сосиской 110 г</span><span class="ln-v"><span class="sz"><b>230 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с форелью 140 г</span><span class="ln-v"><span class="sz"><b>490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с куриной грудкой 185 г</span><span class="ln-v"><span class="sz"><b>390 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с ветчиной и сыром 140 г</span><span class="ln-v"><span class="sz"><b>360 ₽</b></span></span></li><li class="ln"><span class="ln-n">Круассан с моцареллой и томатами 180 г</span><span class="ln-v"><span class="sz"><b>370 ₽</b></span></span></li></ul></section><section class="kg" id="m-3" data-k="2"><h3>Завтраки</h3><ul class="lines"><li class="ln"><span class="ln-n">Сырники с лёгким йогуртом и вишнёвым соусом 210 г</span><span class="ln-v"><span class="sz"><b>445 ₽</b></span></span></li><li class="ln"><span class="ln-n">Сырники с кремом из ряженки и солёной карамелью 210 г</span><span class="ln-v"><span class="sz"><b>445 ₽</b></span></span></li><li class="ln"><span class="ln-n">Бенедикт с форелью и авокадо 320 г</span><span class="ln-v"><span class="sz"><b>820 ₽</b></span></span></li><li class="ln"><span class="ln-n">Омлет с авокадо и творожным кремом 210 г</span><span class="ln-v"><span class="sz"><b>470 ₽</b></span></span></li><li class="ln"><span class="ln-n">Глазунья с говяжими колбасками 360 г</span><span class="ln-v"><span class="sz"><b>690 ₽</b></span></span></li><li class="ln"><span class="ln-n">Омлет с тамбовским окороком 210 г</span><span class="ln-v"><span class="sz"><b>490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Завтрак большой с форелью и скремблом 350 г</span><span class="ln-v"><span class="sz"><b>730 ₽</b></span></span></li><li class="ln"><span class="ln-n">Омлет с форелью и сливочным кремом 200 г</span><span class="ln-v"><span class="sz"><b>600 ₽</b></span></span></li><li class="ln"><span class="ln-n">Каша овсяная на молоке 200 г</span><span class="ln-v"><span class="sz"><b>220 ₽</b></span></span></li><li class="ln"><span class="ln-n">Каша рисовая на молоке 200 г</span><span class="ln-v"><span class="sz"><b>220 ₽</b></span></span></li><li class="ln"><span class="ln-n">Бенедикт с авокадо на бриоши с соусом голландез</span><span class="ln-v"><span class="sz"><b>570 ₽</b></span></span></li></ul></section><section class="kg" id="m-4" data-k="3"><h3>Напитки</h3><ul class="lines"><li class="ln"><span class="ln-n">Чай с чёрной смородиной и мятой</span><span class="ln-v"><span class="sz"><i>500 мл</i> <b>440 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чай манго-маракуйя</span><span class="ln-v"><span class="sz"><i>500 мл</i> <b>440 ₽</b></span></span></li><li class="ln"><span class="ln-n">Сок свежевыжатый</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>400 ₽</b></span></span></li><li class="ln"><span class="ln-n">Матча-латте</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>330 ₽</b></span></span></li><li class="ln"><span class="ln-n">Горячий шоколад</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>320 ₽</b></span></span></li><li class="ln"><span class="ln-n">Какао</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>270 ₽</b></span></span></li><li class="ln"><span class="ln-n">Латте</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>290 ₽</b></span></span></li><li class="ln"><span class="ln-n">Раф</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>360 ₽</b></span></span></li><li class="ln"><span class="ln-n">Бамбл</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>360 ₽</b></span></span></li><li class="ln"><span class="ln-n">Капучино</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>290 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чай чёрный</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>180 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чай зелёный</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>180 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чай молочный улун</span><span class="ln-v"><span class="sz"><i>350 мл</i> <b>210 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чай облепиха-имбирь</span><span class="ln-v"><span class="sz"><i>500 мл</i> <b>440 ₽</b></span></span></li><li class="ln"><span class="ln-n">Американо</span><span class="ln-v"><span class="sz"><i>200 мл</i> <b>200 ₽</b></span></span></li></ul></section><section class="kg" id="m-5" data-k="4"><h3>Хлеб</h3><div class="kg-pics" data-n="2"><div class="kg-pic"><img src="img/29-1200.webp" srcset="img/29-480.webp 480w, img/29-960.webp 960w, img/29-1200.webp 1200w" sizes="(min-width: 900px) 28vw, 50vw" alt="Багеты на решётке" width="1200" height="1500" loading="lazy" decoding="async"></div><div class="kg-pic"><img src="img/65-900.webp" srcset="img/65-480.webp 480w, img/65-900.webp 900w" sizes="(min-width: 900px) 28vw, 50vw" alt="Чиабатта на доске" width="900" height="894" loading="lazy" decoding="async"></div></div><ul class="lines"><li class="ln"><span class="ln-n">Багет Французский 300 г</span><span class="ln-v"><span class="sz"><b>150 ₽</b></span></span></li><li class="ln"><span class="ln-n">Заварной хлеб 530 г</span><span class="ln-v"><span class="sz"><b>250 ₽</b></span></span></li><li class="ln"><span class="ln-n">Батон Французский 330 г</span><span class="ln-v"><span class="sz"><b>170 ₽</b></span></span></li><li class="ln"><span class="ln-n">Хлеб Деревенский 320 г</span><span class="ln-v"><span class="sz"><b>170 ₽</b></span></span></li><li class="ln"><span class="ln-n">Хлеб Бородинский 380 г</span><span class="ln-v"><span class="sz"><b>150 ₽</b></span></span></li><li class="ln"><span class="ln-n">Мини-багет Заварной 250 г</span><span class="ln-v"><span class="sz"><b>155 ₽</b></span></span></li><li class="ln"><span class="ln-n">Гриссини 1 шт.</span><span class="ln-v"><span class="sz"><b>60 ₽</b></span></span></li><li class="ln"><span class="ln-n">Булочка с оливками 70 г</span><span class="ln-v"><span class="sz"><b>75 ₽</b></span></span></li><li class="ln"><span class="ln-n">Тартин с пророщенным зерном ржи 470 г</span><span class="ln-v"><span class="sz"><b>270 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чиабатта 290 г</span><span class="ln-v"><span class="sz"><b>160 ₽</b></span></span></li><li class="ln"><span class="ln-n">Хлеб Льняной 450 г</span><span class="ln-v"><span class="sz"><b>220 ₽</b></span></span></li><li class="ln"><span class="ln-n">Хлеб цельнозерновой 420 г</span><span class="ln-v"><span class="sz"><b>250 ₽</b></span></span></li></ul></section><section class="kg" id="m-6" data-k="5"><h3>Гриль-чизы</h3><ul class="lines"><li class="ln"><span class="ln-n">Гриль-чиз с тамбовским окороком 220 г</span><span class="ln-v"><span class="sz"><b>490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Гриль-чиз с курицей 200 г</span><span class="ln-v"><span class="sz"><b>385 ₽</b></span></span></li><li class="ln"><span class="ln-n">Гриль-чиз с тунцом 240 г</span><span class="ln-v"><span class="sz"><b>395 ₽</b></span></span></li><li class="ln"><span class="ln-n">Гриль-круассан с ветчиной и сыром 140 г</span><span class="ln-v"><span class="sz"><b>370 ₽</b></span></span></li></ul></section><section class="kg" id="m-7" data-k="6"><h3>Киши и пироги</h3><ul class="lines"><li class="ln"><span class="ln-n">Киш с курицей и грибами 140 г</span><span class="ln-v"><span class="sz"><b>370 ₽</b></span></span></li><li class="ln"><span class="ln-n">Киш с ветчиной и сыром 140 г</span><span class="ln-v"><span class="sz"><b>350 ₽</b></span></span></li><li class="ln"><span class="ln-n">Киш со шпинатом и сыром 140 г</span><span class="ln-v"><span class="sz"><b>350 ₽</b></span></span></li><li class="ln"><span class="ln-n">Тарт Грушевый с миндальным кремом 110 г</span><span class="ln-v"><span class="sz"><b>320 ₽</b></span></span></li></ul></section><section class="kg" id="m-8" data-k="7"><h3>Салаты и супы</h3><ul class="lines"><li class="ln"><span class="ln-n">Салат зеленый с пашот, черри и авокадо 220 г</span><span class="ln-v"><span class="sz"><b>490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Салат Цезарь с курицей 240 г</span><span class="ln-v"><span class="sz"><b>550 ₽</b></span></span></li><li class="ln"><span class="ln-n">Лапша домашняя куриная 255 г</span><span class="ln-v"><span class="sz"><b>320 ₽</b></span></span></li><li class="ln"><span class="ln-n">Суп-пюре сырный 240 г</span><span class="ln-v"><span class="sz"><b>380 ₽</b></span></span></li></ul></section><section class="kg" id="m-9" data-k="8"><h3>Горячие блюда</h3><ul class="lines"><li class="ln"><span class="ln-n">Котлетки из индейки с пюре и соусом с добавлением грибов 260 г</span><span class="ln-v"><span class="sz"><b>450 ₽</b></span></span></li><li class="ln"><span class="ln-n">Котлетки из индейки с пюре с добавлением трюфеля 260 г</span><span class="ln-v"><span class="sz"><b>480 ₽</b></span></span></li><li class="ln"><span class="ln-n">Паста Карбонара 340 г</span><span class="ln-v"><span class="sz"><b>570 ₽</b></span></span></li></ul></section><section class="kg" id="m-10" data-k="9"><h3>Десерты</h3><ul class="lines"><li class="ln"><span class="ln-n">Пирожное Сникерс 100 г</span><span class="ln-v"><span class="sz"><b>360 ₽</b></span></span></li><li class="ln"><span class="ln-n">Меренговый рулет 150 г</span><span class="ln-v"><span class="sz"><b>360 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чизкейк малина-бергамот 110 г</span><span class="ln-v"><span class="sz"><b>300 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное Медовик 115 г</span><span class="ln-v"><span class="sz"><b>300 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное Наполеон 145 г</span><span class="ln-v"><span class="sz"><b>300 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное Морковное 125 г</span><span class="ln-v"><span class="sz"><b>330 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное Малина-йогурт 200 г</span><span class="ln-v"><span class="sz"><b>450 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное молочная девочка персик-манго 130 г</span><span class="ln-v"><span class="sz"><b>300 ₽</b></span></span></li></ul></section><section class="kg" id="m-11" data-k="10"><h3>Эклеры и шу</h3><ul class="lines"><li class="ln"><span class="ln-n">Эклер Карамельный 80 г</span><span class="ln-v"><span class="sz"><b>260 ₽</b></span></span></li><li class="ln"><span class="ln-n">Эклер с кракелюром 80 г</span><span class="ln-v"><span class="sz"><b>260 ₽</b></span></span></li><li class="ln"><span class="ln-n">Эклер Тирамису 80 г</span><span class="ln-v"><span class="sz"><b>270 ₽</b></span></span></li><li class="ln"><span class="ln-n">Эклер Наполеон 80 г</span><span class="ln-v"><span class="sz"><b>250 ₽</b></span></span></li><li class="ln"><span class="ln-n">Эклер Шоколадный 80 г</span><span class="ln-v"><span class="sz"><b>260 ₽</b></span></span></li><li class="ln"><span class="ln-n">Шу клубника-базилик 75 г</span><span class="ln-v"><span class="sz"><b>245 ₽</b></span></span></li><li class="ln"><span class="ln-n">Шу маракуйя 75 г</span><span class="ln-v"><span class="sz"><b>245 ₽</b></span></span></li></ul></section><section class="kg" id="m-12" data-k="11"><h3>К чаю</h3><ul class="lines"><li class="ln"><span class="ln-n">Кейк-попс шоколадный 45 г</span><span class="ln-v"><span class="sz"><b>190 ₽</b></span></span></li><li class="ln"><span class="ln-n">Кейк-попс Лисичка 65 г</span><span class="ln-v"><span class="sz"><b>260 ₽</b></span></span></li><li class="ln"><span class="ln-n">Макаронс в ассортименте 20 г</span><span class="ln-v"><span class="sz"><b>120 ₽</b></span></span></li><li class="ln"><span class="ln-n">Макаронс в ассортименте 35 г</span><span class="ln-v"><span class="sz"><b>160 ₽</b></span></span></li><li class="ln"><span class="ln-n">Печенье Бриллиант 200 г</span><span class="ln-v"><span class="sz"><b>320 ₽</b></span></span></li><li class="ln"><span class="ln-n">Печенье Шоколадный бриллиант 200 г</span><span class="ln-v"><span class="sz"><b>320 ₽</b></span></span></li><li class="ln"><span class="ln-n">Сочник 90 г</span><span class="ln-v"><span class="sz"><b>150 ₽</b></span></span></li></ul></section><section class="kg" id="m-13" data-k="12"><h3>Торты на заказ</h3><ul class="lines"><li class="ln"><span class="ln-n">Торт Маракуйя 750 г</span><span class="ln-v"><span class="sz"><b>2250 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт Вишня-шоколад 700 г</span><span class="ln-v"><span class="sz"><b>2150 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт молочная девочка с вишней 580 г</span><span class="ln-v"><span class="sz"><b>1750 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт Наполеон 1800 г</span><span class="ln-v"><span class="sz"><b>3300 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт Медовик 1500 г</span><span class="ln-v"><span class="sz"><b>3300 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт Сникерс 600 г</span><span class="ln-v"><span class="sz"><b>2100 ₽</b></span></span></li><li class="ln"><span class="ln-n">Чизкейк Малина-бергамот 1000 г</span><span class="ln-v"><span class="sz"><b>2400 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт Морковный 980 г</span><span class="ln-v"><span class="sz"><b>2590 ₽</b></span></span></li></ul></section><section class="kg" id="m-14" data-k="13"><h3>К празднику</h3><ul class="lines"><li class="ln"><span class="ln-n">Бенто-торт «Манго-лайм» 650 г</span><span class="ln-v"><span class="sz"><b>1490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Бенто-торт «Ритм сердца» 650 г</span><span class="ln-v"><span class="sz"><b>1490 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожные «Молочная девочка» в форме сердца, 2 шт.</span><span class="ln-v"><span class="sz"><b>560 ₽</b></span></span></li><li class="ln"><span class="ln-n">Набор макаронс «Валентинка» 140 г</span><span class="ln-v"><span class="sz"><b>560 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт «Джентльмен» с вишней и шоколадом</span><span class="ln-v"><span class="sz"><b>2200 ₽</b></span></span></li><li class="ln"><span class="ln-n">Меренговый торт 490 г</span><span class="ln-v"><span class="sz"><b>1100 ₽</b></span></span></li><li class="ln"><span class="ln-n">Набор конфет «Наслаждение» 210 г</span><span class="ln-v"><span class="sz"><b>1250 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт с маракуйей «Нежность» 870 г</span><span class="ln-v"><span class="sz"><b>2400 ₽</b></span></span></li><li class="ln"><span class="ln-n">Бенто-торт «Ромашка» 490 г</span><span class="ln-v"><span class="sz"><b>1100 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт «Сердце» 500 г</span><span class="ln-v"><span class="sz"><b>1550 ₽</b></span></span></li><li class="ln"><span class="ln-n">Пирожное «Сердце» 90 г</span><span class="ln-v"><span class="sz"><b>350 ₽</b></span></span></li><li class="ln"><span class="ln-n">Набор пирожных «Два сердца» 160 г</span><span class="ln-v"><span class="sz"><b>690 ₽</b></span></span></li><li class="ln"><span class="ln-n">Десерт «Анна Павлова» 75 г</span><span class="ln-v"><span class="sz"><b>390 ₽</b></span></span></li><li class="ln"><span class="ln-n">Торт «Сникерс» с трюфелями</span><span class="ln-v"><span class="sz"><b>2690 ₽</b></span></span></li><li class="ln"><span class="ln-n">Набор зефиров ручной работы</span><span class="ln-v"><span class="sz"><b>960 ₽</b></span></span></li><li class="ln"><span class="ln-n">Набор макаронс, 6 шт.</span><span class="ln-v"><span class="sz"><b>730 ₽</b></span></span></li></ul></section></div>
+</div></section>
+<section id="room" class="wrap sheet"><h2>В пекарне</h2><div class="gallery"><img src="img/55-1179.webp" srcset="img/55-480.webp 480w, img/55-960.webp 960w, img/55-1179.webp 1179w" sizes="(min-width: 900px) 760px, 100vw" alt="Зал с витринами и плетёными светильниками" width="1179" height="865" loading="lazy" decoding="async"><img src="img/5-1179.webp" srcset="img/5-480.webp 480w, img/5-960.webp 960w, img/5-1179.webp 1179w" sizes="(min-width: 900px) 380px, 50vw" alt="Столики у зеркал" width="1179" height="878" loading="lazy" decoding="async"><img src="img/7-896.webp" srcset="img/7-480.webp 480w, img/7-896.webp 896w" sizes="(min-width: 900px) 380px, 50vw" alt="Чашка в солнечном свете" width="896" height="1152" loading="lazy" decoding="async"><img src="img/1-1280.webp" srcset="img/1-480.webp 480w, img/1-960.webp 960w, img/1-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Витрина с выпечкой" width="1280" height="960" loading="lazy" decoding="async"><img src="img/24-960.webp" srcset="img/24-480.webp 480w, img/24-960.webp 960w" sizes="(min-width: 900px) 380px, 50vw" alt="Место у окна" width="960" height="1280" loading="lazy" decoding="async"><img src="img/45-1600.webp" srcset="img/45-480.webp 480w, img/45-960.webp 960w, img/45-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Пирожные за стеклом витрины" width="4284" height="5712" loading="lazy" decoding="async"><img src="img/31-1600.webp" srcset="img/31-480.webp 480w, img/31-960.webp 960w, img/31-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Завтрак за круглым столом" width="4284" height="5712" loading="lazy" decoding="async"><img src="img/52-1600.webp" srcset="img/52-480.webp 480w, img/52-960.webp 960w, img/52-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Светильники в вечернем зале" width="2560" height="1920" loading="lazy" decoding="async"><img src="img/43-1600.webp" srcset="img/43-480.webp 480w, img/43-960.webp 960w, img/43-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Круассан у окна" width="4032" height="5376" loading="lazy" decoding="async"></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Что говорят гости</h2>
+      <a href="https://yandex.ru/maps/org/174639519831/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/174639519831?comments" title="Отзывы о «Bakery Stores» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как нас найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, ул. Чайковского, 3</p>
+        <ul class="hours"><li>Ежедневно с 08:30 до 21:00</li><li>Завтраки подают с 08:30 до 19:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.673525%2C%22lon%22%3A39.206892%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001102233189%2C70000001114498505%22%7D" title="Bakery Stores на карте" loading="lazy"></iframe>
+        <div class="map-links"><a href="https://2gis.ru/voronezh/firm/70000001102233189">В 2ГИС ↗</a><a href="#branches">Другие пекарни ↓</a></div>
+        <a class="visit-phone" href="tel:+79204569300">+7 (920) 456-93-00</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://2gis.ru/directions/points/%7C39.206892,51.673525;70000001102233189">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79204569300">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/0-1600.webp" srcset="img/0-480.webp 480w, img/0-960.webp 960w, img/0-1600.webp 1600w" sizes="(max-width:850px) 90vw, 42vw" width="5000" height="3750" alt="Фасад пекарни на Чайковского" loading="lazy">        <p>Вход справа под вывеской «на Чайковского».</p></div>
+        <div id="branches"><div class="visit-block"><p class="label visit-label">Другие точки</p><ul class="locations"><li><a class="link-u" href="https://2gis.ru/voronezh/firm/70000001114498505" rel="noopener">Воронеж, ул. Историка Костомарова, 32/4</a></li><li>Воронеж, жилой массив Олимпийский, 17</li><li>с. Ямное, ул. Ленина, 71</li><li>с. Новая Усмань, ул. Ленина, 297</li></ul></div><div class="visit-block"><p class="label visit-label">Полезно знать</p><ul class="features"><li>Хлеб на закваске</li><li>Кофе с собой</li><li>Летняя веранда</li><li>Можно с собакой</li><li>Wi-Fi</li></ul></div><div class="visit-block"><p class="label visit-label">Отзывы</p><a class="link-u reviews-link" href="https://yandex.ru/maps/org/174639519831/reviews/" rel="noopener">Читать на Яндекс Картах</a></div><div class="visit-block"><p class="label visit-label">Соцсети</p><ul class="socials"><li><a href="https://t.me/bakery_stores" rel="noopener">Telegram</a></li></ul></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото с <a href="https://yandex.ru/maps/org/bakery_stores/174639519831/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото пекарни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+for(const label of document.querySelectorAll('.ln-n,.visit-address')){
+ label.textContent=label.textContent.replace(/ (\d+) (г|шт\.)$/,' $1 $2').replace(/, 3$/,', 3');
+}
+const catalog=document.querySelector('.catalog'),select=catalog.querySelector('select');
+const links=[...catalog.querySelectorAll('.mk')],groups=[...catalog.querySelectorAll('.kg')];
+for(const a of links)select.add(new Option(a.textContent,a.hash));
+catalog.classList.add('enhanced');
+select.onchange=()=>location.hash=select.value;
+const scene=document.querySelector('.scene'),stage=scene.querySelector('.stage');
+const [title,choice,filled,seal]=['.title','.choice','.filled','.seal'].map(s=>stage.querySelector(s));
+const mobile=matchMedia('(max-width:760px)');
+let current=-1;
+function update(){
+ const distance=scene.offsetHeight-stage.offsetHeight;
+ const t=distance>5?Math.min(1,Math.max(0,-scene.getBoundingClientRect().top/distance)):0;
+ const mix=Math.min(1,Math.max(0,(t-.25)*2));
+ title.style.opacity=Number(mix<.5);
+ choice.style.opacity=Number(mix>=.5);
+ filled.style.transform='translateY('+((1-mix)*101)+'%)';
+ title.inert=mix>=.5;
+ choice.inert=!title.inert;
+ seal.style.transform='translate(-50%,-50%) translate('+(mobile.matches?(-.66*t*stage.clientWidth)+'px,0':'0,'+(.6*t*stage.clientHeight)+'px')+') rotate('+(-14+t*374)+'deg)';
+ const i=Math.max(0,groups.findLastIndex(g=>g.getBoundingClientRect().top<=100));
+ if(i!==current){
+  links[current]?.classList.remove('current');
+  links[i].classList.add('current');
+  select.selectedIndex=current=i;
+ }
+}
+addEventListener('scroll',update,{passive:true});
+addEventListener('resize',update);
+update();
+</script></body></html>

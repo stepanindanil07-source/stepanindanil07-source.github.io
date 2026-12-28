@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Антре — кафе-пекарня на Союзной в Туле</title>
+<meta name="description" content="Антре — кафе-пекарня на Союзной в Туле. Круассаны, завтраки и кофе на Союзной, 1">
+<meta name="theme-color" content="#faf3e6">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2070%20106%22%20stroke%3D%22%238e2938%22%20fill%3D%22none%22%20stroke-width%3D%223.5%22%20aria-hidden%3D%22true%22%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2253%22%20rx%3D%2232.5%22%20ry%3D%2251%22/%3E%3Cpath%20d%3D%22M35%2029Q22%2044%2035%2058Q48%2044%2035%2029ZM17%2052Q14%2071%2032%2077Q35%2059%2017%2052ZM53%2052Q56%2071%2038%2077Q35%2059%2053%2052Z%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#193f33;--paper:#fbf4e7;--red:#8e2938;--line:#c8bfa9;--edge:clamp(20px,5vw,88px);--gap:clamp(16px,2.4vw,36px);--space:clamp(56px,7vw,112px);--serif:Lora,Georgia,serif;--sans:Onest,Arial,sans-serif;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ul,figure{margin:0}
+body{background:var(--paper);color:var(--ink);font:clamp(16px,1.22vw,20px)/1.5 var(--sans)}
+ul{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+img,svg{display:block;width:100%;height:auto}
+h1,h2,h3{font:400 clamp(40px,5.1vw,84px)/1.08 var(--serif);letter-spacing:-.045em}
+h2{margin-bottom:var(--gap)}
+button{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:min(calc(100% - var(--edge)*2),1392px);margin:auto}
+.skip-link{position:absolute;top:-120px;background:white;padding:12px;z-index:5}.skip-link:focus{top:0}
+header{border-bottom:1px solid var(--line)}
+.bar,nav,.actions,.foot{display:flex;align-items:center;gap:var(--gap);justify-content:space-between}
+.bar{min-height:72px;font-size:16px;font-weight:500}
+.bar>a,.bar nav{flex:1;white-space:nowrap}
+.bar .tel{justify-content:end}
+.bar a,.actions a,.foot a,.visit a,.reviews a,.all{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+nav a,.bar a,.actions a,.btn,.visit-phone{text-decoration:none}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:max(612px,calc(100svh - 109px))}
+.cover{position:relative;overflow:hidden}
+.cover img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 88%}
+.copy{text-align:center;align-self:center;padding:clamp(36px,4vw,80px) 6%}
+.copy .grain{width:clamp(48px,5.2vw,92px);margin:0 auto 16px}
+.word{width:40vw;max-width:680px;margin:auto}
+.copy h1{font:450 clamp(18px,1.8vw,32px)/1.35 var(--sans);letter-spacing:-.025em;margin:24px 0 36px}
+.actions{justify-content:center;gap:clamp(16px,2vw,32px);font-size:clamp(16px,1.22vw,20px);font-weight:550}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:1px solid;border-radius:32px;min-height:52px;padding:12px 24px;transition:transform .18s var(--ease)}
+.primary{color:var(--paper);background:var(--red);border-color:var(--red)}
+.arrow{display:inline-block;transition:transform .2s var(--ease)}
+.primary:focus-visible{outline-color:var(--ink)}
+.btn:active,button:active{transform:scale(.97)}
+#flavours,.reviews,.closing{color:var(--paper);background:var(--ink)}
+.stage{padding:var(--space) 0}
+.picker{display:none}
+.chapter-num{display:none}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.chapter h3{margin-top:16px;font:400 clamp(20px,2vw,36px)/1.25 var(--serif);letter-spacing:-.025em}
+.all{margin-top:24px}
+@media(min-height:620px) and (prefers-reduced-motion:no-preference){
+ .live{height:275svh}
+ .live .stage{position:sticky;top:0;height:100svh;padding-block:32px;display:grid;align-content:center;grid-template-columns:1fr 1fr;align-items:center;gap:0 6vw}
+ .live h2{align-self:end;font-size:min(5.2vw,10svh)}
+ .live .chapters{grid-area:1/1/4/2;display:grid;grid-template:1fr/1fr;gap:0;width:min(100%,68svh);justify-self:center}
+ .live .chapter{grid-area:1/1;overflow:hidden}.live .chapters{overflow:hidden}
+ .live .chapter h3{display:none}
+ .live .picker{display:block}
+ .picker button{width:100%;display:flex;align-items:center;gap:20px;min-height:52px;padding:1.75svh 4px;border-top:1px solid #faf3e64d;text-align:left;font:400 min(3vw,5.6svh)/1.15 var(--serif);letter-spacing:-.035em}
+ .picker button:last-child{border-bottom:1px solid #faf3e64d}
+ .picker .grain{width:.68em;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .24s var(--ease)}
+ .picker [aria-pressed=true]{color:#ffcf9c}
+ .picker [aria-pressed=true] .grain{opacity:1;transform:none}
+ .live .all{align-self:start;justify-self:start}
+}
+.menu,.room,.reviews,.visit{padding-block:var(--space)}
+.pair,.review-grid,.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:start}
+.menu-index{position:sticky;top:24px}
+.menu-index h2{margin-bottom:4px}
+.note a{display:inline-flex;align-items:center;min-height:44px}
+.categories{display:grid;grid-template-columns:repeat(2,1fr);gap:0 6%;margin:16px 0 24px}
+.mk{display:flex;align-items:center;min-height:46px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+.mk.is-on{color:var(--red);border-color:currentColor;box-shadow:0 1px currentColor}
+.mk.is-on:after{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;margin-left:auto}
+.menu-picture img{height:clamp(128px,calc(100svh - 510px),28vw);object-fit:cover;object-position:50% 68%}
+.kg{scroll-margin-top:32px}
+.kg+.kg{margin-top:clamp(40px,5vw,76px)}
+.kg h3{font-size:clamp(32px,3.2vw,52px);color:var(--red);padding-bottom:18px;border-bottom:2px solid currentColor}
+.bare{counter-reset:dish}
+.bare li{display:flex;gap:18px;align-items:baseline;padding:14px 0;line-height:1.4;border-bottom:1px solid var(--line);font-size:clamp(17px,1.42vw,23px)}
+.bare li:before{counter-increment:dish;content:counter(dish,decimal-leading-zero);font:500 14px var(--sans);font-variant-numeric:tabular-nums;color:var(--red)}
+@media(max-height:650px){.menu-index{position:static}}
+.room{background:#efe4d2}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1vw,16px)}
+.gallery a,.entrance a{display:block;overflow:hidden}
+.gallery a:first-child,.gallery>img:first-child{grid-column:span 2;grid-row:span 2}
+.gallery a{aspect-ratio:4/5;min-width:0;min-height:0}
+.gallery a:first-child{aspect-ratio:auto}
+.gallery img{height:100%;object-fit:cover;transition:transform .35s var(--ease)}
+.review-grid{align-items:center}
+.reviews-frame{border:0;display:block;width:100%;height:480px;background:white}
+.visit-address,.visit-phone{font:500 clamp(22px,2.2vw,36px)/1.25 var(--sans);letter-spacing:-.03em}
+.hours{margin:12px 0 24px}
+.map-links{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.map-frame{display:block;border:0;width:100%;height:350px}
+.visit .visit-phone{display:flex;width:fit-content;margin:16px 0}
+.visit .actions{justify-content:flex-start;gap:12px}
+.entrance a{aspect-ratio:1.65}
+.entrance img{filter:contrast(1.13) saturate(1.15)}
+.entrance a img{width:128%;margin:-15% 0 0 -26%}
+.entrance p{margin:8px 0 24px}
+.visit-block:has(.reviews-link){display:none}.visit-label{font-size:16px;color:var(--red);font-weight:550}
+.visit-block{border-top:1px solid var(--line);padding:16px 0 8px}
+.socials{display:flex;flex-wrap:wrap;gap:0 20px}
+.closing{padding:24px 0;font-size:16px}
+dialog{background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#0b140ee6}
+dialog img{width:auto;max-height:76svh;max-width:94vw;object-fit:contain;margin:auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-size:16px}
+dialog button{border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:24px}
+body:has(dialog[open]){overflow:hidden}
+@media(hover:hover) and (pointer:fine){
+ .bar a:hover,.visit a:not(.primary):hover,.mk:hover,.copy a:not(.primary):hover{color:var(--red);text-decoration:underline}
+ .picker button:hover,.reviews a:hover,.all:hover,.foot a:hover{color:#ffcf9c}
+ .primary:hover{background:#70202d}
+ a:hover .arrow{transform:translateY(2px)}
+ .gallery a:hover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .copy{animation:appear .5s var(--ease) both}
+ .cover img{animation:enter .72s var(--ease) both}
+ .sheet:target,.kg:target{animation:turn .15s ease-out}
+ @keyframes turn{from{opacity:.55}}
+ @keyframes appear{from{opacity:0;transform:translateY(10px)}}
+ @keyframes enter{from{transform:scale(1.035)}}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}a:active,button:active,.gallery a:hover img{transform:none}}
+@media(max-width:1000px){
+ .bar{font-size:15px}.btn{padding:12px 18px}
+}
+@media(max-width:800px){
+ .bar>a{display:none}.bar{min-height:56px}.bar nav{gap:4px}
+ .hero,.pair,.review-grid,.visit-grid{grid-template-columns:1fr}
+ .hero{height:max(434px,calc(100svh - 112px));min-height:0;grid-template-rows:auto 1fr}.copy{padding:24px 16px}.copy .grain{width:36px;margin-bottom:8px}.word{width:min(82%,344px)}
+ .copy h1{margin:16px 0 24px}.cover img{object-position:50% 97%}
+ .chapters,.gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery a:first-child{grid-row:span 1;aspect-ratio:1.18}
+ .menu .pair{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .menu-index{display:contents}
+ .menu{padding-top:0}
+ .menu-picture{order:-1;margin:0 calc(-1 * var(--edge)) 28px}.menu-picture img{height:48vw}
+ .categories{position:sticky;top:0;z-index:2;display:flex;gap:22px;overflow-x:auto;background:var(--paper);margin:8px calc(-1 * var(--edge)) 28px;padding:4px var(--edge) 6px;scrollbar-width:none}
+ .mk{white-space:nowrap;min-height:44px}.mk.is-on:after{display:none}
+ .kg{scroll-margin-top:76px}
+ .bare li{padding:12px 0;gap:14px}
+ .reviews h2{margin-bottom:8px}.map-frame{height:320px}.foot{flex-wrap:wrap;gap:4px}
+}
+@media(max-width:800px) and (min-height:620px) and (prefers-reduced-motion:no-preference){
+ .live .stage{grid-template-columns:1fr;justify-items:center;gap:2svh;padding-block:0}
+ .live h2{font-size:min(10vw,6svh);margin:0}
+ .live .chapters{grid-area:2/1;width:min(100%,40svh)}
+ .live .picker{display:grid;grid-template-columns:1fr 1fr;width:min(100%,480px);gap:0 12px}
+ .picker .grain{width:16px}.picker button{padding:0;gap:6px;min-height:48px;font-size:clamp(16px,4.4vw,22px)}
+ .picker button:nth-last-child(2){border-bottom:1px solid #faf3e64d}
+ .live .all{margin:0;justify-self:center}
+}
+@media(min-width:520px) and (max-width:800px){.hero{height:max(560px,calc(100svh - 93px))}}
+@media(max-width:800px) and (max-height:720px){.copy{padding:12px 16px}.copy .grain{width:28px}.copy h1{margin:12px 0 16px}.word{width:min(72%,250px)}}
+@media(max-width:360px){
+ .copy{padding:16px 12px}.copy .grain{width:28px}.copy h1{margin:12px 0 16px}.bar{font-size:14px}.copy h1{font-size:17px}.actions{gap:12px;font-size:15px}
+ .btn{padding:10px 14px}.picker button{font-size:15px;gap:4px}
+ .chapter h3{font-size:18px}.socials{gap:0 12px}
+}
+</style><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/antre/"><meta property="og:title" content="Антре — Тула"><meta property="og:description" content="Антре — кафе-пекарня на Союзной в Туле. Круассаны, завтраки и кофе на Союзной, 1."><meta property="og:image" content="https://stepanindanil07-source.github.io/antre/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="nav"><div class="wrap bar">
+<a href="#visit">Тула · Антре</a>
+<nav aria-label="Разделы"><a href="#flavours">Круассаны</a><a href="#menu">Меню</a><a href="#room">В кафе</a><a href="#visit">Как найти</a></nav>
+<a class="tel" href="tel:+79509244557">+7 (950) 924-45-57</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="copy">
+<svg class="grain" viewBox="0 0 70 106" stroke="currentColor" fill="none" stroke-width="3.5" aria-hidden="true"><ellipse cx="35" cy="53" rx="32.5" ry="51"/><path d="M35 29Q22 44 35 58Q48 44 35 29ZM17 52Q14 71 32 77Q35 59 17 52ZM53 52Q56 71 38 77Q35 59 53 52Z"/></svg>
+<svg class="word" viewBox="0 0 1216 358" fill="currentColor" aria-hidden="true">
+<defs><path id="letter" fill-rule="evenodd" d="M44 287C51 322 82 347 121 347C155 347 181 327 191 285L216 307C194 340 162 356 120 356C54 356 0 316 0 254C0 192 53 153 117 153C158 153 196 173 211 214C143 250 51 252 44 287ZM40 275C62 246 125 245 173 223C163 188 144 161 108 161C57 161 28 213 40 275Z"/></defs>
+<use href="#letter"/><path d="M246 352V157H280V198C296 172 327 153 357 153Q411 153 411 223V352H377V219Q377 167 346 167C324 167 290 191 280 214V352Z M488 164H454V156Q519 151 494 90H522V156H575V164H522V309Q522 357 580 332L586 339C540 366 488 361 488 310Z M633 352V157H667V185Q700 152 766 160L756 195Q695 165 667 199V352Z M895 90L922 1H979L905 90Z"/>
+<use href="#letter" x="774"/><use href="#letter" x="998"/></svg>
+<h1>Антре · кафе-пекарня в Туле</h1>
+<div class="actions"><a class="btn primary" href="#menu">Смотреть меню <span class="arrow" aria-hidden="true">↓</span></a><a href="#visit">Союзная, 1 <span aria-hidden="true">↓</span></a></div>
+</div>
+<div class="cover"><img fetchpriority="high" src="img/y387-1600.webp" srcset="img/y387-480.webp 480w, img/y387-960.webp 960w, img/y387-1600.webp 1600w" sizes="(max-width:800px) 100vw, max(50vw,75vh)" width="2904" height="3872" alt="Кофе и миндальный круассан у стены с красными цветами"></div>
+</section>
+<section id="flavours" class="sheet">
+<div class="wrap stage">
+<h2>Круассаны</h2>
+<div class="chapters"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/vk5-960.webp" srcset="img/vk5-480.webp 480w, img/vk5-960.webp 960w" sizes="100vw" alt="Сливочный круассан между маслом и тестом" width="960" height="1200" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Сливочный</h3></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/vk7-1122.webp" srcset="img/vk7-480.webp 480w, img/vk7-960.webp 960w, img/vk7-1122.webp 1122w" sizes="100vw" alt="Полосатый круассан на фоне малины" width="1122" height="1402" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Малиновый</h3></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/vk8-1086.webp" srcset="img/vk8-480.webp 480w, img/vk8-960.webp 960w, img/vk8-1086.webp 1086w" sizes="100vw" alt="Тёмный круассан и шоколадные капли" width="1086" height="1357" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Шоколадный</h3></article><article class="chapter" data-chapter="3"><div class="chapter-photo"><img src="img/vk9-1122.webp" srcset="img/vk9-480.webp 480w, img/vk9-960.webp 960w, img/vk9-1122.webp 1122w" sizes="100vw" alt="Круассан в фисташковой крошке" width="1122" height="1402" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>Фисташковый</h3></article></div>
+<div class="picker" role="group" aria-label="Выберите вкус"></div>
+<a class="all" href="#menu">Всё меню <span class="arrow" aria-hidden="true">↓</span></a>
+</div></section>
+<section id="menu" class="menu sheet"><div class="wrap pair">
+<div class="menu-index">
+<h2>Меню</h2><p class="note"><a href="tel:+79509244557">Уточнить цены по телефону ↗</a></p>
+<ul class="categories" aria-label="Разделы меню"><li><a class="mk is-on" href="#m-1" data-to="0" style="--c:#c89665"><span>Выпечка</span></a></li><li><a class="mk" href="#m-2" data-to="1" style="--c:#c89665"><span>Завтраки</span></a></li><li><a class="mk" href="#m-3" data-to="2" style="--c:#c89665"><span>Сэндвичи</span></a></li><li><a class="mk" href="#m-4" data-to="3" style="--c:#c89665"><span>Салаты</span></a></li><li><a class="mk" href="#m-5" data-to="4" style="--c:#c89665"><span>Супы</span></a></li><li><a class="mk" href="#m-6" data-to="5" style="--c:#c89665"><span>Горячие блюда</span></a></li><li><a class="mk" href="#m-7" data-to="6" style="--c:#c89665"><span>Пицца</span></a></li><li><a class="mk" href="#m-8" data-to="7" style="--c:#c89665"><span>Макарон</span></a></li><li><a class="mk" href="#m-9" data-to="8" style="--c:#c89665"><span>Пирожные</span></a></li><li><a class="mk" href="#m-10" data-to="9" style="--c:#c89665"><span>Трюфели</span></a></li><li><a class="mk" href="#m-11" data-to="10" style="--c:#c89665"><span>Эклеры</span></a></li><li><a class="mk" href="#m-12" data-to="11" style="--c:#d9623a"><span>Кофе и чай</span></a></li></ul>
+<figure class="menu-picture"><img src="img/y310-1600.webp" srcset="img/y310-480.webp 480w, img/y310-960.webp 960w, img/y310-1600.webp 1600w" sizes="(max-width:800px) 100vw, 46vw" width="3333" height="5000" alt="Витрина с выпечкой под рядом латунных светильников" loading="lazy"></figure>
+</div>
+<div class="dishes"><section class="kg" id="m-1" data-k="0"><h3>Выпечка</h3><ul class="bare"><li>Киш с ветчиной и сыром</li><li>Киш с грушей и горгонзолой</li><li>Киш с курицей и грибами</li><li>Киш с лососем и шпинатом</li><li>Круассан «Красный бархат»</li><li>Круассан «Три сыра»</li><li>Круассан карамельный</li><li>Круассан малиновый</li><li>Круассан миндальный</li><li>Круассан с фундуком и вареной сгущёнкой</li><li>Круассан сливочный</li><li>Круассан фисташковый</li><li>Круассан шоколадный</li><li>Оранэ с абрикосом</li><li>Улитка с изюмом</li><li>Улитка с яблоком и корицей</li></ul></section><section class="kg" id="m-2" data-k="1"><h3>Завтраки</h3><ul class="bare"><li>Блины с лососем и муссом из копченого сыра</li><li>Брускетта с ростбифом</li><li>Брускетта со слабосоленым лососем</li><li>Каша пшенная на сливках</li><li>Оладьи из цукини с лососем</li><li>Сырники из фермерского творога</li><li>Сырники с кокосовым кремом и маракуйей</li><li>Тост с авокадо и яйцом пашот</li><li>Французский омлет с сыром</li><li>Французский омлет с сыром и ветчиной</li><li>Яйца Бенедикт на бриоши</li><li>Яйца скрембл со слабосоленым лососем</li></ul></section><section class="kg" id="m-3" data-k="2"><h3>Сэндвичи</h3><ul class="bare"><li>Круассан с лососем и сыром филадельфия</li><li>Сэндвич на круассане с ветчиной и сыром</li><li>Сэндвич на круассане с курицей и соусом блю чиз</li></ul></section><section class="kg" id="m-4" data-k="3"><h3>Салаты</h3><ul class="bare"><li>Салат «Нисуаз»</li><li>Салат с креветками, грейпфрутом и авокадо</li><li>Салат с печеной свеклой</li><li>Салат с ростбифом</li></ul></section><section class="kg" id="m-5" data-k="4"><h3>Супы</h3><ul class="bare"><li>Грибной крем-суп</li><li>Том ям</li><li>Куриный суп</li><li>Тыквенный крем-суп с креветками</li></ul></section><section class="kg" id="m-6" data-k="5"><h3>Горячие блюда</h3><ul class="bare"><li>Бефстроганов из говяжьей вырезки с картофельным пюре</li><li>Лосось, запеченный под сливочно-икорным соусом</li><li>Паста болоньезе</li><li>Паста карбонара</li><li>Паста с баклажанами и моцареллой</li><li>Паста с лососем под сливочно-икорным соусом</li></ul></section><section class="kg" id="m-7" data-k="6"><h3>Пицца</h3><ul class="bare"><li>Пицца «Ветчина-грибы»</li><li>Пицца «Капричоза»</li><li>Пицца «Маргарита»</li><li>Пицца «Пепперони»</li><li>Пицца «Шесть сыров»</li><li>Пицца с грушей и горгонзолой</li><li>Пицца с пармой и страчателлой</li></ul></section><section class="kg" id="m-8" data-k="7"><h3>Макарон</h3><ul class="bare"><li>Макарон с ванилью</li><li>Макарон с дорблю</li><li>Макарон с клубникой и йогуртом</li><li>Макарон с лимоном</li><li>Макарон с малиной</li><li>Макарон с маракуйей</li><li>Макарон с соленой карамелью</li><li>Макарон с фисташкой</li><li>Макарон с черной смородиной</li></ul></section><section class="kg" id="m-9" data-k="8"><h3>Пирожные</h3><ul class="bare"><li>Пирожное «Исфахан»</li><li>Пирожное «Пекан»</li><li>Тарталетка с голубикой</li></ul></section><section class="kg" id="m-10" data-k="9"><h3>Трюфели</h3><ul class="bare"><li>Трюфель «Голубой сыр»</li><li>Трюфель «Кайенский перец»</li><li>Трюфель «Карамельный»</li><li>Трюфель «Кокос»</li><li>Трюфель «Малина»</li><li>Трюфель «Матча»</li><li>Трюфель «Фисташковый»</li><li>Трюфель темный шоколад</li></ul></section><section class="kg" id="m-11" data-k="10"><h3>Эклеры</h3><ul class="bare"><li>Эклер с белым шоколадом</li><li>Эклер с ванилью</li><li>Эклер с кокосом</li><li>Эклер с лесным орехом</li><li>Эклер с малиной</li><li>Эклер с маракуйей</li><li>Эклер с темным шоколадом</li></ul></section><section class="kg" id="m-12" data-k="11"><h3>Кофе и чай</h3><ul class="bare"><li>Эспрессо</li><li>Американо</li><li>Капучино</li><li>Флэт уайт</li><li>Раф</li><li>Латте</li><li>Айс-латте</li><li>Какао</li><li>Горячий шоколад</li><li>Чёрный чай с чабрецом</li><li>Зелёный чай</li><li>Молочный улун</li><li>Гречишный чай</li><li>Масала</li></ul></section></div>
+</div></section>
+<section id="room" class="room sheet"><div class="wrap"><h2>В кафе</h2><div class="gallery"><img src="img/y89-1600.webp" srcset="img/y89-480.webp 480w, img/y89-960.webp 960w, img/y89-1600.webp 1600w" sizes="(min-width: 900px) 760px, 100vw" alt="Общий зал с мятной стойкой, кирпичными стенами и клетчатым полом" width="3024" height="4032" loading="lazy" decoding="async"><img src="img/y483-1600.webp" srcset="img/y483-480.webp 480w, img/y483-960.webp 960w, img/y483-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Столики у стены с цветочной росписью" width="4284" height="5712" loading="lazy" decoding="async"><img src="img/y92-1600.webp" srcset="img/y92-480.webp 480w, img/y92-960.webp 960w, img/y92-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Деревянный стол под люстрой у входа" width="3072" height="4080" loading="lazy" decoding="async"><img src="img/y265-1600.webp" srcset="img/y265-480.webp 480w, img/y265-960.webp 960w, img/y265-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Цветные макарон и эклеры под стеклом" width="3024" height="3024" loading="lazy" decoding="async"><img src="img/y246-1600.webp" srcset="img/y246-480.webp 480w, img/y246-960.webp 960w, img/y246-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Букет в вазе на фоне зелёного проёма" width="2268" height="4032" loading="lazy" decoding="async"><img src="img/y10-961.webp" srcset="img/y10-480.webp 480w, img/y10-960.webp 960w, img/y10-961.webp 961w" sizes="(min-width: 900px) 380px, 50vw" alt="Завтрак за общим столом с горячим чаем" width="961" height="1280" loading="lazy" decoding="async"><img src="img/y285-1600.webp" srcset="img/y285-480.webp 480w, img/y285-960.webp 960w, img/y285-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Ряды разноцветных круассанов на витрине" width="3024" height="3024" loading="lazy" decoding="async"><img src="img/y434-1600.webp" srcset="img/y434-480.webp 480w, img/y434-960.webp 960w, img/y434-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Чашка на столике у окна с видом на Союзную" width="3024" height="4032" loading="lazy" decoding="async"><img src="img/y326-1600.webp" srcset="img/y326-480.webp 480w, img/y326-960.webp 960w, img/y326-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Круассан и десерты у окна" width="3024" height="4032" loading="lazy" decoding="async"></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы гостей</h2>
+      <a href="https://yandex.ru/maps/org/54142088899/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/54142088899?comments" title="Отзывы о «Антре» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Тула, ул. Союзная, 1</p>
+        <ul class="hours"><li>Пн–пт 08:30–22:00</li><li>Сб–вс 09:00–22:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A54.195695%2C%22lon%22%3A37.615867%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22tula%22%7D%2C%22org%22%3A%2270000001055150175%2C70000001055150175%22%7D" title="Антре на карте" loading="lazy"></iframe>
+        <div class="map-links"><a href="https://2gis.ru/tula/firm/70000001055150175">В 2ГИС ↗</a></div>
+        <a class="visit-phone" href="tel:+79509244557">+7 (950) 924-45-57</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://2gis.ru/directions/points/%7C37.615867,54.195695;70000001055150175">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79509244557">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/y519-1333.webp" srcset="img/y519-480.webp 480w, img/y519-960.webp 960w, img/y519-1333.webp 1333w" sizes="(max-width:850px) 90vw, 42vw" width="1333" height="1000" alt="Вид с улицы на фасад Entrée и стеклянную дверь между двумя витринами" loading="lazy">        <p>Вход между витринами, под надписью «Кафе».</p></div>
+        <div id="branches"><div class="visit-block"><p class="label visit-label">Другие точки</p><ul class="locations"><li><a class="link-u" href="https://2gis.ru/search/%D0%A2%D1%83%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2017" rel="noopener">проспект Ленина, 17</a></li></ul></div><div class="visit-block"><p class="label visit-label">Отзывы</p><a class="link-u reviews-link" href="https://yandex.ru/maps/org/54142088899/reviews/" rel="noopener">Читать на Яндекс Картах</a></div><div class="visit-block"><p class="label visit-label">Соцсети</p><ul class="socials"><li><a href="https://vk.ru/entreetula" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/+79612632113" rel="noopener">Telegram</a></li><li><a href="https://wa.me/79509244557" rel="noopener">WhatsApp</a></li></ul></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото с <a href="https://yandex.ru/maps/org/antre/54142088899/">Яндекс Карт</a> и из <a href="https://vk.ru/entreetula">ВКонтакте</a></p><a href="#menu">К меню ↑</a>
+</div></footer>
+<dialog aria-label="Фото пекарни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+const categories=document.querySelector('.categories');
+const links=[...categories.querySelectorAll('.mk')];
+const groups=[...document.querySelectorAll('.kg')];
+let current=-1;
+function markCategory(){
+ const index=Math.max(0,groups.findLastIndex(group=>group.getBoundingClientRect().top<=100));
+ if(index===current)return;
+ current=index;
+ for(const [i,link] of links.entries()){
+   link.classList.toggle('is-on',i===index);
+   if(i===index)link.setAttribute('aria-current','location');
+   else link.removeAttribute('aria-current');
+ }
+ const link=links[index];
+ if(categories.scrollWidth>categories.clientWidth)
+   categories.scrollLeft=link.offsetLeft-(categories.clientWidth-link.offsetWidth)/2;
+}
+addEventListener('scroll',markCategory,{passive:true});
+addEventListener('resize',markCategory);
+markCategory();
+// Оба слоя двигаются навстречу. Граница проходит по снимку, сам круассан остаётся на месте.
+const scene=document.querySelector('#flavours'),picker=scene.querySelector('.picker');
+const shots=[...scene.querySelectorAll('.chapter')];
+const motion=matchMedia('(min-height:620px) and (prefers-reduced-motion:no-preference)');
+let start,step,frame,selected=-1;
+const buttons=shots.map((shot,i)=>{
+ const b=document.createElement('button');
+ b.append(document.querySelector('.copy .grain').cloneNode(true),shot.querySelector('h3').textContent);
+ b.onclick=()=>window.scrollTo(0,start+i*step);
+ picker.append(b);
+ return b;
+});
+const layers=shots.map(s=>s.querySelector('.chapter-photo'));
+function draw(){
+ frame=0;
+ const t=Math.max(0,Math.min(shots.length-1,(scrollY-start)/step));
+ const current=Math.round(t);
+ if(current!==selected){
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
+   selected=current;
+ }
+ for(let i=1;i<shots.length;i++){
+   const shift=Math.min(1,Math.max(0,(i-t-.26)/.48))*100;
+   shots[i].style.transform='translateX('+shift+'%)';
+   layers[i].style.transform='translateX('+(-shift)+'%)';
+ }
+}
+function onScroll(){if(!frame)frame=requestAnimationFrame(draw)}
+function measure(){
+ cancelAnimationFrame(frame);frame=0;
+ const active=motion.matches;
+ scene.classList.toggle('live',active);
+ removeEventListener('scroll',onScroll);
+ if(!active){
+   for(const el of [...shots,...layers])el.style.transform='';
+   return;
+ }
+ start=scene.offsetTop;
+ step=(scene.offsetHeight-scene.firstElementChild.offsetHeight)/(shots.length-1);
+ draw();
+ addEventListener('scroll',onScroll,{passive:true});
+}
+measure();
+new ResizeObserver(measure).observe(document.querySelector('.hero'));
+motion.addEventListener('change',measure);
+addEventListener('resize',measure);
+</script>
+</body></html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BreyBeri — Липецк</title>
+<meta name="description" content="Барбершоп в Липецке. Мужские и детские стрижки, бритьё и уход за бородой на бульваре Шубина">
+<meta name="theme-color" content="#192515">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:"Onest";src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+:root{--forest:#192515;--olive:#2d3e1f;--gold:#ffdfa2;--paper:#f6f1e4;--ink:#1d211a;--pad:clamp(20px,5vw,100px);--gap:clamp(12px,1.5vw,32px);--space:clamp(56px,7vw,132px);--title:Oswald,"Arial Narrow",sans-serif;--copy:Onest,Arial,sans-serif;--ease:cubic-bezier(.23,1,.32,1)}
+body,h1,h2,h3,p,ul{margin:0}
+body{background:var(--forest);color:var(--paper);font:450 clamp(16px,1.2vw,21px)/1.5 var(--copy);font-variant-numeric:tabular-nums}
+a,button{color:inherit;text-underline-offset:5px;transition:opacity .16s,transform .16s var(--ease)}
+a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+button{cursor:pointer;background:none;border:0;padding:0;font:inherit}
+:focus-visible{outline:3px solid #e57638;outline-offset:3px}
+a:active,button:active{transform:scale(.97)}
+.skip-link{position:fixed;top:8px;left:8px;z-index:3;padding:8px 16px;background:var(--paper);color:var(--ink)}.skip-link:not(:focus){clip-path:inset(100%)}
+ul{list-style:none;padding:0}img{display:block;width:100%;height:auto;object-fit:cover}
+h2{font:700 clamp(46px,6.1vw,116px)/1.12 var(--title);text-transform:uppercase;letter-spacing:-.025em;text-wrap:balance}
+.wrap{width:min(calc(100% - var(--pad)*2),1584px);margin-inline:auto}
+.btn{justify-content:center;gap:24px;padding:14px 24px;min-height:52px;color:var(--forest);background:var(--gold);font-weight:650;border-radius:4px}
+.btn svg{width:18px;height:18px}
+header,nav,.line,.actions,footer,.socials{display:flex;align-items:center;justify-content:space-between;gap:var(--gap)}
+header{height:80px;font-weight:550}
+nav{gap:3vw}header>a:first-child,.orn{color:var(--gold)}
+header svg{width:54px;height:24px;margin-right:16px}
+.hero{background:var(--forest)}
+.scene{display:grid;grid-template-columns:30% 40% 30%;position:relative;isolation:isolate;min-height:clamp(540px,calc(100svh - 116px),58vw)}
+.face{position:relative;overflow:hidden;background:#272727;min-width:0}
+.face img{position:absolute;height:100%;object-position:57% 42%}
+.face:last-child img{object-position:36% 45%}
+.signbox{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:clamp(40px,6vh,96px) 2.8vw;position:relative;background:linear-gradient(130deg,#364928,var(--forest))}
+.signbox:before,.signbox:after{content:"";position:absolute;inset:12px;border:1px solid #ffdfa277;pointer-events:none}
+.signbox:after{inset:17px;border-color:#ffdfa230}
+h1{width:100%;color:var(--gold);line-height:0;animation:open .55s var(--ease)}
+.sign{width:100%;overflow:visible}
+.address{font-weight:500;line-height:1.45;font-size:clamp(18px,1.55vw,28px);margin:clamp(24px,4vh,56px) 0}
+.address small{display:block;font-size:.81em;margin-top:8px;color:#e3ddc9}
+.signbox .btn{font-size:clamp(16px,1.28vw,23px)}
+.signbox .jump{margin-top:12px;gap:12px;text-decoration:underline}
+.ticks{position:absolute;bottom:32px;display:none;gap:8px}
+.ticks i{display:block;width:48px;height:2px;background:#ffdfa244;overflow:hidden}
+.ticks b{display:block;background:var(--gold);height:100%;transform-origin:left}
+@keyframes open{from{opacity:0;transform:translateY(12px)}}
+@keyframes sheet{from{opacity:.15}}
+.sheet{animation:sheet .15s var(--ease)}
+@media(prefers-reduced-motion:no-preference) and (min-height:650px){
+ .moving .hero:after{content:"";display:block;height:72svh}
+ .moving .scene{position:sticky;top:0;min-height:clamp(520px,calc(100svh - 116px),58vw)}
+ .moving .ticks{display:flex}
+ .moving .face img+img{transform:translateY(100%)}
+}
+.face img+img{visibility:hidden}
+.moving .face img+img{visibility:visible}
+.works,.room,.visit,#prices,.reviews{padding-block:var(--space)}
+.line{margin-bottom:clamp(28px,3.8vw,72px);flex-wrap:wrap}
+.line a:not(.btn),.actions a:not(.btn),.socials a,footer a{text-decoration:underline}
+.works h2,.visit h2{color:var(--gold)}
+.examples{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.examples img{aspect-ratio:3/4}
+.extra{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);margin:0 auto var(--gap);max-width:760px}
+.extra:empty{display:none}
+.extra img{aspect-ratio:4/5}
+.examples a,.gallery a,.entrance{display:block;cursor:zoom-in;overflow:hidden}
+.examples img,.gallery img,.entrance img{transition:transform .42s var(--ease)}
+#prices,.room{background:var(--paper);color:var(--ink)}
+.price-layout,.contact,.reviews .wrap{display:grid;grid-template-columns: .85fr 1.15fr;gap:clamp(32px,6vw,112px)}
+.price-layout aside{align-self:start;position:sticky;top:36px}
+.price-layout aside img{aspect-ratio:1.07;object-position:43% center;margin:32px 0 16px}
+.price-layout aside p{font-size:16px}
+.choose{position:sticky;top:0;z-index:1;background:var(--paper);padding-block:8px;display:flex;align-items:stretch;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.choose[hidden]{display:none}
+.choose button{flex:1;min-width:96px;font-size:18px;font-weight:600;line-height:1.3;padding:12px 8px;border:1px solid #243b2955;border-radius:4px}
+.choose span{display:block;font-size:14px;font-weight:450;margin-top:4px}
+.choose button[aria-pressed=true],.price-book{background:var(--forest);color:var(--paper)}
+.menu-group{font:700 32px/1.2 var(--title);margin:24px 0 12px}
+.enhanced .menu-group{display:none}
+.services li{display:grid;grid-template-columns:1fr 72px 92px;align-items:baseline;border-bottom:1px solid #26382040;padding:14px 0;gap:12px}
+.service-desc{color:#525646;font-size:16px;grid-area:1/2}
+.service-price{text-align:right;font-weight:650;white-space:nowrap;grid-area:1/3}
+.price-book{margin-top:28px}
+.room{padding-top:0}
+.orn{height:32px;width:90px;color:var(--olive)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.gallery>*{aspect-ratio:4/5;min-width:0;min-height:0;position:relative}
+.gallery a,.gallery .g-cell>img{position:absolute;inset:0}
+.gallery img{height:100%}
+.gallery>:first-child,.gallery>:nth-child(5),.gallery>:last-child{grid-column:span 2;aspect-ratio:auto}
+.gallery>:nth-child(5){grid-column:2/4}
+.reviews{background:var(--olive);color:var(--gold)}
+.reviews-frame,.map-frame{display:block;width:100%;border:0;background:#fff}
+.reviews-frame{height:500px;max-width:760px}
+.visit h2{margin-bottom:40px}
+.contact{grid-template-columns:1.08fr .92fr}
+.contact>*{min-width:0}
+.addr,.tel{font:600 clamp(23px,2.4vw,44px)/1.24 var(--copy);letter-spacing:-.025em}
+.hours{margin-top:16px}
+.note{font-size:15px;color:#d4d7c8;margin-top:4px}
+.map-box{height:348px;overflow:hidden;margin:24px 0}
+.map-frame{height:100%;transform-origin:top left}
+.actions,.socials{flex-wrap:wrap;justify-content:flex-start;gap:8px 24px;margin-top:16px}
+.entrance img{height:auto}
+.visit aside p{margin-top:12px}
+footer{display:grid;grid-template-columns:1fr auto 1fr;padding:24px 0;border-top:1px solid #ffdfa256;color:var(--gold);font-size:14px}
+footer span:last-child{text-align:right}
+dialog{background:var(--forest);border:0;color:white;max-width:94vw;padding:0}
+dialog::backdrop{background:#0b100de8}
+dialog img{max-height:78svh;max-width:94vw;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;gap:16px;font-size:14px}
+dialog button{width:48px;height:48px;font-size:30px}
+@media(hover:hover) and (pointer:fine){
+ a:hover,button:hover{opacity:.78}
+ .examples a:hover,.gallery a:hover,.entrance:hover{opacity:1}
+ .examples a:hover img,.gallery a:hover img,.entrance:hover img{transform:scale(1.035)}
+}
+@media(min-width:1101px){
+ .price-layout,.reviews .wrap{grid-template-columns:calc(41.6667% - 14px) 1fr;gap:24px}
+ .price-layout aside{padding-right:clamp(20px,3vw,60px)}
+ .contact{grid-template-columns:1fr 1fr;gap:24px}
+}
+@media(max-width:1100px){
+ .price-layout{grid-template-columns:36% 1fr;gap:32px}
+ .choose button{min-width:86px;font-size:16px}
+ .scene{min-height:clamp(500px,calc(100svh - 116px),64vw)}
+ .signbox{padding-inline:3.2vw}.address{font-size:17px}
+ .ticks{bottom:24px}
+ header svg{margin-right:8px}
+}
+@media(max-width:850px){
+ header .city{display:none}.address{font-size:16px}
+ .price-layout,.reviews .wrap,.contact{grid-template-columns:1fr;gap:28px}
+ .price-layout aside{position:static;display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:center}
+ .price-layout aside img{margin:0;aspect-ratio:1.5;grid-area:1/2/3/3}
+ .price-layout h2{align-self:end}.price-layout aside p{align-self:start}
+}
+@media(max-width:740px){
+ header{height:60px}header>a{display:none}nav{width:100%;gap:8px;font-size:clamp(14px,3.9vw,16px)}
+ .scene{min-height:0;grid-template-columns:1fr 1fr;grid-template-rows:clamp(224px,38svh,78vw) auto}
+ .face:last-child{grid-area:1/2}.face img{object-position:48% 38%}
+ .signbox{grid-column:1/-1;padding:32px 24px 28px}
+ .signbox:before{inset:8px}.signbox:after{inset:12px}
+ h1{width:min(72vw,34svh,320px)}
+ .address{margin:16px 0;font-size:16px}.address small{font-size:14px;margin-top:4px}
+ .signbox .jump{display:none}.signbox .btn{padding:12px 24px;min-height:48px}
+ .moving .ticks{bottom:auto;top:-9px;gap:4px;z-index:1}
+ .ticks i{background:#161f16ba;height:3px}
+ .moving .scene{min-height:calc(100svh - 115px)}
+
+ .examples,.gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery>:first-child,.gallery>:nth-child(5),.gallery>:last-child{grid-column:span 2;aspect-ratio:3/2}
+ .gallery>:nth-child(4){grid-row:4}
+ .gallery>:nth-child(6){grid-row:4}
+ .gallery>:nth-child(8){grid-row:5}
+ .gallery>:nth-child(9){grid-row:6}
+ .line{gap:8px}.line h2{font-size:clamp(36px,9vw,52px)}
+ .price-layout aside{display:block}.price-layout aside img{margin:24px 0 16px}
+ .price-layout aside p{font-size:15px}
+ .services li{grid-template-columns:1fr auto;gap:4px 8px;padding:12px 0}
+ .service-price{grid-area:1/2}.service-desc{grid-area:2/1;font-size:14px}
+ .choose{margin-bottom:8px}.choose button{min-width:29%;padding:10px 4px}
+ .price-book{width:100%}
+ .contact{gap:40px}.visit h2{margin-bottom:24px}
+ .reviews-frame{height:440px}
+ .orn{width:56px}footer{display:flex;flex-direction:column;gap:4px;text-align:center}
+}
+@media(max-width:740px) and (max-height:700px){
+ .scene{grid-template-rows:clamp(178px,34svh,250px) auto}
+ .address{margin:12px 0}.signbox{padding-block:24px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;transform:none!important}.map-box .map-frame{transform:var(--scale,none)!important}}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/breyberi/"><meta property="og:title" content="BreyBeri — Липецк"><meta property="og:description" content="Барбершоп в Липецке. Мужские и детские стрижки, бритьё и уход за бородой на бульваре Шубина."><meta property="og:image" content="https://stepanindanil07-source.github.io/breyberi/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body id="top"><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#prices">Перейти к выбору мастера</a>
+<header class="nav wrap"><a href="#visit" aria-label="Адрес в Липецке"><svg viewBox="-80 -12 160 55" aria-hidden="true"><use href="#whiskers" fill="currentColor"/></svg><span class="city">Липецк</span></a>
+<nav aria-label="Разделы"><a href="#works">Работы</a><a href="#prices">Цены</a><a href="#room">Зал</a><a href="#reviews">Отзывы</a><a href="#visit">Как найти</a></nav>
+<a href="tel:+79802664289">+7 (980) 266-42-89</a></header>
+<main>
+<section class="hero" aria-label="Две стрижки с разных ракурсов">
+<div class="scene">
+<div class="face"><img src="img/waves-1086.webp" srcset="img/waves-480.webp 480w, img/waves-960.webp 960w, img/waves-1086.webp 1086w" sizes="(max-width:740px) 65vw, max(30vw,65vh)" alt="Кудри крупным планом, вид сбоку" fetchpriority="high"><img src="img/waves-front-1086.webp" srcset="img/waves-front-480.webp 480w, img/waves-front-960.webp 960w, img/waves-front-1086.webp 1086w" sizes="(max-width:740px) 65vw, max(30vw,65vh)" alt="Та же стрижка с кудрями спереди"></div>
+<div class="signbox">
+<h1 aria-label="BreyBeri — Барбершоп в Липецке">
+<svg viewBox="0 0 640 342" class="sign" aria-hidden="true" fill="currentColor">
+<defs>
+<path id="curl" d="M0 0C-19-20-36 11-56 17Q-67 20-67 6C-83 29-51 45-22 28L0 14Z"/>
+<g id="whiskers"><use href="#curl"/><use href="#curl" transform="scale(-1 1)"/></g>
+<path id="typearc" d="M108 336Q320 270 532 336"/>
+</defs>
+<g fill="none" stroke="currentColor" stroke-width="4">
+<path d="M8 321V80H236C207 46 236 4 263 22Q292-1 320 19Q348-1 377 22C404 4 433 46 404 80H632V321Q320 186 8 321Z"/>
+<path d="M32 333L93 311L75 325H115M608 333L547 311L565 325H525" stroke-width="6"/>
+</g>
+<use href="#whiskers" transform="translate(320 37)"/>
+<g font-family="Onest,Arial,sans-serif" font-weight="600" font-size="29"><text x="20" y="65">ESTD</text><text x="620" y="65" text-anchor="end">2022</text></g>
+<g fill-rule="evenodd">
+<path d="M26 96H82L96 110V169L86 182L96 193V261L84 275L26 295ZM44 114V175L78 169V114ZM44 193V270L78 259V187Z"/>
+<path d="M112 96H169L182 109V169L172 181L181 196V248L163 252V200L153 185L130 188V260L112 265ZM130 114V170L164 166V114Z"/>
+<path d="M199 96H260V114H217V162L252 160V178L217 180V223L260 218V236L199 245Z"/>
+<path d="M273 96H292V144L311 166L330 144V96H349V151L320 185V234H302V185L273 151Z"/>
+<path d="M365 96H421L433 108V157L425 167L435 180V231L424 243L365 236ZM383 114V157L415 159V114ZM383 175V220L417 224V178Z"/>
+<path d="M451 96H510V114H469V163L503 167V185L469 181V233L510 243V261L451 248Z"/>
+<path d="M526 96H581L594 109V176L584 187L594 204V289L576 282V208L565 191L544 188V271L526 266ZM544 114V170L576 175V114Z"/>
+<path d="M608 96H625V301L608 294Z"/>
+</g>
+<text font-family="Onest,Arial,sans-serif" font-weight="600" font-size="39" text-anchor="middle" letter-spacing="2"><textPath href="#typearc" startOffset="50%">БАРБЕРШОП</textPath></text>
+</svg>
+</h1>
+<p class="address">Липецк, бульвар Шубина, 2Б<small>Ежедневно 10:00–21:00</small></p>
+<a class="btn" href="https://n2519775.yclients.com">Записаться онлайн <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 17 17 3M4 3H17V16"/></svg></a>
+<a class="jump" href="#prices">Мастера и цены <span aria-hidden="true">↓</span></a>
+<div class="ticks" aria-hidden="true"><i><b></b></i><i><b></b></i></div>
+</div>
+<div class="face"><img src="img/beard-1122.webp" srcset="img/beard-480.webp 480w, img/beard-960.webp 960w, img/beard-1122.webp 1122w" sizes="(max-width:740px) 65vw, max(30vw,60vh)" alt="Стрижка с зачёсом назад и короткая борода в профиль" fetchpriority="high"><img src="img/beard-front-1122.webp" srcset="img/beard-front-480.webp 480w, img/beard-front-960.webp 960w, img/beard-front-1122.webp 1122w" sizes="(max-width:740px) 65vw, max(30vw,60vh)" alt="Стрижка и контур бороды спереди"></div>
+</div>
+</section>
+<section class="works wrap" id="works">
+<div class="line"><h2>Работы мастеров</h2><a href="#prices">Выбрать мастера ↓</a></div>
+<div class="extra"></div><div class="examples"><div class="sh-cell"><img src="img/part-1122.webp" srcset="img/part-480.webp 480w, img/part-960.webp 960w, img/part-1122.webp 1122w" sizes="(min-width: 900px) 28vw, 92vw" alt="Боковой пробор и волосы, зачёсанные назад" width="1122" height="1402" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/grey-1280.webp" srcset="img/grey-480.webp 480w, img/grey-960.webp 960w, img/grey-1280.webp 1280w" sizes="(min-width: 900px) 28vw, 92vw" alt="Светлая короткая стрижка и густая борода" width="1280" height="1920" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/texture-1086.webp" srcset="img/texture-480.webp 480w, img/texture-960.webp 960w, img/texture-1086.webp 1086w" sizes="(min-width: 900px) 28vw, 92vw" alt="Удлинённая стрижка с волнистой чёлкой" width="1086" height="1448" loading="lazy" decoding="async"></div><div class="sh-cell"><img src="img/fade-806.webp" srcset="img/fade-480.webp 480w, img/fade-806.webp 806w" sizes="(min-width: 900px) 28vw, 92vw" alt="Плавный переход на висках и короткая прямая чёлка" width="806" height="1075" loading="lazy" decoding="async"></div></div>
+</section>
+<section id="prices"><div class="wrap price-layout">
+<aside><h2>Мастера и цены</h2><img src="img/chair-1600.webp" srcset="img/chair-480.webp 480w, img/chair-960.webp 960w, img/chair-1600.webp 1600w" sizes="(max-width:850px) 100vw, 55vw" width="5000" height="3333" loading="lazy" alt="Мастер работает машинкой у виска перед зеркалом"><p>Уточните стоимость при записи.</p></aside>
+<div class="price-list">
+<div class="choose" role="group" aria-label="Показать цены мастера" hidden></div>
+<div class="menu-card"><h3 class="menu-group">Фаина</h3><ul class="services"><li><span class="service-name">Мужская стрижка</span> <span class="service-price">1 500 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Премиум-стрижка ножницами</span> <span class="service-price">2 000 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Детская стрижка (от 2 до 10 лет)</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка машинкой</span> <span class="service-price">800 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Укладка + окантовка</span> <span class="service-price">700 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Моделирование бороды</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка бороды и усов</span> <span class="service-price">1 000 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Традиционное бритьё</span> <span class="service-price">800 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Тонирование бороды</span> <span class="service-price">1 000 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Тонирование головы</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Пилинг кожи головы</span> <span class="service-price">500 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Премиум-уход за кожей головы от Rebel</span> <span class="service-price">1 000 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Коррекция воском</span> <span class="service-price">500 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Уход от Morgan’s</span> <span class="service-price">900 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Чёрная маска</span> <span class="service-price">900 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Патчи</span> <span class="service-price">200 ₽</span><p class="service-desc">5 мин</p></li></ul></div><div class="menu-card"><h3 class="menu-group">Надежда</h3><ul class="services"><li><span class="service-name">Мужская стрижка</span> <span class="service-price">1 500 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Детская стрижка (от 2 до 10 лет)</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка машинкой</span> <span class="service-price">800 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Укладка + окантовка</span> <span class="service-price">700 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Моделирование бороды</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка бороды и усов</span> <span class="service-price">1 000 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Традиционное бритьё</span> <span class="service-price">800 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Тонирование бороды</span> <span class="service-price">1 000 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Тонирование головы</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Пилинг кожи головы</span> <span class="service-price">500 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Премиум-уход за кожей головы от Rebel</span> <span class="service-price">1 000 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Коррекция воском</span> <span class="service-price">500 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Уход от Morgan’s</span> <span class="service-price">900 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Чёрная маска</span> <span class="service-price">900 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Патчи</span> <span class="service-price">200 ₽</span><p class="service-desc">5 мин</p></li></ul></div><div class="menu-card"><h3 class="menu-group">Юлия</h3><ul class="services"><li><span class="service-name">Мужская стрижка</span> <span class="service-price">1 800 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Премиум-стрижка ножницами</span> <span class="service-price">2 400 ₽</span><p class="service-desc">1 ч 30 мин</p></li><li><span class="service-name">Детская стрижка (от 2 до 10 лет)</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка машинкой</span> <span class="service-price">1 000 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Укладка + окантовка</span> <span class="service-price">800 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Моделирование бороды</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка бороды и усов</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Традиционное бритьё</span> <span class="service-price">1 000 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Тонирование бороды</span> <span class="service-price">1 200 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Тонирование головы</span> <span class="service-price">1 600 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Химическая завивка (вся голова)</span> <span class="service-price">6 000 ₽</span><p class="service-desc">4 ч</p></li><li><span class="service-name">Химическая завивка (теменная зона)</span> <span class="service-price">5 000 ₽</span><p class="service-desc">3 ч</p></li><li><span class="service-name">Пилинг кожи головы</span> <span class="service-price">600 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Премиум-уход за кожей головы от Rebel</span> <span class="service-price">1 200 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Коррекция воском</span> <span class="service-price">500 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Уход от Morgan’s</span> <span class="service-price">1 100 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Чёрная маска</span> <span class="service-price">1 000 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Патчи</span> <span class="service-price">200 ₽</span><p class="service-desc">5 мин</p></li></ul></div><div class="menu-card"><h3 class="menu-group">Анна</h3><ul class="services"><li><span class="service-name">Мужская стрижка</span> <span class="service-price">2 200 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Премиум-стрижка ножницами</span> <span class="service-price">2 800 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Детская стрижка (от 2 до 10 лет)</span> <span class="service-price">1 600 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка машинкой</span> <span class="service-price">1 200 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Укладка + окантовка</span> <span class="service-price">900 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Моделирование бороды</span> <span class="service-price">1 700 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка бороды и усов</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Традиционное бритьё</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Тонирование бороды</span> <span class="service-price">1 400 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Тонирование головы</span> <span class="service-price">1 800 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Химическая завивка (вся голова)</span> <span class="service-price">7 000 ₽</span><p class="service-desc">3 ч 30 мин</p></li><li><span class="service-name">Химическая завивка (теменная зона)</span> <span class="service-price">6 000 ₽</span><p class="service-desc">2 ч 30 мин</p></li><li><span class="service-name">Пилинг кожи головы</span> <span class="service-price">600 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Премиум-уход за кожей головы от Rebel</span> <span class="service-price">1 400 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Коррекция воском</span> <span class="service-price">600 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Уход от Morgan’s</span> <span class="service-price">1 300 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Чёрная маска</span> <span class="service-price">1 100 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Патчи</span> <span class="service-price">200 ₽</span><p class="service-desc">5 мин</p></li></ul></div><div class="menu-card"><h3 class="menu-group">Иван</h3><ul class="services"><li><span class="service-name">Мужская стрижка</span> <span class="service-price">2 200 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Премиум-стрижка ножницами</span> <span class="service-price">2 800 ₽</span><p class="service-desc">1 ч</p></li><li><span class="service-name">Детская стрижка (от 2 до 10 лет)</span> <span class="service-price">1 600 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка машинкой</span> <span class="service-price">1 200 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Укладка + окантовка</span> <span class="service-price">900 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Моделирование бороды</span> <span class="service-price">1 700 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Стрижка бороды и усов</span> <span class="service-price">1 400 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Традиционное бритьё</span> <span class="service-price">1 200 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Тонирование бороды</span> <span class="service-price">1 400 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Тонирование головы</span> <span class="service-price">1 800 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Пилинг кожи головы</span> <span class="service-price">600 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Премиум-уход за кожей головы от Rebel</span> <span class="service-price">1 400 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Коррекция воском</span> <span class="service-price">600 ₽</span><p class="service-desc">5 мин</p></li><li><span class="service-name">Уход от Morgan’s</span> <span class="service-price">1 300 ₽</span><p class="service-desc">30 мин</p></li><li><span class="service-name">Чёрная маска</span> <span class="service-price">1 100 ₽</span><p class="service-desc">15 мин</p></li><li><span class="service-name">Патчи</span> <span class="service-price">200 ₽</span><p class="service-desc">5 мин</p></li></ul></div>
+<a class="btn price-book" href="https://n2519775.yclients.com">Записаться онлайн</a>
+</div>
+</div></section>
+<section class="room" id="room"><div class="wrap"><div class="line"><h2>В барбершопе</h2><svg class="orn" viewBox="-80 -12 160 55" aria-hidden="true"><use href="#whiskers" fill="currentColor"/></svg></div>
+<div class="gallery"><div class="g-cell"><img src="img/room-1600.webp" srcset="img/room-480.webp 480w, img/room-960.webp 960w, img/room-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Кресло у стены с фотографиями и открытыми полками" width="5000" height="3333" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/clipper-1600.webp" srcset="img/clipper-480.webp 480w, img/clipper-960.webp 960w, img/clipper-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Барбер с машинкой за работой" width="3333" height="5000" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/tools-1600.webp" srcset="img/tools-480.webp 480w, img/tools-960.webp 960w, img/tools-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Ножницы и расчёски на деревянной столешнице" width="5000" height="3333" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/shave-1600.webp" srcset="img/shave-480.webp 480w, img/shave-960.webp 960w, img/shave-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Мастер оформляет бороду у окна" width="3333" height="5000" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/sofa-1600.webp" srcset="img/sofa-480.webp 480w, img/sofa-960.webp 960w, img/sofa-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Диван у зелёной стены за деревянными рейками" width="5000" height="3333" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/tea-1600.webp" srcset="img/tea-480.webp 480w, img/tea-960.webp 960w, img/tea-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зелёная чайная посуда на столике" width="5000" height="3333" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/wash-1600.webp" srcset="img/wash-480.webp 480w, img/wash-960.webp 960w, img/wash-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Мойка у стены с полотенцами" width="3151" height="4727" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/guitar-1600.webp" srcset="img/guitar-480.webp 480w, img/guitar-960.webp 960w, img/guitar-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Электрогитара у стеллажа" width="3333" height="5000" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/mirror-1600.webp" srcset="img/mirror-480.webp 480w, img/mirror-960.webp 960w, img/mirror-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Рабочее место барбера в зеркале" width="5000" height="3333" loading="lazy" decoding="async"></div></div></div></section>
+<section class="reviews" id="reviews"><div class="wrap"><h2>Отзывы гостей</h2><iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/207515793085?comments" title="Отзывы о «BreyBeri» на Яндекс Картах" loading="lazy"></iframe></div></section>
+<section id="visit" class="visit wrap">
+<h2>Как найти</h2>
+<div class="contact"><div>
+<a class="addr" href="https://2gis.ru/lipetsk/firm/70000001064310577">Липецк, бульвар Шубина, 2Б</a>
+<p class="hours">Ежедневно 10:00–21:00</p>
+<p class="note">В праздники уточните часы по телефону.</p>
+<div class="map-box"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A52.589611%2C%22lon%22%3A39.52413%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22lipetsk%22%7D%2C%22org%22%3A%2270000001064310577%2C70000001064310577%22%7D" title="BreyBeri на карте" loading="lazy"></iframe></div>
+<a class="tel" href="tel:+79802664289">+7 (980) 266-42-89</a>
+<div class="actions"><a class="btn" href="tel:+79802664289">Позвонить</a><a href="https://2gis.ru/directions/points/%7C39.52413,52.589611;70000001064310577">Маршрут в 2ГИС ↗</a><a href="https://n2519775.yclients.com">Записаться ↗</a></div>
+</div><aside>
+<a class="entrance" href="img/entrance-1600.webp"><img src="img/entrance-1600.webp" srcset="img/entrance-480.webp 480w, img/entrance-960.webp 960w, img/entrance-1600.webp 1600w" sizes="(max-width:850px) 100vw, 42vw" width="2048" height="1534" loading="lazy" alt="Дверь под зелёной вывеской BreyBeri между колоннами"></a>
+<p>Первый этаж, под зелёной вывеской с усами.</p><ul class="socials"><li><a href="https://vk.ru/barbershop_breyberi" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/BreyBeri_Barbershop" rel="noopener">Telegram</a></li><li><a href="https://vk.ru/market-215807684" rel="noopener">Косметика в ВК</a></li></ul>
+</aside></div></section>
+</main>
+<footer class="closing wrap"><span>Фото: ВКонтакте, Яндекс Карты</span><a href="#top">Наверх ↑</a><span>BreyBeri · Липецк</span></footer>
+<dialog aria-label="Просмотр фотографии"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const motion=matchMedia('(prefers-reduced-motion:no-preference) and (min-height:650px)');
+const hero=document.querySelector('.hero'),stage=hero.firstElementChild;
+const slides=[...hero.querySelectorAll('.face img+img')],ticks=hero.querySelectorAll('.ticks b');
+let start,distance,waiting=false;
+function draw(){
+  waiting=false;
+  if(!distance)return;
+  const progress=(scrollY-start)/distance;
+  slides.forEach((image,i)=>{
+    const part=Math.max(0,Math.min(1,(progress-.06-i*.43)/.4));
+    image.style.transform='translateY('+((1-part)*(i?-100:100))+'%)';
+    ticks[i].style.transform='scaleX('+part+')';
+  });
+}
+function measure(){
+  slides.forEach((img,i)=>{
+    const target=motion.matches?hero.querySelectorAll('.face')[i]:document.querySelector('.extra');
+    if(img.parentElement!==target)target.append(img);
+  });
+  document.body.classList.toggle('moving',motion.matches);
+  start=hero.offsetTop;
+  distance=motion.matches?hero.offsetHeight-stage.offsetHeight:0;
+  if(!distance)slides.forEach(img=>img.style.transform='');
+  draw();
+}
+measure();
+motion.addEventListener('change',measure);
+const resize=new ResizeObserver(measure);
+resize.observe(hero);resize.observe(document.querySelector('header'));
+addEventListener('scroll',()=>{if(distance&&!waiting){waiting=true;requestAnimationFrame(draw)}},{passive:true});
+const team={
+  'Фаина':['Barber','Фаине',5395236],
+  'Надежда':['Barber','Надежде',4922930],
+  'Юлия':['Top Barber','Юлии',4648248],
+  'Анна':['Brand Barber','Анне',3899707],
+  'Иван':['Brand Barber','Ивану',3351061]
+};
+const choose=document.querySelector('.choose'),book=document.querySelector('.price-book');
+const lists=[...document.querySelectorAll('.menu-card')];
+function select(index){
+  lists.forEach((list,i)=>{
+    list.hidden=i!==index;
+    choose.children[i].setAttribute('aria-pressed',String(i===index));
+  });
+  const name=lists[index].querySelector('h3').textContent;
+  book.textContent='Записаться к '+team[name][1]+' ↗';
+  book.href='https://n2519775.yclients.com/company/1091522/personal/select-services?o=m'+team[name][2];
+}
+lists.forEach((list,i)=>{
+  const name=list.querySelector('h3').textContent;
+  const btn=document.createElement('button'),level=document.createElement('span');
+  level.textContent=team[name][0];
+  btn.append(name,level);
+  btn.onclick=()=>{
+    select(i);
+    if(choose.parentElement.getBoundingClientRect().top<0)choose.parentElement.scrollIntoView();
+  };
+  choose.append(btn);
+});
+select(0);
+choose.hidden=false;
+choose.parentElement.classList.add('enhanced');
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{
+  if(!event.detail||event.metaKey||event.ctrlKey)return;
+  const section=document.querySelector(link.hash);
+  section.classList.remove('sheet');
+  requestAnimationFrame(()=>section.classList.add('sheet'));
+}));
+const map=document.querySelector('.map-frame');
+if(map)new ResizeObserver(([entry])=>{
+  const {width,height}=entry.contentRect;
+  if(!width)return;
+  const scale=Math.min(1,width/466);
+  map.style.width=width/scale+'px';
+  map.style.height=height/scale+'px';
+  map.style.setProperty('--scale','scale('+scale+')');
+  map.style.transform='var(--scale)';
+}).observe(map.parentElement);
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.examples img,.entrance img')){
+  let link=image.closest('a');
+  if(!link){
+    link=document.createElement('a');
+    link.href=image.src;
+    image.replaceWith(link);
+    link.append(image);
+  }
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+</script></body></html>

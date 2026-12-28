@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дом Торта — кондитерская в Воронеже</title>
+<meta name="description" content="Дом Торта — торты на заказ в Воронеже. Бенто, торты с рюшами и свадебные торты на улице Перевёрткина, 1/3">
+<meta name="theme-color" content="#ffd4e1">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#60112e;--red:#a90d40;--paper:#fff9ef;--pink:#ffd4e1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+.demo-banner{font:400 12px/1.25 Onest,sans-serif!important;padding:7px!important}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+:focus-visible{outline:3px solid #006bb3;outline-offset:3px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+ul{list-style:none}
+.wrap{width:min(88%,1220px);margin:auto}
+.topline,nav,.address,.actions{display:flex;align-items:center;justify-content:space-between;font-weight:650}
+.topline{height:78px}
+nav,.actions{gap:26px}
+nav a,.btn,.visit-phone{text-decoration:none}
+.chapter,.review-grid,.visit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:7%}
+.gallery a,.entrance a{display:block;cursor:zoom-in;overflow:hidden}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;width:100%}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+.reviews,.closing{color:var(--paper);background:var(--ink);padding:56px 0}
+.reviews-frame{border:0;width:100%;height:480px;background:white}
+.visit-grid{align-items:start}
+.visit-address,.visit-phone{font-size:clamp(22px,2.1vw,34px);font-weight:650;letter-spacing:-.04em}
+.hours{margin:8px 0 20px}
+.map-frame{display:block;border:0;width:100%;height:350px}
+.map-link,.visit-phone{display:flex;width:fit-content}
+.visit-phone{margin:18px 0}
+.actions,.features,.socials{display:flex;justify-content:start;flex-wrap:wrap;gap:10px 18px}
+.actions .btn+.btn{color:var(--red);background:transparent;box-shadow:inset 0 0 0 1px}
+.entrance img{height:auto;object-fit:contain}
+.entrance p,.features{margin:15px 0}
+.features{border-block:1px solid #cdb598;padding-block:14px}
+.closing{padding:24px 0;font-size:16px}
+header,.cover,.visit{background:var(--pink)}
+.topline{border-bottom:1px solid #a90d4066}
+.phone{text-decoration:none}
+.cover{overflow:hidden;position:relative;display:grid;align-content:space-between;grid-template-rows:1fr auto;min-height:min(920px,calc(100svh - 107px))}
+.cover:after,.visit:before{content:"";display:block;height:18px;background:radial-gradient(ellipse at 50% 100%,var(--paper) 69%,transparent 72%) center/42px 100%}
+.visit:before{transform:rotate(180deg);background-image:radial-gradient(ellipse at 50% 100%,var(--ink) 69%,transparent 72%)}
+.hero{display:grid;grid-template-columns:52% 48%;align-items:center;padding:clamp(54px,6vw,92px) 0}
+h1,h2,h3{font:500 clamp(44px,6vw,88px)/1.07 Lora,Georgia,serif;letter-spacing:-.055em;text-wrap:balance}
+h1{font-size:min(10.3vw,148px);line-height:.96;color:var(--red);margin:18px 0 24px}
+h1 span{display:block}
+h2{margin-bottom:28px}
+h3{font-size:clamp(36px,4vw,60px);margin:10px 0 18px}
+.lead{font-size:clamp(19px,1.7vw,26px);max-width:23em;text-wrap:balance}
+.btn{background:var(--red);color:white;border-radius:50px;min-height:54px;padding:12px 25px;justify-content:center;gap:14px;font-weight:650}
+.hero .actions{margin-top:32px}
+.portrait{position:relative;grid-row:1/5;grid-column:2;width:95%;justify-self:center;aspect-ratio:1/1.09;border-radius:50%;border:2px solid var(--red);padding:9px;outline:1px solid var(--red);outline-offset:6px}
+.portrait img{border-radius:50%;min-height:0;position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px)}
+.bow{width:53%;position:absolute;left:25%;top:-10%;color:var(--red);overflow:visible}
+.hero>p:first-child{align-self:end}
+.hero .actions{align-self:start}
+.hero h1,.hero .lead{align-self:center}
+.menu{padding:7vw 0}
+.menu h2{text-align:center;margin-bottom:12px}.hint{text-align:center;margin-bottom:24px}
+.contents{justify-content:center;flex-wrap:wrap;gap:0 24px;margin:0 auto 30px;color:var(--red)}
+.contents a{text-decoration:underline;text-decoration-thickness:1px}
+.chapter{scroll-margin-top:12svh}
+@media(max-width:850px) and (min-height:521px) and (prefers-reduced-motion:no-preference){.chapter{scroll-margin-top:40svh}}
+@media(max-width:650px){.contents{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}.contents a{justify-content:center;text-align:center}}
+.album{display:grid;grid-template-columns:47% 49%;gap:4%}
+.chapter{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;min-height:68svh;padding-block:38px}
+.chapter+.chapter{border-top:1px solid #c68f9e}
+.chapter-num{color:var(--red);font-weight:750}
+.rows{margin-top:18px;width:100%}
+.rows li+li{border-top:1px solid #deb9bf}
+.rows a{display:block;position:relative;padding:6px 32px 6px 0;text-decoration:none}
+.rows a:after{content:"↓";position:absolute;right:5px;top:10px;color:var(--red)}
+.rows a:hover .row-name{text-decoration:underline}
+.row-desc,#details{font-size:16px;font-weight:450;margin-top:3px}
+#details{margin-top:10px}
+#cake{padding-inline:8px;text-overflow:ellipsis}
+#preview{white-space:pre-line;padding-top:16px;margin-top:20px;border-top:1px solid #deb9bf;overflow-wrap:anywhere}
+.works{padding-top:6vw}
+.works .gallery{padding-top:8px}
+.chapter-text{max-width:46ch}
+.rows li{padding:6px 0;font-weight:700}
+.row-name:before{content:'♡';color:var(--red);margin-right:10px}
+.reel{display:none}
+.chapter-photo{width:100%;aspect-ratio:1;margin-bottom:26px}
+.chapter-photo,.chapter-media-item{border-radius:48% 48% 8px 8px;overflow:hidden}
+[data-chapter="5"] .chapter-photo img,[data-media="5"] img{object-position:center 55%;transform:scale(1.34);transform-origin:center bottom}
+@media(prefers-reduced-motion:reduce),(max-height:520px){.album{display:block}.chapter{max-width:620px;margin:auto}}
+@media(prefers-reduced-motion:no-preference) and (min-height:521px){
+.reel{display:block;position:sticky;top:15svh;height:70svh;align-self:start}
+.chapter-photo{display:none}
+.chapter-media-item{position:absolute;inset:0;opacity:0;transform:translateY(15px) rotate(3deg);transition:opacity .28s,transform .38s ease-out}
+.is-active{opacity:1;transform:none}
+.portrait{animation:land .45s ease-out both}
+@keyframes land{from{opacity:0;transform:translateY(14px) rotate(4deg)}}
+.btn,.gallery img{transition:transform .2s ease-out}
+.btn:active{transform:scale(.97)}
+.sheet:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.3}}
+}
+.taste{text-align:center;max-width:600px;margin:30px auto}
+.order{background:repeating-linear-gradient(90deg,#ffd4e1 0 5vw,#ffe1e9 5vw 10vw);padding-block:7vw}
+.tie{display:block;width:120px;color:var(--red);margin:-20px auto 14px}
+.options{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin-top:18px}
+.letter{max-width:720px;background:var(--paper);padding:clamp(24px,5vw,68px);outline:1px solid var(--red);outline-offset:-9px;margin:auto}
+label{display:block;font-weight:700;margin:18px 0 6px}
+select,input{font:inherit;color:inherit;background:white;width:100%;border:1px solid #a8667b;border-radius:4px;padding:12px}
+.letter .btn{margin:24px 0 12px}
+small{display:block;font-size:16px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;padding-block:6vw}
+.gallery img{aspect-ratio:4/5;height:auto}
+
+.review-grid{align-items:start}
+.visit .wrap{padding-block:6vw}
+@media(hover:hover){a:hover{text-decoration:underline}.btn:hover{background:#761235;color:white}.gallery a:hover img{transform:scale(1.035)}}
+@media(max-width:850px){
+body{font-size:16px}
+.wrap{width:90%}
+.topline{height:56px;justify-content:center}
+nav{width:100%;justify-content:space-between;gap:0}
+.phone,.brand{display:none}
+.cover{min-height:min(960px,calc(100svh - 85px))}.hero{display:flex;justify-content:center;flex-direction:column;text-align:center;padding:22px 0 32px}
+.hero h1{font-size:min(16vw,96px);margin:6px 0 0}
+h1 span{display:inline}
+.hero>p:first-child,.hero .actions{align-self:center}
+.portrait{width:min(77vw,43svh,440px);aspect-ratio:1/1.05;margin:52px auto 24px;padding:5px}
+.lead{font-size:18px}
+.hero .actions{margin-top:18px;gap:10px}
+.btn{padding:11px 17px;min-height:48px;gap:6px}
+.review-grid,.visit-grid{grid-template-columns:100%;gap:24px}
+.album{display:block}
+.reel{top:0;height:40svh;background:var(--paper);z-index:1;padding:10px 0}
+.chapter-media-item{inset:10px 0;width:min(100%,40svh);margin:auto}
+.chapter{min-height:47svh;padding:20px 0 38px}
+.menu,.reviews,.visit .wrap{padding-block:48px}
+h2{font-size:clamp(36px,10vw,62px)}
+.gallery{grid-template-columns:1fr 1fr;padding-block:36px}
+.gallery a:first-child{grid-column:1/-1}
+
+.gallery img{aspect-ratio:1}
+.letter{padding:32px 22px}
+.actions{gap:8px}
+}
+@media(max-width:360px){.hero .btn,.visit .btn{padding-inline:13px}.portrait{width:63vw;margin:38px auto 18px}.lead{font-size:16px}.hero{padding-top:12px}}
+</style><noscript><style>.reel,.hint,#fields,.letter label,.letter small{display:none}.album,.chapter-photo{display:block}.chapter{max-width:620px;margin:auto}</style></noscript><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/dom-torta/"><meta property="og:title" content="Дом Торта — Воронеж"><meta property="og:description" content="Дом Торта — торты на заказ в Воронеже. Бенто, торты с рюшами и свадебные торты на улице Перевёрткина, 1/3."><meta property="og:image" content="https://stepanindanil07-source.github.io/dom-torta/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head><body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="nav"><div class="topline wrap"><span class="brand">Кондитерская</span><nav aria-label="Разделы"><a href="#menu">Каталог</a><a href="#order">Обсудить заказ</a><a href="#visit">Как найти</a></nav><a class="phone" href="tel:+79601216565">+7 (960) 121-65-65</a></div></header>
+<main>
+<section class="cover"><div class="hero wrap">
+<p>Воронеж · Перевёрткина, 1/3</p>
+<h1>Дом <span>Торта</span></h1>
+<div class="portrait"><img src="img/berry-1280.webp" srcset="img/berry-480.webp 480w, img/berry-960.webp 960w, img/berry-1280.webp 1280w" sizes="(max-width:850px) 80vw, 45vw" width="1280" height="1707" alt="Белый торт с клубникой и красными бантами" fetchpriority="high">
+<svg class="bow" viewBox="0 0 300 145" fill="none" stroke="currentColor" stroke-width="8" aria-hidden="true">
+<g id="ribbon"><path d="M150 55C81 -25 4 2 32 41S128 60 150 55C197 -5 282 -8 271 32S179 63 150 55C109 62 105 145 22 122M150 55C171 115 236 84 268 141"/>
+<path stroke-width="3" d="M150 55Q59 -6 33 32M150 55Q248 -10 271 32M144 58Q76 125 0 99M153 55Q237 68 291 116"/>
+<rect x="134" y="39" width="31" height="29" rx="10" fill="currentColor"/></g></svg></div>
+<p class="lead">Торты на заказ — от бенто с вашей надписью до свадебных в несколько ярусов.</p>
+<div class="actions"><a class="btn" href="#menu">Выбрать торт ↓</a><a class="btn" href="tel:+79601216565">Позвонить</a></div>
+</div></section>
+<section class="menu wrap sheet" id="menu"><h2>Торты и десерты</h2><p class="hint">Нажмите на название, чтобы обсудить заказ с кондитером.</p>
+<nav class="contents" aria-label="Разделы каталога"></nav>
+<div class="album"><div class="reel" aria-hidden="true"><div class="chapter-media-item is-active" data-media="0"><img src="img/keys-1280.webp" srcset="img/keys-480.webp 480w, img/keys-960.webp 960w, img/keys-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Бенто с ключами и надписью «С новым этапом в жизни»" width="1280" height="1707" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="1"><img src="img/burger-cake-1280.webp" srcset="img/burger-cake-480.webp 480w, img/burger-cake-960.webp 960w, img/burger-cake-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Торт в виде бургера с кремовыми листьями салата" width="1280" height="1707" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="2"><img src="img/ribbons-1280.webp" srcset="img/ribbons-480.webp 480w, img/ribbons-960.webp 960w, img/ribbons-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Розовое сердце с кремовыми рюшами и лентами" width="1280" height="1707" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="3"><img src="img/tiers-1280.webp" srcset="img/tiers-480.webp 480w, img/tiers-960.webp 960w, img/tiers-1280.webp 1280w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Белый трёхъярусный торт с цветами и инициалами" width="1280" height="1707" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="4"><img src="img/pastries-1600.webp" srcset="img/pastries-480.webp 480w, img/pastries-960.webp 960w, img/pastries-1600.webp 1600w" sizes="(min-width: 900px) max(42vw, 57vh), 100vw" alt="Бенто и набор шоколадных пирожных" width="2774" height="4160" loading="lazy" decoding="async"></div><div class="chapter-media-item" data-media="5"><img src="img/winter-1206.webp" srcset="img/winter-480.webp 480w, img/winter-960.webp 960w, img/winter-1206.webp 1206w" sizes="(min-width: 900px) max(42vw, 63vh), 100vw" alt="Розовый торт с Дедом Морозом на красном пледе" width="1206" height="1608" loading="lazy" decoding="async"></div></div><div><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/keys-1280.webp" srcset="img/keys-480.webp 480w, img/keys-960.webp 960w, img/keys-1280.webp 1280w" sizes="100vw" alt="Бенто с ключами и надписью «С новым этапом в жизни»" width="1280" height="1707" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Бенто</h3><p class="chapter-text">М хватит на одного или двоих, L рассчитан на 4–5 порций. Можно добавить надпись или выбрать бенто с фотографией.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Бенто М</span></div><p class="row-desc">500–550 г, ложка и свеча в комплекте</p></li><li><div class="row-head"><span class="row-name">Бенто L</span></div><p class="row-desc">1 кг, коробка с окошком, лента и свеча</p></li><li><div class="row-head"><span class="row-name">Бенто с фото Polaroid</span></div><p class="row-desc">550 г или 1 кг, праздничная упаковка</p></li><li><div class="row-head"><span class="row-name">Бенто с зеркалом</span></div><p class="row-desc">550 г</p></li><li><div class="row-head"><span class="row-name">Бенто «Открывашка»</span></div><p class="row-desc">550 г, праздничная упаковка</p></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/burger-cake-1280.webp" srcset="img/burger-cake-480.webp 480w, img/burger-cake-960.webp 960w, img/burger-cake-1280.webp 1280w" sizes="100vw" alt="Торт в виде бургера с кремовыми листьями салата" width="1280" height="1707" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Фигурные торты</h3><p class="chapter-text">Для «Бургера» и «Кастрюльки» можно выбрать начинку из ассортимента бенто. Пельмени сделаны из мастики, внутри каждого — орешек.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Бенто «Бургер»</span></div><p class="row-desc">700 г</p></li><li><div class="row-head"><span class="row-name">Бенто «Кастрюлька с пельменями»</span></div><p class="row-desc">700 г, в декоре есть орехи</p></li><li><div class="row-head"><span class="row-name">3D-торты</span></div><p class="row-desc">Например, в форме сумочки</p></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/ribbons-1280.webp" srcset="img/ribbons-480.webp 480w, img/ribbons-960.webp 960w, img/ribbons-1280.webp 1280w" sizes="100vw" alt="Розовое сердце с кремовыми рюшами и лентами" width="1280" height="1707" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Праздничные торты</h3><p class="chapter-text">«Ламбет» узнают по кремовым рюшам. От их количества зависит цена торта.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Торт «Ламбет»</span></div><p class="row-desc">От 1,7 кг</p></li><li><div class="row-head"><span class="row-name">Торт с кремовым оформлением</span></div><p class="row-desc">От 2 кг</p></li><li><div class="row-head"><span class="row-name">Торт «Сердце»</span></div><p class="row-desc">900 г, красный бархат с клубникой</p></li><li><div class="row-head"><span class="row-name">Чёрный торт</span></div><p class="row-desc">От 2 кг, начинка на выбор</p></li><li><div class="row-head"><span class="row-name">Детский торт</span></div><p class="row-desc">Можно предложить свой дизайн</p></li><li><div class="row-head"><span class="row-name">Ярусный торт</span></div><p class="row-desc">Вариант с несколькими ярусами</p></li></ul></article><article class="chapter" data-chapter="3"><div class="chapter-photo"><img src="img/tiers-1280.webp" srcset="img/tiers-480.webp 480w, img/tiers-960.webp 960w, img/tiers-1280.webp 1280w" sizes="100vw" alt="Белый трёхъярусный торт с цветами и инициалами" width="1280" height="1707" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>На свадьбу</h3><p class="chapter-text">Для большого стола можно выбрать длинный торт или несколько ярусов. Декор ярусного торта кондитер рассчитывает отдельно.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Ярусный свадебный торт</span></div><p class="row-desc">От 4 кг</p></li><li><div class="row-head"><span class="row-name">Длинный свадебный торт</span></div><p class="row-desc">Вес уточните у кондитера</p></li><li><div class="row-head"><span class="row-name">Итальянский пирог</span></div><p class="row-desc">Свадебный вариант с ягодами</p></li><li><div class="row-head"><span class="row-name">Свадебный торт с трайфлами</span></div><p class="row-desc">Торт и порционные десерты</p></li></ul></article><article class="chapter" data-chapter="4"><div class="chapter-photo"><img src="img/pastries-1600.webp" srcset="img/pastries-480.webp 480w, img/pastries-960.webp 960w, img/pastries-1600.webp 1600w" sizes="100vw" alt="Бенто и набор шоколадных пирожных" width="2774" height="4160" loading="lazy" decoding="async"></div><span class="chapter-num">05</span><h3>Десерты и наборы</h3><p class="chapter-text">Чтобы попробовать разные начинки, соберите дегустационный набор. Даты дегустаций кондитерская объявляет в историях ВКонтакте.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Меренговый рулет</span></div><p class="row-desc">1,4–1,5 кг, крем-чиз и ягодная прослойка</p></li><li><div class="row-head"><span class="row-name">Трайфлы</span></div><p class="row-desc">По 200 г, заказ от четырёх штук</p></li><li><div class="row-head"><span class="row-name">Бенто и трайфлы</span></div><p class="row-desc">Набор в одной коробке</p></li><li><div class="row-head"><span class="row-name">Дегустационный набор на 5 начинок</span></div><p class="row-desc">Начинки на выбор</p></li><li><div class="row-head"><span class="row-name">Дегустационный набор на 10 начинок</span></div><p class="row-desc">Начинки на выбор</p></li></ul></article><article class="chapter" data-chapter="5"><div class="chapter-photo"><img src="img/winter-1206.webp" srcset="img/winter-480.webp 480w, img/winter-960.webp 960w, img/winter-1206.webp 1206w" sizes="100vw" alt="Розовый торт с Дедом Морозом на красном пледе" width="1206" height="1608" loading="lazy" decoding="async"></div><span class="chapter-num">06</span><h3>К Новому году</h3><p class="chapter-text">Это сезонная коллекция. Уточните у кондитера, какие варианты можно заказать к вашей дате.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Торт «Ёлка»</span></div><p class="row-desc">1,8 кг</p></li><li><div class="row-head"><span class="row-name">Торт «Селёдка под шубой»</span></div><p class="row-desc">1,6 кг</p></li><li><div class="row-head"><span class="row-name">Торт «Дед Мороз»</span></div><p class="row-desc">1,6 кг</p></li><li><div class="row-head"><span class="row-name">Бенто «Красная икра»</span></div><p class="row-desc">600 г, икра из сладкого мармелада</p></li><li><div class="row-head"><span class="row-name">Конфеты «Картошка»</span></div><p class="row-desc">Ванильные с варёной сгущёнкой</p></li><li><div class="row-head"><span class="row-name">Пирожные «Картошка» в виде ёлочных игрушек</span></div><p class="row-desc">Ванильные со сгущёнкой и шоколадные</p></li></ul></article></div></div>
+<div class="taste"><div class="options"><a href="https://vk.ru/market-210919406">Фото и цены в ВК ↗</a><a href="tel:+79601216565">Обсудить по телефону</a></div></div>
+</section>
+<section class="order sheet" id="order"><div class="wrap"><div class="letter">
+<svg class="tie" viewBox="0 0 300 145" fill="none" stroke="currentColor" stroke-width="8" aria-hidden="true"><use href="#ribbon"/></svg>
+<h2>Обсудить заказ</h2>
+<div id="fields"><label for="cake">Что хотите заказать?</label>
+<select id="cake"><option value="">Пока выбираю</option></select>
+<p id="details"></p>
+<div id="flavours" hidden>
+<label for="taste">Начинка</label><select id="taste"><option value="">Обсудить с кондитером</option><option>Малина с клубникой</option><option>Лаванда с черникой</option><option>Вишня в шоколаде</option><option>Банановый брауни</option><option>Красный бархат с клубникой</option><option>Сникерс</option></select></div>
+<label for="words">Пожелания или надпись</label><input id="words" placeholder="Например, «С новосельем!»" maxlength="200">
+<label for="when">К какой дате?</label><input id="when" placeholder="Например, к 15 марта" maxlength="60">
+<p id="preview" aria-live="polite"></p></div>
+<a class="btn" id="draft" href="https://wa.me/79601216565">Открыть WhatsApp ↗</a>
+<small>В чате откроется черновик. Отправьте его, чтобы уточнить цену и сроки.</small>
+</div></div></section>
+<div class="wrap works"><h2>Идеи оформления</h2><div class="gallery"><img src="img/red-1280.webp" srcset="img/red-480.webp 480w, img/red-960.webp 960w, img/red-1280.webp 1280w" sizes="(min-width: 900px) 760px, 100vw" alt="Красный торт с ягодами и кремовыми волнами" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/balloon-1280.webp" srcset="img/balloon-480.webp 480w, img/balloon-960.webp 960w, img/balloon-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Медвежонок среди облаков и воздушных шаров" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/heart-1280.webp" srcset="img/heart-480.webp 480w, img/heart-960.webp 960w, img/heart-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовое сердце с белыми бантами" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/month-1280.webp" srcset="img/month-480.webp 480w, img/month-960.webp 960w, img/month-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Машинка и воздушные шары к первому месяцу" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/chocolate-1280.webp" srcset="img/chocolate-480.webp 480w, img/chocolate-960.webp 960w, img/chocolate-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Тёмный торт с двумя рядами рюшей" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/jubilee-1280.webp" srcset="img/jubilee-480.webp 480w, img/jubilee-960.webp 960w, img/jubilee-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Клубника и золотые цифры на юбилейном торте" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/picnic-1280.webp" srcset="img/picnic-480.webp 480w, img/picnic-960.webp 960w, img/picnic-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Рисунок кремом с парой на цветущем лугу" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/crown-1280.webp" srcset="img/crown-480.webp 480w, img/crown-960.webp 960w, img/crown-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Серебристая корона на белом торте" width="1280" height="1707" loading="lazy" decoding="async"><img src="img/flowers-1280.webp" srcset="img/flowers-480.webp 480w, img/flowers-960.webp 960w, img/flowers-1280.webp 1280w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовые цветы и цифры к шестидесятилетию" width="1280" height="1707" loading="lazy" decoding="async"></div></div>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Что говорят гости</h2>
+      <a href="https://yandex.ru/maps/org/217709933684/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/217709933684?comments" title="Отзывы о «Дом Торта» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как нас найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, Перевёрткина, 1/3</p>
+        <ul class="hours"><li>Ежедневно 10:00–20:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.682721%2C%22lon%22%3A39.25441%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001080964365%2C70000001080964365%22%7D" title="Дом Торта на карте" loading="lazy"></iframe>
+        <a class="map-link" href="https://2gis.ru/voronezh/firm/70000001080964365">Найти в 2ГИС ↗</a>
+        <a class="visit-phone" href="tel:+79601216565">+7 (960) 121-65-65</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://2gis.ru/directions/points/%7C39.25441,51.682721;70000001080964365">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79601216565">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/door-1600.webp" srcset="img/door-480.webp 480w, img/door-960.webp 960w, img/door-1600.webp 1600w" sizes="(max-width:850px) 90vw, 42vw" width="2560" height="1920" alt="Белая лестница под розовой вывеской «Торты Десерты»" loading="lazy">        <p>Поднимитесь по белой лестнице под розовой вывеской «Торты Десерты».</p></div>
+        <ul class="features"><li>Самовывоз</li><li>Доставка</li><li>Печать на тортах</li></ul>
+        <ul class="socials"><li><a href="https://vk.ru/dom_torta_vrn" rel="noopener">ВКонтакте</a></li><li><a href="https://wa.me/79601216565" rel="noopener">WhatsApp</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото из <a href="https://vk.ru/dom_torta_vrn">ВКонтакте</a> и с <a href="https://yandex.ru/maps/org/dom_torta/217709933684/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото кондитерской"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+const cake=document.querySelector('#cake'), taste=document.querySelector('#taste');
+const words=document.querySelector('#words'), when=document.querySelector('#when');
+for(const chapter of document.querySelectorAll('.chapter')){
+  const group=document.createElement('optgroup');
+  group.label=chapter.querySelector('h3').textContent;
+  cake.append(group);
+  chapter.id='catalog-'+chapter.dataset.chapter;
+  chapter.classList.add('sheet');
+  const jump=document.createElement('a');
+  jump.textContent=group.label;
+  jump.href='#'+chapter.id;
+  document.querySelector('.contents').append(jump);
+  for(const row of chapter.querySelectorAll('.rows li')){
+    const name=row.querySelector('.row-name').textContent;
+    const option=new Option(name.replace('Кастрюлька с пельменями','Кастрюлька').replace('Дегустационный набор на','Набор на').replace('Пирожные «Картошка» в виде ёлочных игрушек','«Картошка» — игрушки'),name);
+    option.dataset.details=row.querySelector('.row-desc')?.textContent || '';
+    group.append(option);
+    const link=document.createElement('a');
+    link.href='#order';
+    link.setAttribute('aria-label','Обсудить заказ — '+row.textContent);
+    link.append(...row.childNodes);
+    row.append(link);
+    link.addEventListener('click',()=>{
+      cake.value=name;
+      compose();
+    });
+  }
+}
+function compose(){
+  const isM=cake.value==='Бенто М';
+  document.querySelector('#flavours').hidden=!isM;
+  document.querySelector('#details').textContent=cake.selectedOptions[0].dataset.details||'Можно обсудить выбор с кондитером.';
+  const lines=[cake.value?'Здравствуйте! Хочу оформить заказ.\n'+cake.value+'.':'Здравствуйте! Помогите, пожалуйста, выбрать десерт.'];
+  if(isM && taste.value)lines.push('Начинка — '+taste.value+'.');
+  if(words.value.trim())lines.push('Пожелания — '+words.value.trim());
+  if(when.value.trim())lines.push('Дата — '+when.value.trim());
+  lines.push('Подскажите, пожалуйста, стоимость и сроки.');
+  const message=lines.join('\n');
+  document.querySelector('#preview').textContent=message;
+  document.querySelector('#draft').href='https://wa.me/79601216565?text='+encodeURIComponent(message);
+}
+document.querySelector('#fields').addEventListener('input',compose);
+addEventListener('pageshow',compose);
+compose();
+const chapters=[...document.querySelectorAll('.chapter')];
+const frames=document.querySelectorAll('.chapter-media-item');
+function turn(){
+  const line=innerHeight*(innerWidth<=850?.64:.5);
+  const index=Math.max(0,chapters.findLastIndex(c=>c.getBoundingClientRect().top<=line));
+  frames.forEach((f,i)=>f.classList.toggle('is-active',i===index));
+}
+addEventListener('scroll',turn,{passive:true});
+addEventListener('resize',turn);
+turn();
+</script></body></html>

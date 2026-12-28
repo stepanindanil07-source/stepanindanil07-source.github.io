@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Курама Рамен — аниме-кафе в Воронеже</title>
+<meta name="description" content="Аниме-кафе в Воронеже. Меню, фотографии зала и контакты. ул. Плехановская, 4.">
+<meta name="page-type" content="place">
+<meta name="theme-color" content="#fff3dc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23f35b16' d='M2 2l22 10L46 2l-5 24-17 18L7 26z'/%3E%3Cpath d='M7 10l10 7 4 9-9 2zM41 10L31 17l-4 9 9 2zM20 30h8l-4 4z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Anton;src:url(fonts/anton.ttf) format("truetype");font-display:swap}
+:root{--ink:#211b18;--red:#d83613;--paper:#fff3dc;--line:#211b1850;--type:Onest,Arial,sans-serif;--display:Anton,Impact,sans-serif;--edge:clamp(20px,5vw,88px);--gap:clamp(28px,5vw,84px);--space:clamp(52px,6vw,112px);--ease:cubic-bezier(.23,1,.32,1);--bar:64px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 clamp(16px,1.3vw,20px)/1.5 var(--type)}
+ul,ol{list-style:none}img,svg{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #1460de;outline-offset:3px}
+.wrap{width:min(calc(100% - var(--edge)*2),1440px);margin:auto}
+.top,.links,.actions,.foot,.socials,.menu-intro,.tag,.mast{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.skip{position:fixed;top:8px;left:8px;z-index:6;background:var(--ink);color:var(--paper);padding:12px;transform:translateY(-150%)}.skip:focus{transform:none}
+.top{display:grid;grid-template-columns:1fr auto 1fr;min-height:80px;border-bottom:2px solid;font-weight:600;font-size:16px}
+.top a,.btn,.socials a,.foot a,.reviews a,.phone{display:inline-flex;align-items:center;min-height:44px}
+.top a,.btn,.c-index a{text-decoration:none}.links{gap:clamp(20px,3vw,56px)}
+.mast{gap:12px;font-size:22px;letter-spacing:-.05em;font-weight:800}.mast svg{width:64px}
+.tel{gap:8px;justify-self:end}.mast{justify-self:start}.tel svg{width:20px}
+.hero{display:grid;grid-template-columns:46% 49%;justify-content:space-between;padding-block:clamp(28px,3vw,64px);min-height:clamp(576px,calc(100svh - 116px),980px)}
+.sign{display:flex;flex-direction:column;justify-content:center;container-type:inline-size}
+.tag{gap:16px;font-weight:600;font-size:clamp(17px,3.8cqw,26px);line-height:1.2}
+.coil{width:23%;color:var(--red)}
+h1{font:400 33.25cqw/.99 var(--display);letter-spacing:-.027em;margin:4cqw 0 5cqw 0}
+.lower{display:flex;align-items:center;gap:4cqw;color:var(--red)}
+.seal{width:12.4cqw;height:28.2cqw;transform:rotate(6deg)}
+.actions{justify-content:flex-start;gap:16px;flex-wrap:wrap}
+.btn{justify-content:center;gap:20px;padding:14px 24px;font-weight:600;font-size:18px;border:2px solid var(--ink);transition:transform .16s var(--ease)}
+.primary{background:var(--ink);color:var(--paper)}.btn span{line-height:1}.btn:active{transform:scale(.97)}
+.where{margin-top:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:clamp(15px,3.1cqw,20px)}
+.where a{display:inline-flex;align-items:center;min-height:44px}.where i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.cover{position:relative;min-width:0;border:4px solid;isolation:isolate}
+.cover img,.rays{position:absolute;height:100%;object-fit:cover;object-position:50% 34%}
+.rays{pointer-events:none;color:var(--paper)}
+.sticker{position:absolute;width:29%;bottom:3%;left:-7%;transform:rotate(-10deg);}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@keyframes stamp{from{opacity:0;transform:rotate(-17deg) scale(1.17)}}
+@media(prefers-reduced-motion:no-preference){.sign{animation:rise .45s var(--ease)}.sticker{animation:stamp .34s .2s var(--ease) backwards}}
+h2,h3{font-weight:800;letter-spacing:-.055em;line-height:1.03;text-wrap:balance}
+h2{font-size:clamp(48px,6vw,108px);margin-bottom:40px}
+h3{font-size:clamp(36px,4vw,70px)}
+#menu{border-top:3px solid}.lanes{display:none}.ready .lanes{display:block}
+.menu-intro{padding-block:36px}.menu-intro h2{margin:0}.menu-intro p{font-size:16px}
+.lanes{position:sticky;top:0;z-index:3;background:var(--ink);color:var(--paper)}
+.c-index{display:flex;align-items:center;justify-content:space-between;gap:8px;white-space:nowrap;overflow-x:auto;position:relative;scrollbar-width:none;overscroll-behavior-x:contain}
+.c-index a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:var(--bar);font-size:clamp(15px,1.18vw,18px);font-weight:550;padding:0 10px;position:relative}
+.c-index a:focus-visible{outline-offset:-4px;outline-color:var(--paper)}
+.c-index a[aria-current]{background:var(--paper);color:var(--ink)}
+.c-index a[aria-current]:before{content:'';position:absolute;inset:0 0 auto;height:5px;background:var(--red)}
+.c-n{display:none}
+.chapter{display:grid;grid-template-columns:39% 1fr;grid-template-rows:auto auto 1fr;align-items:start;gap:0 var(--gap);position:relative;padding-block:clamp(40px,4.2vw,72px);scroll-margin-top:var(--bar)}
+.chapter+.chapter{border-top:2px solid}
+.chapter h3,.chapter-text,.rows{grid-column:2}
+.chapter-num{display:none}
+.chapter-text{margin-top:16px;text-wrap:pretty}
+.chapter-photo{grid-area:1/1/4/2;position:sticky;top:calc(var(--bar) + 32px);width:100%;border:3px solid;isolation:isolate}
+.chapter-photo:before{content:'';position:absolute;z-index:-1;inset:12px -12px -12px 12px;background:radial-gradient(var(--red) 1.5px,transparent 1.6px) 0 0/6px 6px}
+.chapter-photo a{display:block;overflow:hidden}
+.chapter-photo img{width:100%;height:clamp(240px,27vw,436px);object-fit:cover}
+.chapter:first-child img{height:min(40vw,62svh)}
+.chapter:nth-child(4) img{height:min(52vw,69svh);object-fit:contain;background:#f2e9d2}
+.chapter:nth-child(8) img{height:auto}.chapter:nth-child(10) img{object-position:center 25%}
+.chapter-photo .chapter-num{display:block;position:absolute;left:0;top:0;pointer-events:none;color:var(--paper);background:var(--ink);font:400 32px/1 var(--display);padding:10px 14px}
+.rows{grid-row:3;margin-top:24px}.rows li{padding-block:16px;border-top:1px solid var(--line)}.rows li:last-child{padding-bottom:0}
+.row-head{display:flex;gap:16px;justify-content:space-between;align-items:baseline;font-weight:600;font-size:clamp(18px,1.55vw,26px);line-height:1.25}
+.row-name{text-wrap:pretty}.row-price{white-space:nowrap;font-variant-numeric:tabular-nums}
+.row-desc{font-size:clamp(15px,1.17vw,18px);color:#59483a;margin-top:6px;max-width:56ch;text-wrap:pretty}
+.band{padding-block:var(--space)}
+#room{background:var(--red);color:var(--paper)}
+#room h2{margin:0}.room-title{display:flex;gap:24px;align-items:center;margin-bottom:32px}.room-title .coil{width:clamp(92px,12vw,200px);color:inherit}
+.gallery,.panels{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:min(28vw,408px)}
+.gallery .g-cell:last-child{grid-column:span 2}
+.g-cell{overflow:hidden;border:3px solid var(--ink);background:var(--ink)}
+.g-cell a,.entrance a{display:block;height:100%;cursor:zoom-in}
+.g-cell img{height:100%;object-fit:cover}.g-cell img,.chapter-photo img{transition:transform .3s var(--ease)}
+.g-cell a:focus-visible,.chapter-photo a:focus-visible{outline-offset:-6px;outline-color:white}
+.reel{margin-bottom:12px}
+.panels{position:relative;overflow:hidden;grid-template-columns:1.7fr 1fr;grid-template-rows:1fr 1fr;height:min(54vw,76svh,840px)}
+.panels .g-cell:first-child{grid-row:1/3}
+.panels .g-cell:nth-child(2),.panels .draft{grid-area:1/2}
+.panels .g-cell:nth-child(3),.panels .burst{grid-area:2/2}
+.draft,.burst{display:grid;place-items:center;overflow:hidden;border:3px solid var(--ink);background:var(--paper);color:var(--red)}
+.draft{background:radial-gradient(#a4341c55 1px,transparent 1.4px) 0 0/6px 6px,var(--paper)}
+.draft svg{width:72%;max-height:85%;transform:rotate(-8deg)}
+.burst{background:repeating-conic-gradient(from 6deg,var(--ink) 0 6deg,var(--paper) 6deg 13deg)}
+.burst svg{width:66%;color:var(--paper);padding:4%;background:var(--red);border:3px solid var(--ink);transform:rotate(8deg)}
+.panels .g-cell{z-index:1}
+.panels:has(:focus-visible) .g-cell{transform:none!important}
+.panels .g-cell:nth-child(2) img{object-position:center 42%}
+@media(prefers-reduced-motion:no-preference){
+ .playing{height:calc(min(54vw,76svh,840px) + 52svh)}
+ .playing .panels{position:sticky;top:10svh}
+ .playing .g-cell{will-change:transform}
+}
+.reviews,footer{background:var(--ink);color:var(--paper)}
+.visit-grid,.review-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:var(--gap);align-items:start}
+.reviews h2{color:var(--paper)}.reviews-frame,.map-frame{display:block;border:none;width:100%;height:500px;background:white}
+.visit-grid{grid-template-columns:1.15fr 1fr;align-items:stretch}.visit-grid>div{min-width:0}.address,.phone{font-weight:550;font-size:clamp(22px,2vw,36px);line-height:1.2;letter-spacing:-.03em}
+.hours{margin:16px 0 24px}.map-box{height:350px;overflow:hidden}.map-frame{height:100%;transform-origin:top left}
+.map-link{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+.phone{display:flex;width:fit-content}.phone{margin:8px 0 12px}
+#visit .primary{background:var(--ink);color:var(--paper)}
+.entrance{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.entrance img{height:auto;transition:opacity .2s ease-out}
+.socials{justify-content:flex-start;margin:20px 0 12px}.features{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:4px}
+.foot{padding-block:24px;font-size:16px;flex-wrap:wrap}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#211b18ed}
+dialog img{width:auto;max-height:74svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;gap:12px;font-size:16px}
+dialog button{background:none;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px}
+body:has(dialog[open]){overflow:hidden}
+.entrance{grid-template-columns:1fr;gap:16px;margin-bottom:20px}.entrance img{border:3px solid var(--ink)}
+.socials,.foot{flex-wrap:wrap}.socials{gap:8px 24px}.holidays{margin:-12px 0 20px;font-size:16px}
+@media(hover:hover) and (pointer:fine){
+ .entrance a:hover img{opacity:.86}a:not(.btn):hover{text-decoration:underline}.btn:hover{transform:translateY(-2px)}
+ .g-cell a:hover img,.chapter-photo a:hover img{transform:scale(1.025)}
+}
+@media(min-width:801px) and (max-width:1150px){
+ .c-index{gap:0}.c-index a{padding:0 6px;font-size:clamp(14px,1.42vw,16px)}.lanes .wrap{width:96%}
+}
+@media(max-width:1180px){
+ .top{font-size:15px}.mast{font-size:18px}.links{gap:20px}.mast svg{width:48px}
+ .btn{font-size:16px;padding:12px 16px;gap:12px}.actions{gap:12px}
+ .where{gap:10px}.chapter-photo img{height:31vw}
+}
+@media(max-width:960px){.top{display:flex}.top .tel{display:none}.where i{display:none}.where{display:grid;gap:4px}}
+@media(max-width:800px){
+ :root{--bar:56px;--edge:clamp(16px,5vw,32px)}
+ .top{min-height:60px;gap:12px;white-space:nowrap}.mast span,.top .feedback{display:none}.links{gap:clamp(12px,4vw,40px)}
+ .hero{display:flex;flex-direction:column;gap:14px;min-height:0;padding:24px 0 32px}
+ .sign{width:min(100%,460px);align-self:center}
+ .tag{font-size:clamp(16px,4.85cqw,22px)}
+ .sign .btn{flex:auto;font-size:16px;padding:12px 8px;gap:8px}
+ .where{display:flex;gap:12px;margin:6px 0 0;justify-content:space-between;font-size:clamp(14px,4.1cqw,18px)}
+ .cover{height:min(106vw,640px);border-width:3px}
+ .cover img{object-position:50% 27%}.sticker{left:-3%;width:32%}
+ h2{margin-bottom:24px}.menu-intro{align-items:flex-start;flex-direction:column;gap:12px;padding:28px 0}
+ .lanes .wrap{width:100%}.c-index{width:100%;padding-inline:var(--edge);gap:4px}
+ .chapter{display:flex;flex-direction:column;padding:36px 0;gap:16px}.chapter-photo{position:relative;top:auto;order:2;margin:4px 0 12px}
+ .chapter h3{order:0}.chapter-text{order:1;margin:0}.rows{width:100%;order:3;margin:0}
+ .chapter-photo img,.chapter:first-child img{height:min(66vw,340px)}
+ .chapter:nth-child(4) img{height:min(115vw,490px)}
+ .chapter:nth-child(10) img{object-position:center 19%}.chapter-photo .chapter-num{font-size:24px;padding:8px 12px}
+ .gallery,.panels{grid-template-columns:1fr 1fr;gap:8px}.gallery{grid-auto-rows:min(55vw,344px)}
+ .panels{grid-template-rows:1fr 1fr;height:min(142vw,72svh)}
+ .panels .g-cell:first-child{grid-column:1/3;grid-row:1}.panels .g-cell:nth-child(2),.panels .draft{grid-area:2/1}
+ .playing .panels{top:12svh}.playing{height:calc(min(142vw,72svh) + 36svh)}.reel{margin-bottom:8px}
+ .review-grid,.visit-grid{grid-template-columns:1fr;gap:28px}
+ .foot{gap:12px;font-size:15px}.entrance{gap:12px}.socials{margin-block:12px}
+}
+@media(max-width:365px){.links{font-size:14px;gap:12px}.mast svg{width:44px}.actions{gap:8px}.btn{padding:10px 12px;gap:6px;min-height:46px}.where{font-size:14px;gap:4px}.btn,.sign .btn{font-size:14px}.tag{font-size:15px}.chapter h3{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/kurama-ramen/"><meta property="og:title" content="Курама Рамен — Воронеж"><meta property="og:description" content="Курама Рамен — аниме-кафе в Воронеже. Аниме-кафе в Воронеже."><meta property="og:image" content="https://stepanindanil07-source.github.io/kurama-ramen/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body id="top"><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip" href="#menu">Перейти к меню</a>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="fox" viewBox="0 0 170 150">
+<path fill="#f35b16" stroke="#fff9ee" stroke-width="5" d="M37 67 39 48 20 15 23 3 68 33 83 28 99 32 143 3 147 16 127 49 130 69 162 62 133 89 161 104 130 104 149 130 109 118 117 143 89 124 79 147 69 124 39 141 49 115 10 126 36 100 8 98 37 86 8 63Z"/>
+<path fill="#191514" d="M32 23 68 44 80 67 49 74 45 63 48 55ZM137 21 99 43 88 67 120 74 123 61 119 54ZM81 70H89L86 75H83Z"/>
+<path fill="#fff" d="M54 65a10 10 0 0 1 19-4l-4 1a5 5 0 0 0-10 2ZM96 61a10 10 0 0 1 19 4l-5-1a5 5 0 0 0-10-2ZM78 79l14-2q-4 13-14 2"/>
+<path fill="#191514" d="M30 90h108q-3 32-41 37v6H72v-6q-38-6-42-37M121 93l16-40 5 2-18 38m1 0 22-35 5 3-24 32"/>
+<path fill="none" stroke="#fff3dc" stroke-width="4" d="M53 103q6-10 12 0t12 0 12 0 12 0 12 0"/>
+</symbol>
+<symbol id="coil" viewBox="0 0 120 36">
+<path stroke="currentColor" fill="none" stroke-width="3" d="M0 3c15 0 15 30 30 30S45 3 60 3s15 30 30 30 15-30 30-30M0 33C15 33 15 3 30 3s15 30 30 30S75 3 90 3s15 30 30 30"/>
+</symbol>
+<symbol id="corner" viewBox="0 0 600 700">
+<path fill="currentColor" d="M0 0h8l120 152L0 9Zm0 26 75 94-75-86zm0 22 107 143L0 57zm0 19 58 85L0 82zm0 43 47 97L0 116zm0 23 71 162L0 146zm0 76 24 74-24-64zM22 0h6l58 88zm26 0h10l69 113zm21 0h3l116 195zm37 0h12l34 93zm17 0h6l30 98zm37 0h4l22 94zm45 0h9l5 65z"/>
+</symbol>
+</defs></svg>
+<header class="nav"><div class="top wrap">
+<a class="mast" href="#top" aria-label="Курама Рамен, начало"><svg viewBox="0 0 170 150" aria-hidden="true"><use href="#fox"/></svg><span>Курама Рамен</span></a>
+<nav class="links" aria-label="Разделы сайта"><a href="#menu">Меню</a><a href="#room">В кафе</a><a class="feedback" href="#reviews">Отзывы</a><a href="#visit">Как найти</a></nav>
+<a class="tel" href="tel:+79066795755"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 4a1 1 0 0 1 1-1h4l2 5-2 2c1 3 3 5 6 6l2-2 5 2v4a1 1 0 0 1-1 1C11 21 3 13 3 4Z"/></svg>+7 (906) 679-57-55</a>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="sign">
+<p class="tag">Аниме-кафе в Воронеже<svg class="coil" viewBox="0 0 120 36" aria-hidden="true"><use href="#coil"/></svg></p>
+<h1 aria-label="Курама Рамен">KURAMA <span class="lower">RAMEN
+<svg class="seal" viewBox="0 0 60 155" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true">
+<rect x="3" y="3" width="54" height="149" rx="3"/><path d="M19 15h21M16 23h26q-2 13-20 17M30 50v25M19 86l23 18m-2-22q-5 19-22 26M17 119l11 8m-10 12q20-2 25-18"/></svg></span></h1>
+<div class="actions"><a class="btn primary" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a><a class="btn" href="https://kuramaramen.qrbooster.ru/menu">Доставка <span aria-hidden="true">↗</span></a></div>
+<div class="where"><a href="https://2gis.ru/voronezh/firm/70000001082584748">ул. Плехановская, 4</a><i aria-hidden="true"></i><span>Ежедневно 12:00–22:00</span></div>
+</div>
+<div class="cover"><img src="img/y36-1280.webp" srcset="img/y36-480.webp 480w, img/y36-960.webp 960w, img/y36-1280.webp 1280w" sizes="(max-width:800px) 96vw, 46vw" width="1280" height="1920" alt="Лапша на палочках над синей миской рамена" fetchpriority="high">
+<svg class="rays" viewBox="0 0 600 700" preserveAspectRatio="none" aria-hidden="true"><use href="#corner"/><use href="#corner" transform="translate(600 700) rotate(180)"/><use href="#corner" transform="translate(600 0) scale(-1 1)"/><use href="#corner" transform="translate(0 700) scale(1 -1)"/></svg>
+<svg class="sticker" viewBox="0 0 170 150" aria-hidden="true"><use href="#fox"/></svg>
+</div></section>
+<section id="room" class="band"><div class="wrap"><div class="room-title"><h2>В кафе</h2><svg viewBox="0 0 120 36" class="coil" aria-hidden="true"><use href="#coil"/></svg></div><div class="gallery"><div class="g-cell"><img src="img/y149-1600.webp" srcset="img/y149-480.webp 480w, img/y149-960.webp 960w, img/y149-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал с круглыми светильниками и надписями на стене" width="2500" height="1666" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y287-1600.webp" srcset="img/y287-480.webp 480w, img/y287-960.webp 960w, img/y287-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Светящаяся лиса на перегородке из стеклоблоков" width="1875" height="2500" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y361-1600.webp" srcset="img/y361-480.webp 480w, img/y361-960.webp 960w, img/y361-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Роспись за жёлтыми стульями у стойки" width="2500" height="1875" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y40-1600.webp" srcset="img/y40-480.webp 480w, img/y40-960.webp 960w, img/y40-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Бар с белой плиткой и рисунками над стойкой" width="2500" height="1666" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y352-1600.webp" srcset="img/y352-480.webp 480w, img/y352-960.webp 960w, img/y352-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стол у окна с чёрно-белыми страницами манги" width="1964" height="2500" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y353-1600.webp" srcset="img/y353-480.webp 480w, img/y353-960.webp 960w, img/y353-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Жёлтый диван и оранжевые столики под росписью" width="1877" height="2500" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y84-1600.webp" srcset="img/y84-480.webp 480w, img/y84-960.webp 960w, img/y84-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Синяя перегородка и красные световые надписи" width="1875" height="2500" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y286-1200.webp" srcset="img/y286-480.webp 480w, img/y286-960.webp 960w, img/y286-1200.webp 1200w" sizes="(min-width: 900px) 50vw, 92vw" alt="Рыжая миска с котом на подносе с мангой" width="1200" height="1600" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y490-1600.webp" srcset="img/y490-480.webp 480w, img/y490-960.webp 960w, img/y490-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Вид на стойку из синего прохода" width="1875" height="2500" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y205-1600.webp" srcset="img/y205-480.webp 480w, img/y205-960.webp 960w, img/y205-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Вид сверху на общий стол с раменом и закусками" width="1920" height="1280" loading="lazy" decoding="async"></div></div></div></section>
+<section id="menu">
+<div class="menu-intro wrap"><h2>Меню</h2><p>Перед заказом уточните цены в кафе.</p></div>
+<nav class="lanes" aria-label="Разделы меню"><div class="wrap"><ol class="c-index"><li><a href="#ch-1" data-to="0"><span class="c-n">01</span>Рамен</a></li><li><a href="#ch-2" data-to="1"><span class="c-n">02</span>Обед</a></li><li><a href="#ch-3" data-to="2"><span class="c-n">03</span>Онигири</a></li><li><a href="#ch-4" data-to="3"><span class="c-n">04</span>Онигирадзу</a></li><li><a href="#ch-5" data-to="4"><span class="c-n">05</span>Кимпаб</a></li><li><a href="#ch-6" data-to="5"><span class="c-n">06</span>Роллы</a></li><li><a href="#ch-7" data-to="6"><span class="c-n">07</span>Вок</a></li><li><a href="#ch-8" data-to="7"><span class="c-n">08</span>Горячие закуски</a></li><li><a href="#ch-9" data-to="8"><span class="c-n">09</span>Закуски</a></li><li><a href="#ch-10" data-to="9"><span class="c-n">10</span>Десерты</a></li><li><a href="#ch-11" data-to="10"><span class="c-n">11</span>Бабл-ти</a></li></ol></div></nav>
+<div class="book wrap"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/y59-1406.webp" srcset="img/y59-480.webp 480w, img/y59-960.webp 960w, img/y59-1406.webp 1406w" sizes="100vw" alt="Рамен с ломтиками мяса, яйцами и зеленью" width="1406" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Рамен</h3><p class="chapter-text">Пшеничную лапшу и бульоны готовят в кафе. Цены за порцию 550 мл.</p><ul class="rows"><li><div class="row-head"><span class="row-name">Шио</span><span class="row-price">590 ₽</span></div><p class="row-desc">Свиная шея, стружка тунца, маринованное яйцо и нори</p></li><li><div class="row-head"><span class="row-name">Мисо</span><span class="row-price">570 ₽</span></div><p class="row-desc">Куриная грудка, мисо-паста, кукуруза и кунжутное масло</p></li><li><div class="row-head"><span class="row-name">Кимчи</span><span class="row-price">570 ₽</span></div><p class="row-desc">Говяжий язык, капуста кимчи и перечная паста</p></li><li><div class="row-head"><span class="row-name">Том</span><span class="row-price">790 ₽</span></div><p class="row-desc">Креветки, кальмар, кокосовое молоко и древесные грибы</p></li><li><div class="row-head"><span class="row-name">Сырный</span><span class="row-price">590 ₽</span></div><p class="row-desc">Куриный бульон со сливочным сыром и чеддером, грудка и кукуруза</p></li><li><div class="row-head"><span class="row-name">Сею</span><span class="row-price">590 ₽</span></div><p class="row-desc">Свинина, фурикаке, маринованное яйцо и зелёный лук</p></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/y45-1600.webp" srcset="img/y45-480.webp 480w, img/y45-960.webp 960w, img/y45-1600.webp 1600w" sizes="100vw" alt="Миски рамена и онигири на оранжевом столе" width="1913" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Обед</h3><p class="chapter-text">По будням с 12:00 до 16:00</p><ul class="rows"><li><div class="row-head"><span class="row-name">Бизнес-ланч</span><span class="row-price">390 ₽</span></div><p class="row-desc">Мини-рамен на выбор без мяса и морепродуктов. К нему один онигири или маринованная закуска. Из напитков на выбор пунш, земляничный улун, чёрный чай или американо.</p></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/y179-1600.webp" srcset="img/y179-480.webp 480w, img/y179-960.webp 960w, img/y179-1600.webp 1600w" sizes="100vw" alt="Два онигири с кунжутом и соусом" width="2500" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Онигири</h3><p class="chapter-text">В порции две штуки</p><ul class="rows"><li><div class="row-head"><span class="row-name">С креветкой</span><span class="row-price">290 ₽</span></div></li><li><div class="row-head"><span class="row-name">С курицей спайси</span><span class="row-price">190 ₽</span></div></li><li><div class="row-head"><span class="row-name">С беконом</span><span class="row-price">220 ₽</span></div></li><li><div class="row-head"><span class="row-name">Нежный угорь</span><span class="row-price">230 ₽</span></div></li><li><div class="row-head"><span class="row-name">Снежный краб</span><span class="row-price">210 ₽</span></div></li><li><div class="row-head"><span class="row-name">Тунец спайси</span><span class="row-price">270 ₽</span></div></li><li><div class="row-head"><span class="row-name">С лососем</span><span class="row-price">350 ₽</span></div></li></ul></article><article class="chapter" data-chapter="3"><div class="chapter-photo"><img src="img/vk25-1280.webp" srcset="img/vk25-480.webp 480w, img/vk25-960.webp 960w, img/vk25-1280.webp 1280w" sizes="100vw" alt="Страница меню с начинками онигирадзу" width="1280" height="1820" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>Онигирадзу</h3><p class="chapter-text">Рисовые сэндвичи в нори</p><ul class="rows"><li><div class="row-head"><span class="row-name">Чикен-кимчи</span><span class="row-price">190 ₽</span></div><p class="row-desc">Курица, кимчи, такуан и соус спайси</p></li><li><div class="row-head"><span class="row-name">Морской микс</span><span class="row-price">390 ₽</span></div><p class="row-desc">Лосось, креветка, сливочный сыр, огурец и унаги</p></li><li><div class="row-head"><span class="row-name">Фиш босс</span><span class="row-price">450 ₽</span></div><p class="row-desc">Тунец, лосось, огурец, сливочный сыр и масаго-майо</p></li><li><div class="row-head"><span class="row-name">Эбби спайси</span><span class="row-price">300 ₽</span></div><p class="row-desc">Креветки, огурец, сливочный сыр и кунжут</p></li><li><div class="row-head"><span class="row-name">Токийский угорь</span><span class="row-price">230 ₽</span></div><p class="row-desc">Угорь, сливочный сыр, зелёный лук и соус унаги</p></li><li><div class="row-head"><span class="row-name">Японский язык</span><span class="row-price">250 ₽</span></div><p class="row-desc">Говяжий язык, такуан, огурец и сливочно-чесночный соус</p></li><li><div class="row-head"><span class="row-name">Кореан-веги</span><span class="row-price">370 ₽</span></div><p class="row-desc">Кимчи, морковь по-корейски, спаржа, огурец и ореховый соус</p></li><li><div class="row-head"><span class="row-name">Краб спайси</span><span class="row-price">250 ₽</span></div><p class="row-desc">Снежный краб, масаго-майо, огурец и спайси</p></li><li><div class="row-head"><span class="row-name">Спайси Магуро</span><span class="row-price">290 ₽</span></div><p class="row-desc">Тунец, яичный блинчик, огурец и зелёный лук</p></li><li><div class="row-head"><span class="row-name">Тунец и огурец</span><span class="row-price">290 ₽</span></div><p class="row-desc">С такуаном и творожным сыром</p></li></ul></article><article class="chapter" data-chapter="4"><div class="chapter-photo"><img src="img/y175-1600.webp" srcset="img/y175-480.webp 480w, img/y175-960.webp 960w, img/y175-1600.webp 1600w" sizes="100vw" alt="Кимпаб в разрезе на чёрной тарелке" width="2500" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">05</span><h3>Кимпаб</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Кимпаб с лососем</span><span class="row-price">590 ₽</span></div><p class="row-desc">Творожный сыр, такуан, огурец, спаржа и имбирь</p></li><li><div class="row-head"><span class="row-name">Кицунэ</span><span class="row-price">390 ₽</span></div><p class="row-desc">Омлет, спаржа, имитация краба, огурец, дайкон и спайси · 200 г</p></li></ul></article><article class="chapter" data-chapter="5"><div class="chapter-photo"><img src="img/y176-1600.webp" srcset="img/y176-480.webp 480w, img/y176-960.webp 960w, img/y176-1600.webp 1600w" sizes="100vw" alt="Роллы и бабл-ти на синем столе" width="2500" height="1875" loading="lazy" decoding="async"></div><span class="chapter-num">06</span><h3>Роллы</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Лосось</span><span class="row-price">470 ₽</span></div></li><li><div class="row-head"><span class="row-name">Тунец</span><span class="row-price">300 ₽</span></div></li><li><div class="row-head"><span class="row-name">Огурец</span><span class="row-price">200 ₽</span></div><p class="row-desc">Ореховый соус и кунжут</p></li><li><div class="row-head"><span class="row-name">Угорь</span><span class="row-price">350 ₽</span></div><p class="row-desc">С творожным сыром</p></li><li><div class="row-head"><span class="row-name">Красные врата</span><span class="row-price">570 ₽</span></div><p class="row-desc">Лосось, творожный сыр и огурец</p></li><li><div class="row-head"><span class="row-name">Курама-ранг</span><span class="row-price">500 ₽</span></div><p class="row-desc">Угорь, яичный блинчик, огурец и соус унаги</p></li><li><div class="row-head"><span class="row-name">Призыв тени</span><span class="row-price">470 ₽</span></div><p class="row-desc">Лосось, тунец, творожный сыр, огурец и стружка тунца</p></li><li><div class="row-head"><span class="row-name">Игрис</span><span class="row-price">630 ₽</span></div><p class="row-desc">Лосось, тунец, угорь, творожный сыр и огурец</p></li><li><div class="row-head"><span class="row-name">Клинок S-ранга</span><span class="row-price">550 ₽</span></div><p class="row-desc">Лосось, угорь, творожный сыр, огурец, тобико и кунжут</p></li><li><div class="row-head"><span class="row-name">Печать монарха</span><span class="row-price">550 ₽</span></div><p class="row-desc">Лосось, креветка, творожный сыр, спайси, огурец и тобико</p></li></ul></article><article class="chapter" data-chapter="6"><div class="chapter-photo"><img src="img/y47-1600.webp" srcset="img/y47-480.webp 480w, img/y47-960.webp 960w, img/y47-1600.webp 1600w" sizes="100vw" alt="Лапша с овощами и зеленью" width="1875" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">07</span><h3>Вок</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Рис с говяжьим языком и терияки</span><span class="row-price">410 ₽</span></div></li><li><div class="row-head"><span class="row-name">Удон с цыплёнком и соусом сладкий чили</span><span class="row-price">390 ₽</span></div></li><li><div class="row-head"><span class="row-name">Чиз вок</span><span class="row-price">390 ₽</span></div><p class="row-desc">Удон, курица, чеддер, арахис и хлопья чили</p></li><li><div class="row-head"><span class="row-name">Яичная лапша с креветками</span><span class="row-price">560 ₽</span></div><p class="row-desc">С овощами, кунжутом и соусом том ям</p></li></ul></article><article class="chapter" data-chapter="7"><div class="chapter-photo"><img src="img/y131-1600.webp" srcset="img/y131-480.webp 480w, img/y131-960.webp 960w, img/y131-1600.webp 1600w" sizes="100vw" alt="Крылышки в глазури на подносе с мангой" width="2500" height="1406" loading="lazy" decoding="async"></div><span class="chapter-num">08</span><h3>Горячие закуски</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Куриные крылья Sweet Chili</span><span class="row-price">510 ₽</span></div><p class="row-desc">С зелёным луком и кунжутом</p></li><li><div class="row-head"><span class="row-name">Крылышки «Шанхай»</span><span class="row-price">490 ₽</span></div><p class="row-desc">С острым перцем чили</p></li><li><div class="row-head"><span class="row-name">Сырные шарики</span><span class="row-price">390 ₽</span></div><p class="row-desc">Моцарелла, чеддер и сырный соус с чили</p></li><li><div class="row-head"><span class="row-name">Торонто-Токио</span><span class="row-price">490 ₽</span></div><p class="row-desc">Батат и картофель фри со свиной грудинкой, масаго-майо и терияки</p></li></ul></article><article class="chapter" data-chapter="8"><div class="chapter-photo"><img src="img/y63-856.webp" srcset="img/y63-480.webp 480w, img/y63-856.webp 856w" sizes="100vw" alt="Капуста кимчи" width="856" height="907" loading="lazy" decoding="async"></div><span class="chapter-num">09</span><h3>Закуски</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Салат «Чука-огурец»</span><span class="row-price">290 ₽</span></div><p class="row-desc">Ореховый соус, арахис и кунжут</p></li><li><div class="row-head"><span class="row-name">Капуста пелюстка в азиатском стиле</span><span class="row-price">100 ₽</span></div></li><li><div class="row-head"><span class="row-name">Чили-огурцы</span><span class="row-price">150 ₽</span></div></li><li><div class="row-head"><span class="row-name">Капуста кимчи</span><span class="row-price">90 ₽</span></div></li><li><div class="row-head"><span class="row-name">Морковь по-корейски</span><span class="row-price">90 ₽</span></div></li><li><div class="row-head"><span class="row-name">Маринованное яйцо</span><span class="row-price">70 ₽</span></div></li><li><div class="row-head"><span class="row-name">Редька такуан</span><span class="row-price">90 ₽</span></div></li><li><div class="row-head"><span class="row-name">Маринованные грибы муэр</span><span class="row-price">100 ₽</span></div></li><li><div class="row-head"><span class="row-name">Яичный блинчик</span><span class="row-price">80 ₽</span></div></li><li><div class="row-head"><span class="row-name">Спаржа</span><span class="row-price">70 ₽</span></div></li></ul></article><article class="chapter" data-chapter="9"><div class="chapter-photo"><img src="img/y537-1600.webp" srcset="img/y537-480.webp 480w, img/y537-960.webp 960w, img/y537-1600.webp 1600w" sizes="100vw" alt="Розовый панна-котик" width="1875" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">10</span><h3>Десерты</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Панна-котик с ванилью</span><span class="row-price">290 ₽</span></div></li><li><div class="row-head"><span class="row-name">Панна-котик с малиной</span><span class="row-price">290 ₽</span></div></li><li><div class="row-head"><span class="row-name">Моти с черникой</span><span class="row-price">250 ₽</span></div></li><li><div class="row-head"><span class="row-name">Моти с манго</span><span class="row-price">250 ₽</span></div></li><li><div class="row-head"><span class="row-name">Шоколадный панна-котик</span><span class="row-price">290 ₽</span></div></li><li><div class="row-head"><span class="row-name">Моти с вишней</span><span class="row-price">250 ₽</span></div></li><li><div class="row-head"><span class="row-name">Моти «Баунти»</span><span class="row-price">250 ₽</span></div></li></ul></article><article class="chapter" data-chapter="10"><div class="chapter-photo"><img src="img/y109-1600.webp" srcset="img/y109-480.webp 480w, img/y109-960.webp 960w, img/y109-1600.webp 1600w" sizes="100vw" alt="Два стакана бабл-ти на фоне неоновой росписи" width="2500" height="2500" loading="lazy" decoding="async"></div><span class="chapter-num">11</span><h3>Бабл-ти</h3><p class="chapter-text">Цены за 500 мл</p><ul class="rows"><li><div class="row-head"><span class="row-name">Безликий</span><span class="row-price">450 ₽</span></div><p class="row-desc">Молоко, какао, черника и тапиока</p></li><li><div class="row-head"><span class="row-name">Яэ Мико</span><span class="row-price">400 ₽</span></div><p class="row-desc">Голубой чай, лайм и джус-боллы</p></li><li><div class="row-head"><span class="row-name">Эхо древней магии</span><span class="row-price">530 ₽</span></div><p class="row-desc">Матча с нотами мёда и сакуры</p></li><li><div class="row-head"><span class="row-name">Цветок вечности</span><span class="row-price">510 ₽</span></div><p class="row-desc">Малина на кокосовой основе</p></li><li><div class="row-head"><span class="row-name">Эспеон</span><span class="row-price">430 ₽</span></div><p class="row-desc">Вишня, клубника, черника и спрайт</p></li><li><div class="row-head"><span class="row-name">Иви</span><span class="row-price">400 ₽</span></div><p class="row-desc">Молоко, цикорий, какао, тапиока и жжёный сахар</p></li><li><div class="row-head"><span class="row-name">Абреон</span><span class="row-price">570 ₽</span></div><p class="row-desc">Эспрессо, лимонный сок, вишнёвое пюре и сироп сакуры</p></li><li><div class="row-head"><span class="row-name">Пинкплафф</span><span class="row-price">495 ₽</span></div><p class="row-desc">Йогурт, персиковая вода и вишнёвое пюре</p></li><li><div class="row-head"><span class="row-name">Пикачу</span><span class="row-price">570 ₽</span></div><p class="row-desc">Базилик, апельсиновый сок и газировка с лимоном</p></li><li><div class="row-head"><span class="row-name">Бульбазавр</span><span class="row-price">560 ₽</span></div><p class="row-desc">Матча, персиковый сироп, чай и лимон</p></li><li><div class="row-head"><span class="row-name">Жжёный сахар</span><span class="row-price">495 ₽</span></div><p class="row-desc">Кофе, какао или матча с молоком и тапиокой</p></li><li><div class="row-head"><span class="row-name">Таро и черника</span><span class="row-price">495 ₽</span></div><p class="row-desc">Молоко, черничное пюре и джус-боллы</p></li><li><div class="row-head"><span class="row-name">Хоу Ту</span><span class="row-price">495 ₽</span></div><p class="row-desc">Зелёный чай с жасмином, спрайт, киви и чиа</p></li><li><div class="row-head"><span class="row-name">Ху Тао</span><span class="row-price">495 ₽</span></div><p class="row-desc">Красный чай, спрайт, маракуйя и арбузный сироп</p></li></ul></article></div>
+</section>
+<section class="band reviews" id="reviews"><div class="wrap review-grid">
+<div><h2>Отзывы гостей</h2><a href="https://yandex.ru/maps/org/91007009066/reviews/">Читать на Яндекс Картах ↗</a></div>
+<iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/91007009066?comments" title="Отзывы о «Курама Рамен» на Яндекс Картах" loading="lazy"></iframe>
+</div></section>
+<section id="visit" class="band"><div class="wrap">
+<h2>Как найти</h2>
+<div class="visit-grid">
+<div><p class="address">Воронеж, ул. Плехановская, 4</p>
+<ul class="hours"><li>Ежедневно 12:00–22:00</li></ul><p class="holidays" hidden>31 декабря и 1 января закрыто. 2 января открыто с 12:00 до 22:00.</p>
+<div class="map-box"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.658027%2C%22lon%22%3A39.204807%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001082584748%2C70000001082584748%22%7D" title="Курама Рамен на карте" loading="lazy"></iframe></div>
+<a class="map-link" href="https://2gis.ru/voronezh/firm/70000001082584748">Открыть в 2ГИС ↗</a>
+<a class="phone" href="tel:+79066795755">+7 (906) 679-57-55</a>
+<div class="actions"><a class="btn primary" href="https://2gis.ru/directions/points/%7C39.204807,51.658027;70000001082584748">Маршрут <span aria-hidden="true">↗</span></a><a class="btn" href="tel:+79066795755">Позвонить</a></div>
+</div>
+<div>
+<div class="entrance"><img src="img/y218-1600.webp" srcset="img/y218-480.webp 480w, img/y218-960.webp 960w, img/y218-1600.webp 1600w" sizes="(max-width:800px) 96vw, 42vw" width="2500" height="1666" alt="Вход под красным козырьком, справа дракон" loading="lazy"><p>Ищите красный козырёк и дракона справа от двери.</p></div>
+<a class="btn primary" href="https://t.me/kuramasupport">Забронировать столик ↗</a><ul class="socials"><li><a href="https://vk.ru/kuramaramen" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/kuramaramen" rel="noopener">Telegram</a></li></ul><ul class="features"><li>Еда навынос</li><li>Можно с собакой</li><li>Кофе с собой</li></ul>
+</div></div></div></section>
+</main>
+<footer class="closing"><div class="wrap foot"><p>Фото из <a href="https://vk.ru/kuramaramen">ВКонтакте</a> и с <a href="https://yandex.ru/maps/org/kurama_ramen/91007009066/">Яндекс Карт</a></p><a href="#top">Наверх ↑</a></div></footer>
+<dialog aria-label="Фотография кафе"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+const strip=document.querySelector('.c-index'),links=[...strip.querySelectorAll('a')];
+chapters.forEach((section,i)=>{
+  section.id=links[i].hash.slice(1);
+  section.querySelector('.chapter-photo').append(section.querySelector('.chapter-num'));
+});
+const gallery=document.querySelector('.gallery');
+const reel=document.createElement('div'),panels=document.createElement('div');
+reel.className='reel';
+panels.className='panels';
+gallery.before(reel);
+reel.append(panels);
+panels.append(...[...gallery.children].slice(0,3));
+const [,fox,wall]=panels.children;
+panels.insertAdjacentHTML('beforeend','<div class="draft" aria-hidden="true"><svg viewBox="0 0 170 150"><use href="#fox"/></svg></div><div class="burst" aria-hidden="true"><svg viewBox="0 0 120 36"><use href="#coil"/></svg></div>');
+panels.querySelector('img').sizes='(min-width:801px) max(65vw,120vh), 110vw';
+document.body.classList.add('ready');
+const motion=matchMedia('(prefers-reduced-motion:no-preference)');
+const clamp=n=>Math.min(1,Math.max(0,n));
+let current=-1,queued=false,offsets=[],start,end,last=-1;
+function paint(){
+  queued=false;
+  const i=Math.max(0,offsets.findLastIndex(y=>y<=scrollY));
+  if(i!==current){
+    links[current]?.removeAttribute('aria-current');
+    current=i;
+    const link=links[i];
+    link.setAttribute('aria-current','location');
+    strip.scrollLeft=link.offsetLeft-(strip.clientWidth-link.offsetWidth)/2;
+  }
+  if(motion.matches){
+    const t=clamp((scrollY-start)/(end-start));
+    if(t===last)return;
+    last=t;
+    fox.style.transform=(innerWidth<=800?'translateX(':'translateY(')+(-101*(1-clamp(t*2.35)))+'%)';
+    wall.style.transform='translateY('+(101*(1-clamp((t-.5)*2.3)))+'%)';
+  }
+}
+function measure(){
+  reel.classList.toggle('playing',motion.matches);
+  if(!motion.matches)fox.style.transform=wall.style.transform='';
+  const line=strip.offsetHeight+Math.min(innerHeight*.12,96);
+  offsets=chapters.map(c=>c.getBoundingClientRect().top+scrollY-line);
+  start=document.querySelector("#room").getBoundingClientRect().top+scrollY;
+  end=start+innerHeight*.45;
+  links[current]?.removeAttribute('aria-current');
+  current=last=-1;
+  paint();
+}
+new ResizeObserver(measure).observe(document.querySelector('main'));
+motion.addEventListener('change',measure);
+addEventListener('resize',measure);
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(paint)}},{passive:true});
+measure();
+document.querySelector('.holidays').hidden=Date.now()>=Date.parse('2027-01-03T00:00:00+03:00');
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a||!e.detail||e.metaKey||e.ctrlKey||e.shiftKey||!motion.matches)return;
+  const page=a.closest('.lanes')?document.querySelector('.book'):document.querySelector('main');
+  page.animate([{opacity:.18},{opacity:1}],{duration:150,easing:'ease-out'});
+});
+// Карточке 2ГИС вместе с полями и кнопкой закрытия требуется 466 px.
+const map=document.querySelector('.map-frame');
+if(map)new ResizeObserver(([entry])=>{
+  const {width,height}=entry.contentRect;
+  if(!width)return;
+  const scale=Math.min(1,width/466);
+  map.style.width=width/scale+'px';
+  map.style.height=height/scale+'px';
+  map.style.transform='scale('+scale+')';
+}).observe(map.parentElement);
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.g-cell img,.entrance img,.chapter-photo:not(.thumbnail) img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+</script></body></html>

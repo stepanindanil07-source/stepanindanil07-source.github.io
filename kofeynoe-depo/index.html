@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кофейное депо — кофейня в Воронеже</title>
+<meta name="description" content="Кофейное депо в Воронеже. Кофе, чай и десерты на Кривошеина">
+<meta name="theme-color" content="#fff6e6">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+.demo-banner{font:400 12px/1.25 Onest,sans-serif!important;padding:7px!important}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+:focus-visible{outline:3px solid #006bb3;outline-offset:3px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+ul{list-style:none}
+.wrap{width:min(88%,1220px);margin:auto}
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf);font-weight:200 700;font-display:swap}
+:root{--ink:#221f1b;--paper:#fff6e6;--red:#ba291b}
+header,.head,nav,.intro,.row-head,.track,.stops{display:flex;align-items:center;justify-content:space-between}
+header{height:76px;border-bottom:2px solid;font-weight:650}
+nav{gap:32px}
+header a,.btn,.stops a{text-decoration:none}
+.hero,.review-grid,.visit-grid,.story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:24px}
+.hero{padding-block:32px 54px}
+.title{container-type:inline-size}
+h1,h2,h3{font:650 1em/1.1 Oswald,sans-serif;text-transform:uppercase}
+h1{font-size:22.3cqw;letter-spacing:-.03em}
+h1 span{display:flex;align-items:end;justify-content:space-between;color:var(--red);font-size:1.43em;width:fit-content}
+.sign{position:relative}.sign svg{position:absolute;width:24%;right:0;bottom:2.4cqw}
+.cover{height:clamp(510px,47vw,685px);object-position:50% 34%}
+.track{margin:38px 0 22px;gap:14px;font-weight:650;font-size:clamp(18px,1.7vw,26px)}
+.track i{flex:1;background:var(--red);height:3px;position:relative}
+.track i:before,.track i:after{content:'';position:absolute;top:-5px;width:7px;height:7px;border:3px solid var(--red);background:var(--paper);border-radius:50%}
+.track i:after{right:0}
+.intro{gap:10px;flex-wrap:wrap}
+.btn{padding:14px 23px;color:white;background:var(--red);font-weight:650}
+h2{font-size:clamp(46px,6.6vw,102px);letter-spacing:-.03em;margin-bottom:32px}
+.menu{border-top:3px solid;padding-block:54px 72px}
+.head p{max-width:28ch}
+.menu-body{display:grid;grid-template-columns:calc(41.6667% - 14px) 1fr;gap:24px;align-items:start}
+.rail{position:sticky;top:24px}
+.rail img{height:min(54vh,550px);object-position:50% 58%}
+.stops{position:relative;padding-top:51px;isolation:isolate;overflow:clip;overflow-clip-margin:7px}
+.stops:before{content:'';position:absolute;top:48px;left:8%;right:8%;height:3px;background:var(--red)}
+.stops a{position:relative;justify-content:center;min-width:16%;font-size:16px;font-weight:650}
+.stops a:before{content:'';position:absolute;top:-9px;width:10px;height:10px;border:3px solid var(--red);border-radius:50%;background:var(--paper)}
+.runner{position:absolute;left:8%;right:8%;top:3px;pointer-events:none}
+.runner svg{display:block;width:60px;height:44px;margin-left:-30px}
+.chapter{padding-top:18px;scroll-margin-top:12px}
+.chapter+.chapter{margin-top:42px}
+h3{font-size:clamp(30px,3vw,48px);color:var(--red);padding-bottom:18px;border-bottom:2px solid}
+.chapter-num{display:none}
+.rows li{padding:14px 0;border-bottom:1px solid #c9bcaa}
+.row-head{align-items:start;gap:14px;font-weight:650;font-size:clamp(18px,1.55vw,24px)}
+.row-price{white-space:nowrap;font-variant-numeric:tabular-nums}
+.row-desc{color:#594b3d;font-size:16px;margin-top:3px}
+.take{background:#a02114;color:var(--paper);padding:56px 0}
+.story img{height:clamp(370px,36vw,540px)}
+.story p{max-width:32ch;font-size:clamp(19px,2vw,29px)}
+.story a{margin-top:22px}
+.visit,#inside{padding-block:64px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5vw;padding-bottom:7vw}
+.gallery img{aspect-ratio:3/4;height:auto}
+.gallery a,.entrance a{display:block;cursor:zoom-in;overflow:hidden}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;width:100%}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+.reviews,.closing{color:var(--paper);background:var(--ink);padding:56px 0}
+.reviews-frame{border:0;width:100%;height:480px;background:white}
+.visit-grid{align-items:start}
+.visit-address,.visit-phone{font-size:clamp(22px,2.1vw,34px);font-weight:650;letter-spacing:-.04em}
+.hours{margin:8px 0 20px}
+.map-frame{display:block;border:0;width:100%;height:350px}
+.visit-phone{display:flex;width:fit-content}
+.visit-phone{margin:18px 0}
+.actions,.features,.socials{display:flex;justify-content:start;flex-wrap:wrap;gap:10px 18px}
+.actions a+a{color:var(--red);background:transparent;box-shadow:inset 0 0 0 1px}
+.entrance a{max-width:440px}
+.entrance img{height:auto}
+.entrance p,.features{margin:15px 0}
+.features{border-block:1px solid #cdb598;padding-block:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between}.closing{padding:24px 0;font-size:16px}
+.gallery{padding:0}
+@media(min-width:851px){.hero{min-height:calc(100svh - 104px)}.cover{height:max(clamp(510px,47vw,685px),min(64vw,100svh - 190px))}}
+@media(max-width:850px){
+.wrap{width:90%}
+body{font-size:16px}
+header{height:55px}
+header>a,header nav a:nth-child(2){display:none}
+nav{gap:18px}
+.hero,.review-grid,.visit-grid,.story,.menu-body{grid-template-columns:100%;gap:22px}
+.hero{padding:14px 0 32px;gap:16px}
+.track{margin:20px 0 0;font-size:17px}
+.cover{height:clamp(80vw,calc(100svh - 465px),max(80vw,460px));object-position:50% 29%}
+.intro{grid-row:3}
+.hero .title{display:contents}
+h1{font-size:19.95vw}
+.sign svg{bottom:2vw}
+.track{margin:4px 0}
+.hero .cover{grid-row:2}
+.hero .track{grid-row:4}
+.btn{padding:13px 15px}
+.menu,.visit,#inside,.take,.reviews{padding-block:38px}
+.head{display:block}
+h2{margin-bottom:18px}
+.rail{display:contents}
+.rail img{height:min(67vw,360px);margin-top:20px;object-position:center 55%}
+.stops{position:sticky;top:0;background:var(--paper);z-index:2;border-bottom:1px solid}
+.chapter{scroll-margin-top:96px}
+.menu-body{gap:4px}
+.stops a{font-size:15px}
+.row-head{font-size:16px;gap:8px}
+.row-desc{font-size:15px}
+.story img{height:85vw}
+.gallery{gap:6px;grid-template-columns:1fr 1fr}
+.entrance a{max-width:none}
+.reviews-frame{height:440px}
+}
+@media(max-width:365px){.cover{height:clamp(69vw,calc(100svh - 405px),100vw)}.intro,.btn{font-size:14px}.btn{padding-inline:12px}.row-head{flex-wrap:wrap}.actions{gap:8px}}
+@media(hover:hover){a:hover{text-decoration:underline}.btn:hover{background:#841f12;color:white}.gallery a:hover img{transform:scale(1.035)}}
+@media(prefers-reduced-motion:no-preference){
+h1{animation:appear .38s ease-out both}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}}
+.sign svg{animation:arrive .65s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arrive{from{opacity:0;transform:translateX(-25%)}}
+.btn,.gallery img{transition:transform .2s ease-out}
+.btn:active{transform:scale(.97)}
+.sheet:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.3}}
+}
+</style><meta name="robots" content="noindex,nofollow"></head><body id="top"><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="car" viewBox="0 0 180 128">
+<g fill="none" stroke="#221f1b" stroke-width="4" stroke-linejoin="round"><path d="M66 35 99 20 65 6h48M3 125h174"/><path fill="#221f1b" d="M22 98h135v12H22z"/><circle cx="40" cy="112" r="10"/><circle cx="138" cy="112" r="10"/>
+<path fill="#ba291b" d="M8 47Q8 34 22 34h135q14 0 14 14v56H8Z"/><path fill="#fff6e6" d="M8 46h163v35H8z"/>
+<path stroke="#fff6e6" d="M10 89h158"/>
+<path fill="#221f1b" d="M16 53h15v21H16zm49 0h18v21H65zm26 0h18v21H91zm26 0h15v21h-15zM40 53h16v50H40zm100 0h15v50h-15z"/>
+<path stroke="#fff6e6" stroke-width="2" d="M48 54v47m100-47v47"/><circle fill="#fff6e6" cx="169" cy="91" r="6"/></g></symbol></svg>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="wrap nav"><span>Воронеж</span><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#inside">Внутри</a><a href="#visit">Как найти</a></nav><a href="tel:+79204185103">+7 (920) 418-51-03</a></header>
+<main>
+<section><div class="hero wrap"><div class="title hero-text">
+<div class="sign"><h1>Кофейное <span>депо</span></h1><svg aria-hidden="true" viewBox="0 0 180 128"><use href="#car"/></svg></div>
+<div class="track">Кофе<i></i>Чай<i></i>Десерты</div>
+<div class="intro">ул. Кривошеина, 13/2 <a class="btn" href="#menu">К меню ↓</a></div></div>
+<img class="cover" src="img/tram-1600.webp" srcset="img/tram-480.webp 480w, img/tram-960.webp 960w, img/tram-1600.webp 1600w" sizes="(max-width:850px) 90vw, 44vw" width="3024" height="4032" alt="Красный трамвай на стене кофейни" fetchpriority="high"></div></section>
+<section class="sheet" id="menu"><div class="menu wrap"><div class="head"><h2>Меню</h2><p>Цены могли измениться. Уточните их по телефону.</p></div>
+<div class="menu-body"><div class="rail">
+<img src="img/bear-1600.webp" srcset="img/bear-480.webp 480w, img/bear-960.webp 960w, img/bear-1600.webp 1600w" sizes="(max-width:850px) 90vw, 40vw" width="3024" height="4032" alt="Медвежонок на молочной пене" loading="lazy">
+<nav class="stops" aria-label="Напитки"><a href="#coffee">Кофе</a><a href="#cold">Холодные</a><a href="#tea">Чай</a><div class="runner"><svg aria-hidden="true" viewBox="0 0 180 128"><use href="#car"/></svg></div></nav></div>
+<div class="selection"><article class="chapter" data-chapter="0"><span class="chapter-num">01</span><h3>Кофе</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Эспрессо</span><span class="row-price">150 ₽</span></div><p class="row-desc">30 мл</p></li><li><div class="row-head"><span class="row-name">Американо</span><span class="row-price">170 / 190 / 220 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li><li><div class="row-head"><span class="row-name">Капучино</span><span class="row-price">190 / 230 / 250 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li><li><div class="row-head"><span class="row-name">Латте</span><span class="row-price">200 / 240 / 260 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li><li><div class="row-head"><span class="row-name">Медовый латте</span><span class="row-price">200 / 230 / 250 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li><li><div class="row-head"><span class="row-name">Флэт уайт</span><span class="row-price">230 ₽</span></div><p class="row-desc">250 мл</p></li><li><div class="row-head"><span class="row-name">Раф</span><span class="row-price">240 / 330 / 350 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li></ul></article><article class="chapter" data-chapter="1"><span class="chapter-num">02</span><h3>Холодные напитки</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Айс-латте</span><span class="row-price">290 / 330 ₽</span></div><p class="row-desc">300 / 400 мл</p></li><li><div class="row-head"><span class="row-name">Айс-латте «Малина и фисташка»</span><span class="row-price">310 / 350 ₽</span></div><p class="row-desc">300 / 400 мл</p></li><li><div class="row-head"><span class="row-name">Эспрессо-тоник</span><span class="row-price">320 / 360 ₽</span></div><p class="row-desc">300 / 400 мл</p></li><li><div class="row-head"><span class="row-name">Бамбл</span><span class="row-price">330 / 380 ₽</span></div><p class="row-desc">300 / 400 мл</p></li><li><div class="row-head"><span class="row-name">Бабл-ти</span><span class="row-price">390 ₽</span></div><p class="row-desc">500 мл</p></li><li><div class="row-head"><span class="row-name">Лимонад</span><span class="row-price">300 ₽</span></div><p class="row-desc">500 мл · Грейпфрут и бузина, базилик и лимон, пина колада, малина и мята, манго и маракуйя</p></li></ul></article><article class="chapter" data-chapter="2"><span class="chapter-num">03</span><h3>Чай и какао</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Листовой чай</span><span class="row-price">130 / 150 ₽</span></div><p class="row-desc">350 / 450 мл · Чёрный, зелёный, ягодный или гречишный</p></li><li><div class="row-head"><span class="row-name">Облепиха и апельсин</span><span class="row-price">250 ₽</span></div><p class="row-desc">350 мл</p></li><li><div class="row-head"><span class="row-name">Малина и клубника</span><span class="row-price">250 ₽</span></div><p class="row-desc">350 мл</p></li><li><div class="row-head"><span class="row-name">Яблоко, лайм и мята</span><span class="row-price">250 ₽</span></div><p class="row-desc">350 мл</p></li><li><div class="row-head"><span class="row-name">Хвойная ежевика</span><span class="row-price">250 ₽</span></div><p class="row-desc">350 мл</p></li><li><div class="row-head"><span class="row-name">Молочный чай масала</span><span class="row-price">230 ₽</span></div><p class="row-desc">350 мл</p></li><li><div class="row-head"><span class="row-name">Какао</span><span class="row-price">190 / 250 / 300 ₽</span></div><p class="row-desc">250 / 350 / 450 мл</p></li><li><div class="row-head"><span class="row-name">Горячий шоколад</span><span class="row-price">300 ₽</span></div><p class="row-desc">250 мл</p></li></ul></article></div></div></div></section>
+<section class="take"><div class="wrap story">
+<img src="img/park-1600.webp" srcset="img/park-480.webp 480w, img/park-960.webp 960w, img/park-1600.webp 1600w" sizes="(max-width:850px) 90vw, 45vw" width="3468" height="4624" alt="Красный стакан кофе на прогулке" loading="lazy">
+<div><h2>С собой</h2><p>Кофе и десерт можно взять с собой. Позвоните в кофейню, чтобы узнать, что сегодня на витрине.</p><a href="tel:+79204185103">+7 (920) 418-51-03</a></div></div></section>
+<section class="sheet" id="inside"><div class="wrap"><h2>Внутри депо</h2><div class="gallery"><div class="g-cell"><img src="img/window-1600.webp" srcset="img/window-480.webp 480w, img/window-960.webp 960w, img/window-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Стол у окна с видом на улицу" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/dessert-1600.webp" srcset="img/dessert-480.webp 480w, img/dessert-960.webp 960w, img/dessert-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Ягодные пирожные в витрине" width="3213" height="5712" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/counter-1600.webp" srcset="img/counter-480.webp 480w, img/counter-960.webp 960w, img/counter-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Кофейная стойка и витрина на фоне трамвая" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/machine-1600.webp" srcset="img/machine-480.webp 480w, img/machine-960.webp 960w, img/machine-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Кофемашина с красными стаканами" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/chairs-1600.webp" srcset="img/chairs-480.webp 480w, img/chairs-960.webp 960w, img/chairs-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Два кресла у круглого столика и надпись на стене" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/foam-960.webp" srcset="img/foam-480.webp 480w, img/foam-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Рисунок на кофе у барной стойки" width="960" height="1280" loading="lazy" decoding="async"></div></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Отзывы</h2>
+      <a href="https://yandex.ru/maps/org/48141776361/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/48141776361?comments" title="Отзывы о «Кофейное депо» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, ул. Кривошеина, 13/2</p>
+        <ul class="hours"><li>Пн–Пт 08:00–21:00</li><li>Сб–Вс 09:00–22:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.642305%2C%22lon%22%3A39.149411%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001079213777%2C70000001079213777%22%7D" title="Кофейное депо на карте" loading="lazy"></iframe>
+        <a class="visit-phone" href="tel:+79204185103">+7 (920) 418-51-03</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://2gis.ru/voronezh/firm/70000001079213777">Карта 2ГИС <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79204185103">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/porch-1600.webp" srcset="img/porch-480.webp 480w, img/porch-960.webp 960w, img/porch-1600.webp 1600w" sizes="(max-width:850px) 90vw, 440px" width="3024" height="4032" alt="Красная дверь между светлыми кирпичными колоннами под вывеской «Кофейня»" loading="lazy">        <p>Вход со стороны дороги, на первом этаже ЖК «Трамвай желаний». Ищите красную дверь между светлыми кирпичными колоннами.</p></div>
+        <ul class="features"><li>Можно с животными</li><li>Оплата картой и по QR-коду</li><li>Есть пандус</li></ul>
+        <ul class="socials"><li><a href="https://vk.ru/depo_coffe" rel="noopener">ВКонтакте</a></li><li><a href="https://t.me/depo_coffee" rel="noopener">Telegram</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<a href="#top">Наверх ↑</a><p>Фото с <a href="https://yandex.ru/maps/org/kofeynoye_depo/48141776361/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото кофейни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+const chapters=[...document.querySelectorAll('.chapter')];
+const runner=document.querySelector('.runner');
+document.querySelectorAll('.stops a').forEach((a,i)=>{
+  chapters[i].id=a.hash.slice(1);
+  chapters[i].classList.add('sheet');
+});
+function positionCar(){
+  const [a,b,c]=chapters.map(el=>el.getBoundingClientRect().top);
+  const mark=parseFloat(getComputedStyle(chapters[0]).scrollMarginTop);
+  const progress=mark<b?(mark-a)/(b-a):1+(mark-b)/(c-b);
+  runner.style.transform=motion.matches?'none':'translateX('+Math.min(100,Math.max(0,progress*50))+'%)';
+}
+addEventListener('scroll',positionCar,{passive:true});
+addEventListener('resize',positionCar);
+motion.addEventListener('change',positionCar);
+positionCar();
+</script></body></html>

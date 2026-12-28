@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Моя Анечка — кондитерская в Воронеже</title>
+<meta name="description" content="Моя Анечка — кофейня-кондитерская в Воронеже. Фигурные десерты и кофе на Плехановской, 43">
+<meta name="theme-color" content="#ffd4e1">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="page-kind" content="place">
+<style>
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:500 18px/1.45 Onest,Arial,sans-serif}
+.demo-banner{font:400 12px/1.25 Onest,sans-serif!important;padding:7px!important}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+:focus-visible{outline:3px solid #006bb3;outline-offset:3px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip-link{position:absolute;top:-150px;background:white;padding:10px;z-index:5}
+.skip-link:focus{top:0}
+ul{list-style:none}
+.wrap{width:min(88%,1220px);margin:auto}
+.topline,nav,.address,.actions{display:flex;align-items:center;justify-content:space-between;font-weight:650}
+.topline{height:78px}
+nav,.actions{gap:26px}
+nav a,.btn,.visit-phone{text-decoration:none}
+.chapter,.review-grid,.visit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:7%}
+.gallery a,.entrance a{display:block;cursor:zoom-in;overflow:hidden}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;padding:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#180f0ce6}
+dialog img{width:auto;height:auto;max-height:76svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 14px;gap:12px;font-size:16px;width:100%}
+dialog button{background:none;color:inherit;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px;cursor:pointer}
+body:has(dialog[open]){overflow:hidden}
+.reviews,.closing{color:var(--paper);background:var(--ink);padding:56px 0}
+.reviews-frame{border:0;width:100%;height:480px;background:white}
+.visit-grid{align-items:start}
+.visit-address,.visit-phone{font-size:clamp(22px,2.1vw,34px);font-weight:650;letter-spacing:-.04em}
+.hours{margin:8px 0 20px}
+.map-frame{display:block;border:0;width:100%;height:350px}
+.map-link,.visit-phone{display:flex;width:fit-content}
+.visit-phone{margin:18px 0}
+.actions,.features,.socials{display:flex;justify-content:start;flex-wrap:wrap;gap:10px 18px}
+.actions .btn+.btn{color:var(--red);background:transparent;box-shadow:inset 0 0 0 1px}
+.entrance a{max-width:396px}
+.entrance img{height:auto;object-fit:contain}
+.entrance p,.features{margin:15px 0}
+.features{border-block:1px solid #cdb598;padding-block:14px}
+.closing{padding:24px 0;font-size:16px}
+header,.cover,.visit{background:var(--pink)}
+.topline{border-bottom:1px solid #a90d4066}
+.phone{text-decoration:none}
+:root{--ink:#421931;--red:#a01351;--paper:#fffaf4;--pink:#ffdeea;--gap:clamp(16px,3vw,48px);--serif:Lora,Georgia,serif}
+body{font-weight:450}
+h2,h3,.dessert{font:500 clamp(42px,5.6vw,84px)/1.08 var(--serif);letter-spacing:-.045em;text-wrap:balance}
+h2{margin-bottom:24px}
+h3{font-size:clamp(32px,3.5vw,52px);margin-bottom:24px}
+.btn,button{font:600 17px Onest,sans-serif;cursor:pointer}
+.btn{background:var(--red);color:white;min-height:50px;padding:12px 24px;border-radius:32px;justify-content:center}
+.scene{height:175svh;background:var(--pink)}
+.stage{position:sticky;top:0;display:grid;align-items:center;min-height:calc(100svh - 106px);padding:36px 0 56px;grid-template-columns:46% 50%;gap:4%;text-align:center}
+h1{width:min(100%,48svh);margin:auto;aspect-ratio:1.23;overflow:hidden;mix-blend-mode:multiply;position:relative}
+h1 img{position:absolute;height:auto;width:142%;left:-21%;top:-36%}
+.intro{background:var(--pink)}.intro p{font-size:clamp(18px,1.7vw,25px);text-wrap:balance;margin:24px auto;max-width:22em}
+.plate{width:min(90%,60svh);aspect-ratio:1;position:relative;margin:0 auto 32px;border-radius:50%;background:var(--paper);outline:2px solid #d87c99;outline-offset:-10px;padding:5%}
+
+.plate img{position:absolute;inset:6%;width:88%;height:88%;border-radius:50%;object-position:center 42%}
+.rim{position:absolute;inset:-5%;width:110%;height:110%;fill:none;stroke:var(--paper);stroke-width:6;stroke-linecap:round;stroke-dasharray:.1 7.5}
+.spoon{position:absolute;width:18%;right:4%;top:3%;transform:rotate(17deg);transform-origin:50% 80%;filter:drop-shadow(2px 4px 3px #61332433)}
+.dessert{font-size:clamp(28px,3vw,48px)}
+#taste{display:block;color:var(--red);background:none;border:0;min-height:44px;margin:auto;text-decoration:underline;text-underline-offset:5px}
+figure p{font-size:16px;margin-top:4px}
+figure p[hidden]{display:block;visibility:hidden}
+
+#menu,.visit,.room{padding-block:clamp(48px,7vw,112px)}
+#menu>p{max-width:38em}
+.jump{display:flex;flex-wrap:wrap;gap:0 24px;margin:20px 0;color:var(--red)}
+.chapter{border-top:1px solid #c294a8;padding:48px 0;align-items:start;grid-template-columns:42% 1fr;gap:8%}
+.chapter-photo{position:sticky;top:8svh;grid-row:1/3;aspect-ratio:4/5;max-height:80svh;width:100%;overflow:hidden}
+.chapter-num{display:none}
+.chapter h3,.chapter ul{grid-column:2}
+.chapter{row-gap:0}
+[data-chapter="2"] img{height:130%;object-position:30% top}
+.rows li{padding:14px 0;border-bottom:1px solid #e6d3d8}
+.row-name{font-weight:650;font-size:21px}
+.row-desc{margin-top:4px}
+.room{background:var(--pink)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.gallery a{aspect-ratio:3/4;position:relative}
+.gallery img{position:absolute;inset:0}
+.gallery a:first-child,.gallery a:nth-child(6){grid-column:span 2;aspect-ratio:auto}
+@media(hover:hover){nav a:hover,.phone:hover{text-decoration:underline}.btn:hover{transform:translateY(-2px)}.gallery a:hover img{transform:scale(1.04)}}
+@media(prefers-reduced-motion:no-preference){
+.plate{animation:land .45s ease-out}
+@keyframes land{from{transform:translateY(12px) rotate(4deg);opacity:.2}}
+.btn,.gallery img,.inside{transition:transform .2s ease-out,opacity .2s ease-out}
+.btn:active{transform:scale(.97)}
+.sheet:target,.chapter:target{animation:paper .15s ease-out}
+@keyframes paper{from{opacity:.3}}
+}
+@media(max-width:800px){
+body{font-size:16px}
+.topline{height:56px;font-size:15px}
+nav{gap:16px}
+.phone{display:none}
+.stage{display:flex;flex-direction:column;justify-content:center;gap:24px;min-height:calc(100svh - 100px);padding:12px 0 32px}
+h1{width:min(70vw,30svh);margin:auto}
+.intro p{margin:8px auto 12px;font-size:17px}
+.btn{font-size:16px;min-height:46px;padding:10px 18px}
+.plate{width:min(70vw,33svh);margin-bottom:20px}
+figure{width:100%}
+.review-grid,.visit-grid,.gallery{grid-template-columns:1fr;gap:24px}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gallery a:first-child,.gallery a:nth-child(6){aspect-ratio:3/2}
+.chapter{display:block;padding:36px 0}
+.chapter-photo{position:relative;top:auto;aspect-ratio:6/5;margin-bottom:24px}
+.row-name{font-size:19px}
+.actions{gap:8px}
+.jump{gap:0 16px}
+}
+@media(max-width:460px){.topline{justify-content:center}.topline>span{display:none}nav{width:100%;justify-content:space-between}}
+@media(prefers-reduced-motion:reduce),(max-height:699px){.scene{height:auto}.stage,.chapter-photo{position:relative;top:0}}
+@media(max-height:700px) and (max-width:800px){.stage{gap:16px}.plate{width:min(64vw,30svh)}h1{width:26svh}.intro p{font-size:16px}.topline{height:48px}}
+</style><meta name="robots" content="noindex,nofollow"></head><body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<a class="skip-link" href="#menu">К меню</a>
+<header class="nav"><div class="topline wrap"><span>Воронеж</span><nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#room">Кофейня</a><a href="#visit">Как найти</a></nav><a class="phone" href="tel:+79191857100">+7 (919) 185-71-00</a></div></header>
+<main>
+<section class="scene">
+<div class="stage wrap">
+<div class="intro">
+<h1><img src="img/anya-480.webp" srcset="img/anya-480.webp 480w, img/anya-883.webp 883w" sizes="(max-width:800px) 100vw, 55vw" alt="Моя Анечка · кондитерская"></h1>
+<p>Фигурные десерты и кофе<br>на Плехановской, 43</p>
+<a class="btn" href="#menu">Выбрать десерт</a>
+</div>
+<figure>
+<div class="plate">
+<svg class="rim" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" pathLength="288.8"/></svg>
+<img src="img/pig-1600.webp" srcset="img/pig-480.webp 480w, img/pig-960.webp 960w, img/pig-1600.webp 1600w" sizes="(max-width:800px) 72vw, 42vw" alt="Розовый поросёнок на тарелке" fetchpriority="high">
+<img class="inside" src="img/cherry-1600.webp" srcset="img/cherry-480.webp 480w, img/cherry-960.webp 960w, img/cherry-1600.webp 1600w" sizes="(max-width:800px) 72vw, 42vw" alt="Вишнёвая начинка под розовой глазурью" style="opacity:0" aria-hidden="true">
+<svg class="spoon" viewBox="0 0 84 390" aria-hidden="true">
+<defs><linearGradient id="gold"><stop stop-color="#80502a"/><stop offset=".18" stop-color="#ffdf91"/><stop offset=".4" stop-color="#fff3cf"/><stop offset=".76" stop-color="#bd7734"/><stop offset="1" stop-color="#ffde8d"/></linearGradient></defs>
+<path fill="url(#gold)" stroke="#aa7037" d="M37 118C-20 99 0 2 42 2S104 99 47 118Q46 251 56 356C60 397 24 397 28 356Q38 251 37 118Z"/>
+<ellipse cx="42" cy="61" rx="33" ry="50" fill="url(#gold)" transform="rotate(165 42 61)"/>
+</svg></div>
+<figcaption><div class="dessert">Поросёнок</div>
+<button type="button" id="taste" aria-controls="filling" aria-expanded="false">Что внутри?</button>
+<p id="filling" hidden>Мусс с корицей, вишня и бисквит</p></figcaption></figure>
+</div></section>
+<section class="wrap sheet" id="menu"><h2>Меню</h2>
+<p>Что сегодня на витрине и сколько стоит десерт, подскажут <a href="tel:+79191857100">по телефону</a> или <a href="https://vk.ru/my_anechka">в ВК</a>.</p>
+<div class="jump"></div>
+<article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/frog-1600.webp" srcset="img/frog-480.webp 480w, img/frog-960.webp 960w, img/frog-1600.webp 1600w" sizes="100vw" alt="Лягушка с золотой лопаткой" width="4284" height="5712" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Зверята и герои</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Поросёнок</span></div><p class="row-desc">Мусс с корицей, вишня и бисквит</p></li><li><div class="row-head"><span class="row-name">Лягушка</span></div><p class="row-desc">Ванильный мусс, ежевика и бисквит</p></li><li><div class="row-head"><span class="row-name">Барашек</span></div><p class="row-desc">Ванильный мусс, клубника и бисквит</p></li><li><div class="row-head"><span class="row-name">Грут</span></div><p class="row-desc">Шоколадный мусс, банан и бисквит</p></li><li><div class="row-head"><span class="row-name">Парочка мишек</span></div><p class="row-desc">У обоих внутри черника и бисквит. У одного ванильный мусс, у другого шоколадный</p></li><li><div class="row-head"><span class="row-name">Мишка с сердцем «Киндер Кантри»</span></div><p class="row-desc">Мусс из молочного шоколада, воздушный рис, белый шоколад и сгущённое молоко</p></li><li><div class="row-head"><span class="row-name">Птица</span></div><p class="row-desc">Шоколадный мусс, вишня и бисквит</p></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/case-1600.webp" srcset="img/case-480.webp 480w, img/case-960.webp 960w, img/case-1600.webp 1600w" sizes="100vw" alt="Витрина с фигурными десертами" width="2560" height="1920" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Фрукты и сладости</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Картошка «Инжир»</span></div><p class="row-desc">Бисквит, ганаш, инжир и грецкий орех</p></li><li><div class="row-head"><span class="row-name">Картошка «Персик»</span></div><p class="row-desc">Бисквит, персиковый ганаш и персик</p></li><li><div class="row-head"><span class="row-name">Картошка «Груша»</span></div><p class="row-desc">Бисквит, ганаш и груша</p></li><li><div class="row-head"><span class="row-name">Картошка «Вишня»</span></div><p class="row-desc">Шоколадный бисквит, вишня и ганаш</p></li><li><div class="row-head"><span class="row-name">Картошка «Яблоко»</span></div><p class="row-desc">Бисквит с корицей, яблоко и ганаш</p></li><li><div class="row-head"><span class="row-name">Малина</span></div><p class="row-desc">Малиновый мусс с малиной</p></li><li><div class="row-head"><span class="row-name">Хинкали</span></div><p class="row-desc">Ванильный мусс, ежевика, малина и бисквит</p></li><li><div class="row-head"><span class="row-name">Кофейное зерно</span></div><p class="row-desc">Кофейный мусс и сливочная карамель</p></li><li><div class="row-head"><span class="row-name">Арахис</span></div><p class="row-desc">Кофейный мусс и арахисовая паста</p></li><li><div class="row-head"><span class="row-name">Сыр</span></div><p class="row-desc">Чизкейк со смородиной</p></li><li><div class="row-head"><span class="row-name">Медовик</span></div><p class="row-desc">Медовые коржи, малина и карамельный крем</p></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/penguin-1255.webp" srcset="img/penguin-480.webp 480w, img/penguin-960.webp 960w, img/penguin-1255.webp 1255w" sizes="100vw" alt="Пингвин с голубой макушкой" width="1255" height="1568" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Зимняя витрина</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Пингвин</span></div><p class="row-desc">Карамельный ганаш, брусника и кедровый орех в карамели</p></li><li><div class="row-head"><span class="row-name">Домик</span></div><p class="row-desc">Ванильный мусс, печёное яблоко с корицей и бисквит</p></li><li><div class="row-head"><span class="row-name">Ёлка</span></div><p class="row-desc">Ганаш из тёмного шоколада, смородина и кардамон</p></li><li><div class="row-head"><span class="row-name">Олень</span></div><p class="row-desc">Ванильный мусс, клюква и бисквит</p></li><li><div class="row-head"><span class="row-name">Дед Мороз</span></div><p class="row-desc">Мусс из молочного шоколада, фундук и бисквит</p></li><li><div class="row-head"><span class="row-name">Козёл</span></div><p class="row-desc">Ванильный мусс, манго, маракуйя и бисквит</p></li></ul></article><article class="chapter" data-chapter="3"><div class="chapter-photo"><img src="img/tea-1600.webp" srcset="img/tea-480.webp 480w, img/tea-960.webp 960w, img/tea-1600.webp 1600w" sizes="100vw" alt="Напиток с бантиком и десерт в форме гриба" width="3000" height="4000" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>Напитки</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Кофе</span></div><p class="row-desc">Эспрессо, американо, флэт уайт, макиато, капучино, латте, латте макиато, гляссе, мокко и раф</p></li><li><div class="row-head"><span class="row-name">Капучино в съедобном стакане</span></div></li><li><div class="row-head"><span class="row-name">Кофейный напиток «Мишка»</span></div></li><li><div class="row-head"><span class="row-name">Холодный кофе</span></div><p class="row-desc">Эспрессо со льдом, бамбл с апельсином или вишней</p></li><li><div class="row-head"><span class="row-name">Какао</span></div></li><li><div class="row-head"><span class="row-name">Чай</span></div><p class="row-desc">Облепиховый, «Лондонский туман», «Пряное яблоко», «Таёжный», пряный с вишней, марокканский и авторский</p></li><li><div class="row-head"><span class="row-name">Чайные коктейли</span></div><p class="row-desc">Бабл ти «Анчан», «Нефритовая река», «Розовый улун», «Лунный апельсин» и «Сестрица Мей»</p></li><li><div class="row-head"><span class="row-name">Милкшейки и молочные коктейли</span></div><p class="row-desc">Банан, клубника, ваниль или шоколад</p></li><li><div class="row-head"><span class="row-name">Крейзишейк</span></div><p class="row-desc">Банан, клубника, ваниль или орео</p></li><li><div class="row-head"><span class="row-name">Лимонады</span></div><p class="row-desc">Мятный, апельсиновый, груша с маракуйей и клубника с грейпфрутом</p></li></ul></article>
+<a class="btn" href="https://vk.ru/my_anechka">Уточнить наличие в ВК ↗</a></section>
+<section class="room sheet" id="room"><div class="wrap"><h2>В кофейне</h2><div class="gallery"><img src="img/hall-1600.webp" srcset="img/hall-480.webp 480w, img/hall-960.webp 960w, img/hall-1600.webp 1600w" sizes="(max-width:800px) 90vw, min(46vw, 610px)" alt="Зал с бирюзовыми креслами и тремя зеркалами" width="4032" height="3024" loading="lazy" decoding="async"><img src="img/flower-1600.webp" srcset="img/flower-480.webp 480w, img/flower-960.webp 960w, img/flower-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовый цветок и чайник в форме слона" width="2268" height="4032" loading="lazy" decoding="async"><img src="img/counter-1600.webp" srcset="img/counter-480.webp 480w, img/counter-960.webp 960w, img/counter-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовые цветы над витриной" width="3024" height="4032" loading="lazy" decoding="async"><img src="img/window-1600.webp" srcset="img/window-480.webp 480w, img/window-960.webp 960w, img/window-1600.webp 1600w" sizes="(max-width:800px) 90vw, min(46vw, 610px)" alt="Стол у окна на Плехановскую" width="4032" height="3024" loading="lazy" decoding="async"><img src="img/apple-1600.webp" srcset="img/apple-480.webp 480w, img/apple-960.webp 960w, img/apple-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Десерт в форме яблока рядом с тюльпанами" width="3024" height="4032" loading="lazy" decoding="async"><img src="img/table-1600.webp" srcset="img/table-480.webp 480w, img/table-960.webp 960w, img/table-1600.webp 1600w" sizes="(max-width:800px) 90vw, min(46vw, 610px)" alt="Сервировка у окна с подсвечником, чайником и двумя чашечками" width="4032" height="3024" loading="lazy" decoding="async"><img src="img/divider-957.webp" srcset="img/divider-480.webp 480w, img/divider-957.webp 957w" sizes="(min-width: 900px) 380px, 50vw" alt="Белая решётчатая перегородка с цветами" width="957" height="1278" loading="lazy" decoding="async"><img src="img/cup-1600.webp" srcset="img/cup-480.webp 480w, img/cup-960.webp 960w, img/cup-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Розовая чашка с бантиком на кружевной скатерти" width="3024" height="4032" loading="lazy" decoding="async"><img src="img/bar-1600.webp" srcset="img/bar-480.webp 480w, img/bar-960.webp 960w, img/bar-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Вид от столиков на розовую стойку" width="4284" height="5712" loading="lazy" decoding="async"><img src="img/mushroom-1600.webp" srcset="img/mushroom-480.webp 480w, img/mushroom-960.webp 960w, img/mushroom-1600.webp 1600w" sizes="(min-width: 900px) 380px, 50vw" alt="Шоколадная шляпка гриба" width="4284" height="5712" loading="lazy" decoding="async"></div></div></section>
+<section class="reviews sheet" id="reviews">
+  <div class="wrap review-grid">
+    <div>
+      <h2>Что говорят гости</h2>
+      <a href="https://yandex.ru/maps/org/158630900345/reviews/">Читать на Яндекс Картах <span aria-hidden="true">↗</span></a>
+    </div>
+    <iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/158630900345?comments" title="Отзывы о «Моя Анечка» на Яндекс Картах" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="visit sheet" id="visit">
+  <div class="wrap">
+    <h2>Как нас найти</h2>
+    <div class="visit-grid">
+      <div>
+        <p class="visit-address">Воронеж, Плехановская, 43</p>
+        <ul class="hours"><li>Ежедневно 10:00–21:00</li></ul>
+        <iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A51.671469%2C%22lon%22%3A39.187697%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22voronezh%22%7D%2C%22org%22%3A%2270000001106088860%2C70000001106088860%22%7D" title="Моя Анечка на карте" loading="lazy"></iframe>
+        <a class="map-link" href="https://2gis.ru/voronezh/firm/70000001106088860">Найти в 2ГИС ↗</a>
+        <a class="visit-phone" href="tel:+79191857100">+7 (919) 185-71-00</a>
+        <div class="actions">
+          <a class="btn primary route" href="https://2gis.ru/directions/points/%7C39.187697,51.671469;70000001106088860">Маршрут <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="tel:+79191857100">Позвонить</a>
+        </div>
+      </div>
+      <div class="visit-more">
+<div class="entrance"><img src="img/outside-1600.webp" srcset="img/outside-480.webp 480w, img/outside-960.webp 960w, img/outside-1600.webp 1600w" sizes="(max-width:850px) 90vw, 42vw" width="3060" height="4080" alt="Розовая вывеска «Моя Анечка», витрины и белая дверь справа под козырьком" loading="lazy">        </div>
+        <ul class="features"><li>Кофе с собой</li><li>Можно с собакой</li><li>Wi-Fi</li></ul>
+        <ul class="socials"><li><a href="https://vk.ru/my_anechka" rel="noopener">ВКонтакте</a></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="closing"><div class="wrap foot">
+<p>Фото из <a href="https://vk.ru/my_anechka">ВКонтакте</a> и с <a href="https://yandex.ru/maps/org/moya_anechka/158630900345/">Яндекс Карт</a></p>
+</div></footer>
+<dialog aria-label="Фото кондитерской"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+const jump=document.querySelector('.jump');
+document.querySelectorAll('.chapter').forEach((section,i)=>{
+  section.id='part-'+i;
+  const link=document.createElement('a');
+  link.href='#'+section.id;
+  link.textContent=section.querySelector('h3').textContent;
+  jump.append(link);
+});
+const scene=document.querySelector('.scene'),stage=scene.firstElementChild;
+const inside=stage.querySelector('.inside'),spoon=stage.querySelector('.spoon');
+const taste=document.querySelector('#taste'),filling=document.querySelector('#filling');
+function reveal(open){
+  inside.style.opacity=open?'1':'0';
+  inside.setAttribute('aria-hidden',!open);
+  inside.previousElementSibling.setAttribute('aria-hidden',open);
+  filling.hidden=!open;
+  taste.setAttribute('aria-expanded',open);
+  taste.textContent=open?'Показать целиком':'Что внутри?';
+}
+taste.onclick=()=>reveal(filling.hidden);
+const motion=matchMedia('(prefers-reduced-motion:no-preference) and (min-height:700px)');
+let previous=false,distance,start;
+function measure(){
+  distance=scene.offsetHeight-stage.offsetHeight;
+  start=scene.getBoundingClientRect().top+scrollY;
+  scrollPlate();
+}
+function scrollPlate(){
+  if(!motion.matches||distance<=0){spoon.style.transform='';return}
+  const t=Math.max(0,Math.min(1,(scrollY-start)/distance));
+  const sweep=Math.sin(t*Math.PI);
+  spoon.style.transform='translate('+(-79*sweep)+'%,'+(6*sweep)+'%) rotate('+(17-44*sweep)+'deg)';
+  if(previous!==(t>=.5)){previous=t>=.5;reveal(previous)}
+}
+addEventListener('scroll',scrollPlate,{passive:true});
+new ResizeObserver(measure).observe(stage);
+addEventListener('resize',measure);
+motion.addEventListener('change',measure);
+measure();
+</script></body></html>

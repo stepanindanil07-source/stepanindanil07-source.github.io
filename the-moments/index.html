@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Moments — кофейня и цветочная мастерская в Рязани</title>
+<meta name="description" content="Кофейня и цветочная мастерская. Меню, фотографии зала и контакты. ул. Полонского, 12.">
+<meta name="page-type" content="place">
+<meta name="theme-color" content="#f8cdce">
+<style>
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+@font-face{font-family:Lora;src:url(fonts/lora-cyrillic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Lora;src:url(fonts/lora-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2199}
+:root{--ink:#203865;--paper:#fffbf2;--pink:#f8cdce;--line:#20386547;--font:Onest,Arial,sans-serif;--display:Lora,Georgia,serif;--edge:clamp(20px,5vw,92px);--gap:clamp(36px,6vw,112px);--space:clamp(56px,6vw,112px);--ease:cubic-bezier(.23,1,.32,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 clamp(16px,1.3vw,20px)/1.5 var(--font)}
+a,button{color:inherit;font:inherit;cursor:pointer;text-underline-offset:5px;text-decoration-thickness:1px}
+a{display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+a:active,button:active{transform:scale(.97)}
+img{display:block;width:100%;height:auto;object-fit:cover}
+ul{list-style:none}svg{display:block}.defs{position:absolute}
+.wrap{width:min(100% - var(--edge)*2,1440px);margin:auto}
+.band{padding-block:var(--space)}
+h2,h3{font:500 clamp(44px,5.6vw,92px)/1.1 var(--display);letter-spacing:-.045em;text-wrap:balance}
+h2{margin-bottom:clamp(28px,3vw,56px)}
+h3{font-size:clamp(32px,3.3vw,60px);margin-bottom:24px}
+.top,.top nav,.actions,.foot,.menu-title,.features,.socials{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.top,.foot,.menu-title{justify-content:space-between}
+.top{min-height:72px;font-size:clamp(14px,1.16vw,18px);font-weight:500;gap:8px}
+.top nav{gap:clamp(16px,2.4vw,48px)}
+.top a,.btn,.rail a,.address,.phone{text-decoration:none}
+.location{gap:8px}.mobile-location{display:none}
+@media(min-width:961px){.top{display:grid;grid-template-columns:1fr auto 1fr}.call{justify-self:end}.location{justify-self:start}}
+.hero{display:grid;grid-template-columns:54fr 46fr;background:var(--pink);border-block:1.5px solid}
+.front{display:flex;flex-direction:column;justify-content:space-between;align-items:center;min-height:clamp(500px,min(62vw,100svh - 109px),1080px)}
+.sign{flex:1;display:grid;align-content:center;justify-items:center;text-align:center;padding:32px 0;width:100%;gap:clamp(20px,2vw,40px)}
+h1{width:min(72%,720px);position:relative}h1 span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}h1 svg,.facade{width:100%}
+.sign p{font-size:clamp(18px,1.8vw,32px);letter-spacing:-.035em;font-weight:500}
+.hero{position:relative}.hero-photo{position:absolute;top:0;left:54%;width:46%;height:100%;object-position:50% 68%;border-left:1.5px solid var(--ink)}
+.actions{gap:12px}
+.btn{justify-content:center;gap:16px;border:1.5px solid;border-radius:8px;font-size:clamp(16px,1.2vw,20px);min-height:52px;padding:12px 24px;font-weight:500}
+.primary{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+.primary:focus-visible{outline-color:var(--ink)}
+.menu-title{align-items:baseline;margin-bottom:32px}
+.menu-title h2{margin:0}
+.menu-title a{font-size:16px}
+.rail{display:none;position:sticky;top:0;grid-template-columns:repeat(4,1fr);padding-top:48px;z-index:2;background:var(--paper)}
+.rail.ready{display:grid}.rail a{justify-content:center;font-size:clamp(16px,1.45vw,22px);min-height:52px;border-block:1px solid var(--ink);font-weight:500}
+.rail a[aria-current]{background:var(--pink)}
+.guide{position:absolute;bottom:calc(100% - 48px);width:25%;height:43px;transition:transform .32s var(--ease)}
+.chapter{padding-block:clamp(40px,4.5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:var(--gap);scroll-margin-top:100px;border-bottom:1px solid var(--line)}
+.chapter:last-child{padding-bottom:0;border-bottom:0}
+.chapter-photo{grid-row:1/3;min-height:0;position:relative;min-block-size:min(32vw,520px)}
+.chapter-photo a,.chapter-photo img,.gallery a,.gallery img,.flowers>a,.flowers img{display:block;height:100%;width:100%}
+.chapter-photo img{position:absolute;inset:0;object-position:50% 66%}
+.chapter-num{display:none}
+.row-head{display:flex;gap:20px;align-items:baseline;justify-content:space-between;padding:12px 0;line-height:1.35}
+.rows li+li{border-top:1px solid var(--line)}
+.row-name{text-wrap:pretty}.row-price{white-space:nowrap;font-weight:550;font-variant-numeric:tabular-nums}
+#flowers,footer{background:var(--pink)}
+.trim{width:100%;height:clamp(24px,4vw,70px);fill:none;stroke:currentColor;stroke-width:1.4}
+.flowers,.review-grid,.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.flowers{align-items:center;padding-block:var(--space)}
+.flowers img{max-height:min(42vw,680px)}
+.flowers p{max-width:38ch;margin-bottom:32px;font-size:clamp(18px,1.55vw,26px)}
+.gallery{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:min(21vw,330px)}
+.g-cell{min-height:0;overflow:hidden}
+.g-cell:first-child{grid-area:span 2/span 2}
+.g-cell:nth-child(2){grid-column:span 2}
+.gallery a,.chapter-photo a,.flowers>a,.entrance a{overflow:hidden;cursor:zoom-in;display:block}
+.gallery a:focus-visible,.chapter-photo a:focus-visible,.flowers>a:focus-visible,.entrance a:focus-visible{outline-offset:-6px;outline-color:white}
+.reviews{background:var(--ink);color:var(--paper)}
+.reviews h2{color:var(--pink);margin-bottom:16px}
+.review-grid{grid-template-columns:4fr 6fr}
+iframe{display:block;width:100%;border:0;background:white}
+.reviews-frame{height:480px}
+.visit-grid{grid-template-columns:1.15fr 1fr}
+.visit-grid>div{min-width:0}
+.address,.phone{font-weight:500;font-size:clamp(22px,1.9vw,34px);line-height:1.25;letter-spacing:-.03em}
+.hours{margin:8px 0 20px}
+.map-box{height:352px;overflow:hidden}
+.map-frame{transform-origin:top left;height:100%}
+.phone{margin:16px 0}
+.entrance img{max-height:340px;object-position:50% 30%}
+.entrance p,.features,.foot{font-size:16px}
+.entrance p{margin:12px 0}.features{gap:8px 20px;margin-block:12px}
+.foot{padding-block:20px}
+dialog{margin:auto;background:var(--ink);color:var(--paper);border:0;max-width:94vw;max-height:94svh}
+dialog::backdrop{background:#121c33ed}
+dialog img{width:auto;max-height:74svh;max-width:94vw;margin:auto;object-fit:contain}
+dialog form{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;gap:12px;font-size:16px}
+dialog button{background:none;border:1px solid;border-radius:50%;width:44px;height:44px;flex:none;font-size:28px}
+@media(min-width:761px) and (max-width:960px){.top .call{display:none}.front{min-height:500px}.btn{padding-inline:16px}.visit-grid{gap:24px}}
+@media(max-width:760px){
+ :root{--edge:clamp(16px,5vw,32px);--space:48px}
+ .top{min-height:56px}.top .call,.top .location{display:none}.top nav{width:100%;justify-content:space-between;gap:4px}
+ .hero{display:block}.front{min-height:0}
+ .hero-photo{position:static;width:100%;height:116vw;max-height:730px;border:0;border-top:1px solid var(--ink)}
+ .mobile-location{display:inline-flex;font-size:15px;text-decoration:none}.sign{gap:12px;padding:16px 0 20px}.sign .actions{margin-top:-4px}.sign p{font-size:clamp(16px,4.9vw,24px)}
+ h1{width:min(73%,360px)}
+ .btn{min-height:48px;padding:10px 16px;gap:12px}
+ .menu-title{display:block;margin-bottom:0}.menu-title a{font-size:14px}
+ .rail{margin-inline:calc(-1 * var(--edge));padding-top:36px}
+ .guide{height:32px;bottom:calc(100% - 36px)}
+ .rail a{min-height:44px;font-size:clamp(13px,3.7vw,17px)}
+ .chapter{display:block;padding-block:32px;scroll-margin-top:80px}
+ .chapter-photo{margin-bottom:20px;aspect-ratio:1.58}
+ .chapter:first-child img{object-position:50% 75%}.chapter:nth-child(3) img{object-position:50% 84%}
+ h3{margin-bottom:12px}.row-head{gap:12px}
+ .flowers,.visit-grid,.review-grid{grid-template-columns:1fr;gap:24px}
+ .flowers{padding-block:40px}.flowers div{grid-row:1}
+ .flowers img{max-height:105vw}.flowers p{margin-bottom:20px}
+ .flowers h2{margin-bottom:16px}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:51vw;gap:8px}
+ .g-cell:first-child{grid-row:span 2}
+ .map-box{height:320px}.foot{gap:8px;font-size:14px}
+}
+@media(max-width:500px){.map-box{margin-inline:calc(-1 * var(--edge))}}
+@media(max-width:360px){.btn{font-size:15px;gap:8px;padding-inline:12px}.top{font-size:13px}.address{font-size:20px}}
+@media(hover:hover) and (pointer:fine){
+ a:hover{text-decoration:underline}.btn:hover,.rail a:hover{text-decoration:none;background:var(--ink);color:var(--paper)}
+ .primary:hover{background:#355689}
+ .gallery a:hover img,.flowers a:hover img,.chapter-photo a:hover img,.entrance a:hover img{transform:scale(1.025)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .sign{animation:appear .5s var(--ease)}
+ @keyframes appear{from{opacity:0;transform:translateY(12px)}}
+ :target:not(.chapter),.chapter:target .rows{animation:sheet .15s ease-out}
+ @keyframes sheet{from{opacity:.35}}
+ a,button{transition:transform .16s var(--ease)}a img{transition:transform .28s var(--ease)}
+}
+@media(prefers-reduced-motion:reduce){.guide{transition:none}a:active,button:active,a:hover img{transform:none!important}}
+</style><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Демо-концепт, не официальный сайт"><meta property="og:url" content="https://stepanindanil07-source.github.io/the-moments/"><meta property="og:title" content="The Moments — Рязань"><meta property="og:description" content="The Moments — кофейня и цветочная мастерская в Рязани. Кофейня и цветочная мастерская."><meta property="og:image" content="https://stepanindanil07-source.github.io/the-moments/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="robots" content="noindex,nofollow"></head>
+<body><div class="demo-banner" role="note" style="background:#fff3cd;color:#664d03;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center">Демо-концепт, не официальный сайт, удалим по первой просьбе</div>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+<defs>
+<g id="cat" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="var(--paper)">
+<path d="M5 18Q3 10 5 3l7 6 6-1 6-7 2 17c13-2 21 5 21 16 0 13-9 19-25 17l-15 1c-6 0-5-5-4-10Z"/>
+<path d="M5 3l7 6 6-1 6-7 1 11-7 3-5-4-4 5-5-1ZM27 18c13-2 19 6 20 15-12-2-17-7-20-15Z" fill="currentColor"/>
+<path d="M11 18l1 1 2-1M7 41 6 51m10-13-3 13m9-14c-2 6-4 12-6 14m6 0c11-1 18 2 21-10 2-10-10-11-11-4-1 4 5 6 6 2" fill="none"/>
+</g>
+<g id="light" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+<path d="M0 5q0-7 5-4M-11 19 0 39l11-20Z M-11 19H11Q10 10 0 6q-8 3-11 13ZM0 39v5M-4 18l4 21 4-21"/><path fill="currentColor" d="M-11 18 0 6l11 12Zm10 21h2l-1 5Z"/>
+</g>
+<g id="panes" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+<path d="M0 109V9Q57-9 114 9v100ZM6 103V14Q57-1 108 14v89ZM6 42h102M6 73h102M40 8v95M74 8v95M-4 110v5h122v-5Z"/>
+</g>
+<g id="bloom" fill="var(--pink)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+<path d="M0 0Q-16-3-10-10q4-5 10 2 0-11 8-8 6 3 0 11 12-4 10 4-2 6-11 3 8 9 0 11-6 2-7-9-5 10-10 4-4-6 10-8Z"/><circle cx="3" cy="-1" r="2" fill="currentColor"/>
+</g>
+<g id="house" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path id="cornice" d="M-5 23H78Q144-1 210 23H234Q300-1 366 23H390Q456-1 522 23H605"/>
+<use href="#cornice" y="6"/>
+<path d="M34 151V40h24v111m484 0V40h24v111M222 151V42h24v109m108 0V42h24v109M254 151V41q46-14 92 0v110M261 151V46q39-12 78 0v105M265 96v13M-4 151h608"/>
+<use href="#panes" x="85" y="32"/><use href="#panes" x="401" y="32"/>
+<use href="#light" x="234" y="56"/><use href="#light" x="366" y="56"/>
+<g transform="translate(166 122)">
+<path d="M0 12Q-10-23-33-36m31 48q5-34 25-42M-2 3Q-2-30 3-46M-9-4q-18-22-35-9Q-19 0-9-4M2-16q19-19 16-28Q4-40 2-16M3 0Q13-18 37-12 20-1 3 0" fill="var(--pink)"/>
+<use href="#bloom" transform="translate(-32,-32) scale(.8)"/><use href="#bloom" transform="translate(1,-43) scale(.8)"/><use href="#bloom" transform="translate(24,-28) scale(.67)"/>
+<path d="M-18 3h34l-5 22h-23ZM-18 8H16" fill="var(--paper)"/>
+</g>
+<use href="#cat" transform="translate(275 97)"/>
+<path d="M415 125h82v6h-82Zm4 7v18m73-18v18m-70-25-3-25h72l-3 25m-68-15h70m-36 0v15" fill="var(--pink)"/>
+</g>
+</defs></svg>
+<header class="nav" id="top"><div class="top wrap">
+<a class="location" href="#visit"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg>Рязань, ул. Полонского, 12</a>
+<nav aria-label="Разделы"><a href="#menu">Меню</a><a href="#flowers">Цветы</a><a href="#room">В кофейне</a><a href="#visit">Как найти</a></nav>
+<a class="call" href="tel:+79009640424">+7 (900) 964-04-24</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="front">
+<div class="sign">
+<h1><span>The Moments</span>
+<svg aria-hidden="true" viewBox="-7 2 500 258" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="10.8" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-13 255 114)">
+<path d="M209 65c-3 15-24 13-21-5 4-24 26-28 48-23 27 6 46 12 57 1 11-13-5-23-18-8-7 8-11 20-16 30l-18 37m-9-56-20 41c-9 19-17 24-27 21-5-1-8-6-9-12"/>
+<path d="M244 91c15-25 34-36 37-25 2 7-14 23-6 28 7 6 24-12 30-19m-4 5c33 8 42-23 22-20-17 2-32 31-14 36 15 5 35-8 43-20"/>
+<path d="M46 151c-13 9-27 1-20-15 5-11 19-14 35-11 13 3 21 5 29 3-23 10-33 42-49 57-10 10-24 11-29-2m78-55c-12 18-21 38-25 57 24-31 44-50 67-59-15 15-44 61-25 62 9 1 19-10 24-16"/>
+<path d="M164 151c-14-13-39 17-28 31 12 12 32-13 30-27-1 19 14 15 28 0l-15 30c12-21 30-37 39-35 12 3-1 21-9 35 13-21 32-38 41-35 11 5-10 27-4 34 6 7 21-6 32-19m-4 6c38 3 39-27 19-21-14 4-28 30-12 35 13 5 33-5 54-34l-17 34c13-23 35-40 42-34 7 7-14 29-5 34 9 6 24-9 38-30l14-25-23 45c-8 20 19 18 55-33m-49 8h29"/>
+<path d="M439 142c-1 13 5 19 3 29-2 15-21 22-26 10 5 7 20 8 32 2 12-6 18-14 23-20"/>
+</g></svg>
+</h1>
+<div><p>Кофейня и цветочная мастерская</p><a class="mobile-location" href="#visit">Рязань, ул. Полонского, 12</a></div>
+<div class="actions"><a class="btn primary" href="#menu">Смотреть меню <span aria-hidden="true">↓</span></a><a class="btn" href="#flowers">Букеты <span aria-hidden="true">↓</span></a></div>
+</div>
+<svg class="facade" viewBox="0 0 600 152" aria-hidden="true"><use href="#house"/></svg>
+</div>
+<img class="hero-photo" src="img/y26-1600.webp" srcset="img/y26-480.webp 480w, img/y26-960.webp 960w, img/y26-1600.webp 1600w" sizes="(max-width:760px) 100vw, 48vw" width="3024" height="4032" alt="Розовые розы и чашка кофе на мозаичном столике The Moments" fetchpriority="high">
+</section>
+<section class="wrap band" id="menu">
+<div class="menu-title"><h2>Меню</h2><a href="https://2gis.ru/ryazan/firm/70000001039675852/tab/prices">Цены в 2ГИС от 18 августа 2026 ↗</a></div>
+<nav class="rail" aria-label="Разделы меню">
+<svg class="guide" viewBox="0 0 52 54" aria-hidden="true"><use href="#cat"/></svg>
+<a href="#coffee" aria-current="location">Классика</a><a href="#special">Авторский</a><a href="#tea">Чай</a><a href="#cocoa">Какао</a>
+</nav>
+<div class="chapters"><article class="chapter" data-chapter="0"><div class="chapter-photo"><img src="img/y41-1600.webp" srcset="img/y41-480.webp 480w, img/y41-960.webp 960w, img/y41-1600.webp 1600w" sizes="100vw" alt="Стакан с рисунком кофейни и котом в дверях" width="3072" height="4096" loading="lazy" decoding="async"></div><span class="chapter-num">01</span><h3>Классика</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Фильтр маленький</span><span class="row-price">240 ₽</span></div></li><li><div class="row-head"><span class="row-name">Фильтр большой</span><span class="row-price">290 ₽</span></div></li><li><div class="row-head"><span class="row-name">Харио</span><span class="row-price">350 ₽</span></div></li><li><div class="row-head"><span class="row-name">Двойной эспрессо</span><span class="row-price">240 ₽</span></div></li><li><div class="row-head"><span class="row-name">Капучино маленький</span><span class="row-price">260 ₽</span></div></li><li><div class="row-head"><span class="row-name">Капучино большой</span><span class="row-price">310 ₽</span></div></li><li><div class="row-head"><span class="row-name">Латте</span><span class="row-price">310 ₽</span></div></li><li><div class="row-head"><span class="row-name">Флэт-уайт</span><span class="row-price">260 ₽</span></div></li><li><div class="row-head"><span class="row-name">Эспрессо-сет</span><span class="row-price">300 ₽</span></div></li><li><div class="row-head"><span class="row-name">Австралийский лунго</span><span class="row-price">240 ₽</span></div></li></ul></article><article class="chapter" data-chapter="1"><div class="chapter-photo"><img src="img/y40-960.webp" srcset="img/y40-480.webp 480w, img/y40-960.webp 960w" sizes="100vw" alt="Две чашки на фоне зелёной шторы и круглого зеркала" width="960" height="1280" loading="lazy" decoding="async"></div><span class="chapter-num">02</span><h3>Авторский кофе</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Раф ванильный</span><span class="row-price">400 ₽</span></div></li><li><div class="row-head"><span class="row-name">Раф цитрусовый</span><span class="row-price">400 ₽</span></div></li><li><div class="row-head"><span class="row-name">Смородиновый батч-брю</span><span class="row-price">380 ₽</span></div></li><li><div class="row-head"><span class="row-name">Флэт-уайт «Солёный арахис»</span><span class="row-price">350 ₽</span></div></li><li><div class="row-head"><span class="row-name">Латте «Солёная карамель»</span><span class="row-price">400 ₽</span></div></li><li><div class="row-head"><span class="row-name">Латте «Крем-тирамису»</span><span class="row-price">400 ₽</span></div></li></ul></article><article class="chapter" data-chapter="2"><div class="chapter-photo"><img src="img/y10-1600.webp" srcset="img/y10-480.webp 480w, img/y10-960.webp 960w, img/y10-1600.webp 1600w" sizes="100vw" alt="Заварочный чайник и ромашки на столе у окна" width="2976" height="3968" loading="lazy" decoding="async"></div><span class="chapter-num">03</span><h3>Чай и лимонады</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Маття-латте маленький</span><span class="row-price">270 ₽</span></div></li><li><div class="row-head"><span class="row-name">Маття-латте большой</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Чашка чая</span><span class="row-price">220 ₽</span></div></li><li><div class="row-head"><span class="row-name">Чайник чая</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Апельсиновый пунш</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Лимонад «Смородина и груша»</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Лимонад «Персик и жасмин»</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Бабл-ти «Банановый жемчуг»</span><span class="row-price">420 ₽</span></div></li></ul></article><article class="chapter" data-chapter="3"><div class="chapter-photo"><img src="img/y66-1600.webp" srcset="img/y66-480.webp 480w, img/y66-960.webp 960w, img/y66-1600.webp 1600w" sizes="100vw" alt="Печенье на синих узорчатых тарелках рядом с чашкой" width="3000" height="4000" loading="lazy" decoding="async"></div><span class="chapter-num">04</span><h3>Какао и печенье</h3><ul class="rows"><li><div class="row-head"><span class="row-name">Какао маленький</span><span class="row-price">270 ₽</span></div></li><li><div class="row-head"><span class="row-name">Какао большой</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Какао bean to bar маленький</span><span class="row-price">270 ₽</span></div></li><li><div class="row-head"><span class="row-name">Какао bean to bar большой</span><span class="row-price">320 ₽</span></div></li><li><div class="row-head"><span class="row-name">Какао-шот</span><span class="row-price">280 ₽</span></div></li><li><div class="row-head"><span class="row-name">Кукис шоколадный с морской солью</span><span class="row-price">140 ₽</span></div></li></ul></article></div>
+</section>
+<section id="flowers"><div class="wrap flowers">
+<img src="img/y30-1600.webp" srcset="img/y30-480.webp 480w, img/y30-960.webp 960w, img/y30-1600.webp 1600w" sizes="(max-width:760px) 100vw, 44vw" width="3024" height="4032" alt="Цветочная композиция в белой вазе у зеркала" loading="lazy">
+<div><h2>Букеты</h2><p>На Полонского можно собрать букет за чашкой кофе или заказать цветы с доставкой. Напишите флористу, чтобы узнать, какие цветы есть сегодня.</p>
+<a class="btn primary" href="https://wa.me/79009640424">Написать в WhatsApp <span aria-hidden="true">↗</span></a>
+</div></div></section>
+<section id="room" class="wrap band"><h2>В кофейне</h2><div class="gallery"><div class="g-cell"><img src="img/y58-1600.webp" srcset="img/y58-480.webp 480w, img/y58-960.webp 960w, img/y58-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Зал с кирпичными стенами и столиками у окон" width="3024" height="4032" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y34-1600.webp" srcset="img/y34-480.webp 480w, img/y34-960.webp 960w, img/y34-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Два десерта с ягодами и кофе на столе из мелкой плитки" width="7616" height="5712" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y39-960.webp" srcset="img/y39-480.webp 480w, img/y39-960.webp 960w" sizes="(min-width: 900px) 50vw, 92vw" alt="Круглое зеркало в канатной раме над светлым комодом" width="960" height="1280" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y44-1600.webp" srcset="img/y44-480.webp 480w, img/y44-960.webp 960w, img/y44-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Лебедь на молочной пене в голубой чашке" width="3000" height="4000" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y77-1600.webp" srcset="img/y77-480.webp 480w, img/y77-960.webp 960w, img/y77-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Круассан на фарфоре с синим узором и напиток со льдом" width="2763" height="3684" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y4-800.webp" srcset="img/y4-480.webp 480w, img/y4-800.webp 800w" sizes="(min-width: 900px) 50vw, 92vw" alt="Вид из кофейни на дом напротив" width="800" height="1200" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y70-1600.webp" srcset="img/y70-480.webp 480w, img/y70-960.webp 960w, img/y70-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Две чашки на белой шестиугольной плитке" width="2772" height="3696" loading="lazy" decoding="async"></div><div class="g-cell"><img src="img/y65-1600.webp" srcset="img/y65-480.webp 480w, img/y65-960.webp 960w, img/y65-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 92vw" alt="Ягодный десерт в солнечном свете" width="3000" height="4000" loading="lazy" decoding="async"></div></div></section>
+<section class="band reviews" id="reviews"><div class="wrap review-grid">
+<div><h2>Отзывы гостей</h2><a href="https://yandex.ru/maps/org/9123898678/reviews/">Читать на Яндекс Картах ↗</a></div>
+<iframe class="reviews-frame" src="https://yandex.ru/maps-reviews-widget/9123898678?comments" title="Отзывы о «The Moments» на Яндекс Картах" loading="lazy"></iframe>
+</div></section>
+<section id="visit" class="band"><div class="wrap">
+<h2>Как найти</h2>
+<div class="visit-grid">
+<div><a class="address" href="https://2gis.ru/ryazan/firm/70000001039675852">Рязань, ул. Полонского, 12 ↗</a>
+<ul class="hours"><li>Ежедневно с 09:00 до 21:00</li></ul>
+<div class="map-box"><iframe class="map-frame" src="https://widgets.2gis.com/widget?type=firmsonmap&amp;options=%7B%22pos%22%3A%7B%22lat%22%3A54.62866%2C%22lon%22%3A39.748538%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22ryazan%22%7D%2C%22org%22%3A%2270000001039675852%2C70000001039675852%22%7D" title="The Moments на карте" loading="lazy"></iframe></div>
+<a class="phone" href="tel:+79009640424">+7 (900) 964-04-24</a>
+<div class="actions"><a class="btn primary" href="https://2gis.ru/directions/points/%7C39.748538,54.62866;70000001039675852">Маршрут <span aria-hidden="true">↗</span></a><a class="btn" href="tel:+79009640424">Позвонить</a></div>
+</div>
+<div>
+<div class="entrance"><img src="img/y2-1333.webp" srcset="img/y2-480.webp 480w, img/y2-960.webp 960w, img/y2-1333.webp 1333w" sizes="(max-width:760px) 100vw, 40vw" width="1333" height="1000" alt="Розовый фасад с вывеской «Цветы и кофе» и скамейкой у входа" loading="lazy"><p>Ищите розовый фасад с надписью «Цветы и кофе».</p></div>
+<ul class="socials"><li><a href="https://t.me/the_moments_place" rel="noopener">Канал в Telegram</a></li><li><a href="https://wa.me/79009640424" rel="noopener">WhatsApp</a></li></ul><ul class="features"><li>Кофе с собой</li><li>Еда навынос</li><li>Wi-Fi</li></ul>
+<a class="other" href="https://2gis.ru/ryazan/firm/70000001045501550">Ещё одна кофейня на Кальной, 5 ↗</a>
+</div></div></div></section>
+</main>
+<footer><svg class="trim" aria-hidden="true" viewBox="0 0 600 32" preserveAspectRatio="none"><use href="#cornice"/><use href="#cornice" y="6"/></svg><div class="wrap foot"><p>Фото с <a href="https://yandex.ru/maps/org/the_moments/9123898678/">Яндекс Карт</a></p><a href="#top">Наверх ↑</a></div></footer>
+<dialog aria-label="Фотография кофейни"><img alt=""><form method="dialog"><span></span><button aria-label="Закрыть">×</button></form></dialog>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+const rail=document.querySelector('.rail'),links=[...rail.querySelectorAll('a')];
+chapters.forEach((chapter,i)=>chapter.id=links[i].hash.slice(1));
+rail.classList.add('ready');
+let stops=[],current=-1;
+function follow(){
+  const index=Math.max(0,stops.findLastIndex(y=>scrollY>=y));
+  if(index===current)return;
+  links[current]?.removeAttribute('aria-current');
+  links[index].setAttribute('aria-current','location');
+  rail.querySelector('.guide').style.transform='translateX('+index*100+'%)';
+  current=index;
+}
+function measure(){
+  stops=chapters.map(c=>c.getBoundingClientRect().top+scrollY-innerHeight*.35);
+  follow();
+}
+new ResizeObserver(measure).observe(document.body);
+addEventListener('resize',measure);
+addEventListener('scroll',follow,{passive:true});
+measure();
+const map=document.querySelector('.map-frame');
+if(map)new ResizeObserver(([entry])=>{
+  const {width,height}=entry.contentRect;
+  if(!width)return;
+  const scale=Math.min(1,width/466);
+  map.style.width=width/scale+'px';
+  map.style.height=height/scale+'px';
+  map.style.transform='scale('+scale+')';
+}).observe(map.parentElement);
+const viewer=document.querySelector('dialog');
+for(const image of document.querySelectorAll('.gallery img,.entrance img,.chapter-photo img,.flowers img')){
+  const link=document.createElement('a');
+  link.href=image.src;
+  image.replaceWith(link);
+  link.append(image);
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||!viewer.showModal)return;
+    event.preventDefault();
+    viewer.querySelector('img').src=image.src;
+    viewer.querySelector('img').alt=image.alt;
+    viewer.querySelector('span').textContent=image.alt;
+    viewer.showModal();
+  });
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer||e.target.tagName==='IMG')viewer.close()});
+</script></body></html>
