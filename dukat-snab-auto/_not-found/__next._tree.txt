@@ -1,0 +1,4 @@
+:HL["/dukat-snab-auto/_next/static/chunks/0qjkmddpwm7dj.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"KQS9DN3H5iz6pe3jz2KOt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

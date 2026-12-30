@@ -1,0 +1,5 @@
+:HL["/dukat-snab-auto/_next/static/chunks/0qjkmddpwm7dj.css","style"]
+:HC["/",""]
+:HL["/dukat-snab-auto/_next/static/chunks/0wkn_ae6wo_rp.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"KQS9DN3H5iz6pe3jz2KOt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
